@@ -42,6 +42,46 @@
       "danceEvery": 0,
       "isPixel": false,
       "alpha": 0.6
+    },
+    {
+      "name": "eback",
+      "assetPath": "stages/ifo/endlesscycle-evilback",
+      "position": [
+        -600.0,
+        -200.0
+      ],
+      "scale": [
+        1.0,
+        1.0
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 12,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0
+    },
+    {
+      "name": "efloor",
+      "assetPath": "stages/ifo/endlesscycle-ground",
+      "position": [
+        -778.0,
+        570.95
+      ],
+      "scale": [
+        1.1,
+        1.1
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 13,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0
     }
   ],
   "characters": {
