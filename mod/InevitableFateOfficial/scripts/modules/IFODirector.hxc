@@ -106,7 +106,7 @@ class IFODirector extends Module
     preload.set("ifo-endless-cycle", ["ifo-cbf-p-endlesscycle", "ifo-cbf-pinkglow2-p-endlesscycle", "ifo-no-gf-g-endlesscycle", "ifo-ocwhitty-o-endlesscycle", "ifo-whitty-o-endlesscycle"]);
     songs.set("ifo-overcorrupted", {drain: 0.005, shift: 40, shake: false, skip: false, video: "", dialogue: "ifo-ifo-overcorrupted", dialogueDelay: 0.0, endVideo: "", hitHealth: 0.0, pressure: false, fire: false, stage: "OverCorrupted", lockCam: false, customBar: true, fx: [[-10000, "vid", "smokevin", 0.8, 1, 9, 4], [-10000, "dark", 1, 0], [400, "dark", 0, 1.4], [2667, "bop", 2], [8000, "bop", 4], [24000, "bop", 2], [29333, "bop", 4], [37750, "snd", "OvercorruptedHurt", 1], [37750, "vid", "wave", 0.25, 1, 12, 5], [37750, "mood", 1, 0, 0], [58500, "vidoff", "wave"], [58500, "snd", "OvercorruptedUncorrupt", 1], [58500, "mood", 0, 0, 0], [77333, "dark", 0.45, 1], [96000, "dark", 0.9, 2.5], [101000, "dark", 0, 0.25], [104000, "bop", 2], [133333, "bop", 4], [133333, "bop", 1], [141333, "bop", 4], [145250, "dark", 1, 1.0]], camX: -19.0, camY: -6.0});
     preload.set("ifo-overcorrupted", ["ifo-cbf-pinkglow2-p-overcorrupted", "ifo-no-gf-g-overcorrupted", "ifo-ocwhitty-o-overcorrupted", "ifo-ocwhitty2-o-overcorrupted", "ifo-ocwhitty3-o-overcorrupted", "ifo-ocwhitty4-o-overcorrupted"]);
-    songs.set("ifo-deadly-blast", {drain: 0.012, shift: 40, shake: true, skip: false, video: "ifo-deadlyblast", dialogue: "ifo-ifo-deadly-blast", dialogueDelay: 0.0, endVideo: "ifo-dbaftermath", hitHealth: 0.0, pressure: false, fire: false, stage: "DeadlyBlast", lockCam: false, customBar: true, fx: [[-10000, "hide", "bg,glow,fire,corrupt", 0], [-10000, "hide", "wallD", 1], [-10000, "cam", 0.428, 843, 354, 0], [-10000, "mood", 1, 0.85, 1.2], [3500, "cam", 0.66, 786, 494, 1.2], [7750, "vid", "sparks", 0.9, 1, 0, 6], [7750, "cam", 0.88, 665, 505, 0], [7750, "mood", 0, 0, 0], [7750, "outline", 1], [8727, "bop", 2], [15545, "ov", "borde", 0.8, 0.5], [15545, "uncam"], [15545, "hide", "wallD", 0], [15545, "hide", "wallN", 1], [15545, "hide", "glow,fire", 1], [15545, "hide", "bg", 0.4], [15545, "hide", "corrupt", 1], [15545, "outline", 0], [15545, "mood", 0, 0, 0], [15545, "flash", 0.4], [34909, "bop", 4], [35500, "ov", "borde", 0, 0.3], [35500, "ov", "thunder", 0.6, 0.2], [35500, "vidoff", "sparks"], [35500, "mood", 1, 0.3, 0.9], [52250, "ov", "vwhite", 1, 1.75], [52600, "ov", "thunder", 0, 0.2], [56000, "vid", "stop", 1, 0, 9, 1901], [58909, "bop", 2], [60750, "ov", "static", 0.7, 0], [60750, "ov", "borde", 0.8, 0.5], [60750, "vid", "sparks", 0.9, 1, 0, 6], [60750, "vidoff", "stop"], [60750, "ov", "vwhite", 0, 0], [60750, "mood", 0, 0, 0], [60750, "flash", 0.6], [61250, "ov", "static", 0, 0.2], [71600, "ov", "crack3", 1, 0], [75600, "ov", "crack5", 1, 0], [75600, "ov", "crack3", 0, 0], [80600, "ov", "crack5", 0, 0.4], [94600, "ov", "crack4", 1, 0], [96000, "bop", 4], [97600, "ov", "crack5", 1, 0], [97600, "ov", "crack4", 0, 0], [100600, "ov", "crack5", 0, 0.4], [102750, "ov", "borde", 0, 0.3], [102750, "vidoff", "sparks"], [102750, "cam", 0.8, 750, 206, 0], [102750, "hide", "bg,glow,fire,corrupt,wallN", 0], [102750, "hide", "wallD", 1], [102750, "mood", 1, 0.85, 1.2], [115250, "dark", 1, 0], [118750, "cam", 0.66, 878, 395, 0], [118750, "dark", 0, 0], [118750, "mood", 0, 0, 0], [118750, "outline", 1], [121500, "ov", "borde", 1, 0.5], [121500, "uncam"], [121500, "hide", "wallD", 0], [121500, "hide", "glow,fire,corrupt,wallN", 1], [121500, "hide", "bg", 0.4], [121500, "outline", 0], [121500, "flash", 0.5], [122000, "vid", "fire", 0.85, 1, 0, 6], [122182, "bop", 2], [137750, "snd", "DBExplosion", 1], [137750, "flash", 2.5], [139636, "bop", 4]], camX: -451.0, camY: 2.0});
+    songs.set("ifo-deadly-blast", {drain: 0.012, shift: 40, shake: true, skip: false, video: "ifo-deadlyblast", dialogue: "ifo-ifo-deadly-blast", dialogueDelay: 0.0, endVideo: "ifo-dbaftermath", hitHealth: 0.0, pressure: false, fire: false, stage: "DeadlyBlast", lockCam: false, customBar: true, fx: [[-10000, "hide", "bg,glow,fire,corrupt", 0], [-10000, "hide", "wallD", 1], [-10000, "cam", 0.428, 843, 354, 0], [-10000, "hudbar", 0, 0], [-10000, "mood", 1, 0.85, 1.2], [7750, "vid", "sparks", 0.9, 1, 0, 6], [7750, "cam", 0.55, 880, 400, 0], [7750, "mood", 0, 0, 0], [7750, "outline", 1], [8727, "bop", 2], [15545, "uncam"], [15545, "hide", "wallD", 0], [15545, "hide", "wallN", 1], [15545, "hide", "glow,fire", 1], [15545, "hide", "bg", 0.4], [15545, "hide", "corrupt", 1], [15545, "outline", 0], [15545, "mood", 0, 0, 0], [15545, "flash", 0.4], [16900, "ov", "borde", 0.85, 0.2], [17600, "ov", "borde", 0.3, 1.2], [17800, "hudbar", 1, 0.5], [34909, "bop", 4], [35500, "ov", "borde", 0, 0.3], [35500, "ov", "thunder", 0.6, 0.2], [35500, "vidoff", "sparks"], [35500, "mood", 1, 0.3, 0.9], [52250, "ov", "vwhite", 1, 1.75], [52600, "ov", "thunder", 0, 0.2], [56000, "vid", "stop", 1, 0, 9, 1901], [58909, "bop", 2], [60750, "ov", "static", 0.7, 0], [60750, "ov", "borde", 0.3, 0.5], [60750, "vid", "sparks", 0.9, 1, 0, 6], [60750, "vidoff", "stop"], [60750, "ov", "vwhite", 0, 0], [60750, "mood", 0, 0, 0], [60750, "flash", 0.6], [61250, "ov", "static", 0, 0.2], [71600, "ov", "crack3", 1, 0], [75600, "ov", "crack5", 1, 0], [75600, "ov", "crack3", 0, 0], [80600, "ov", "crack5", 0, 0.4], [94600, "ov", "crack4", 1, 0], [96000, "bop", 4], [97600, "ov", "crack5", 1, 0], [97600, "ov", "crack4", 0, 0], [100600, "ov", "crack5", 0, 0.4], [102750, "ov", "borde", 0, 0.3], [102750, "vidoff", "sparks"], [102750, "cam", 0.8, 750, 206, 0], [102750, "hide", "bg,glow,fire,corrupt,wallN", 0], [102750, "hide", "wallD", 1], [102750, "mood", 1, 0.85, 1.2], [115250, "dark", 1, 0], [118750, "cam", 0.55, 880, 400, 0], [118750, "dark", 0, 0], [118750, "mood", 0, 0, 0], [118750, "outline", 1], [121500, "ov", "borde", 0.35, 0.5], [121500, "uncam"], [121500, "hide", "wallD", 0], [121500, "hide", "glow,fire,corrupt,wallN", 1], [121500, "hide", "bg", 0.4], [121500, "outline", 0], [121500, "flash", 0.5], [122000, "vid", "fire", 0.85, 1, 0, 6], [122182, "bop", 2], [137750, "snd", "DBExplosion", 1], [137750, "flash", 2.5], [139636, "bop", 4]], camX: -451.0, camY: 2.0});
     preload.set("ifo-deadly-blast", ["ifo-blastwhitty-o-deadlyblast", "ifo-cbf-db-p-deadlyblast", "ifo-dbwhitty-o-deadlyblast", "ifo-no-gf-g-deadlyblast"]);
     songs.set("ifo-cycles-end", {drain: 0, shift: 40, shake: false, skip: false, video: "ifo-cycles-end-cutscene", dialogue: "", dialogueDelay: 0.0, endVideo: "", hitHealth: 0.0, pressure: false, fire: false, stage: "CyclesEnd", lockCam: false, customBar: true, fx: [[-10000, "vid", "snow", 0.7, 1, 0, 5], [-10000, "vid", "scope", 0.5, 1, 0, 6], [-10000, "cam", 0.63, 475, 349, 0], [-10000, "ov", "tint", 0.15, 0], [6000, "cam", 0.95, 832, 441, 1.5], [8000, "uncam"], [121500, "dark", 1, 1.0]], camX: 250.0, camY: 38.0});
     preload.set("ifo-cycles-end", ["ifo-cbf-p-cyclesend", "ifo-cewhitty-o-cyclesend", "ifo-egf-g-cyclesend"]);
@@ -311,7 +311,7 @@ class IFODirector extends Module
     images = newMap(); appear = null; bgImage = null; whiteBg = null; blamBlack = null; blamLights = newMap();
     blamThis = 0; blamColor = 0; pAttack = null; eff = null; midVideo = null; fire = null; pBar = null; pMeter = null; pFull = null;
     hbBg = null; hbOpp = null; hbPl = null;
-    fxVids = null; fx = null; fxIdx = 0; fxOv = null; fxText = null; fxDark = null; mood = null; moodFilter = null; outlineOn = false; skipBg = null; skipTxt = null; skipShown = false;
+    fxVids = null; fx = null; fxIdx = 0; fxOv = null; fxText = null; fxDark = null; mood = null; moodFilter = null; outlineOn = false; barObj = null; barShown = true; skipBg = null; skipTxt = null; skipShown = false;
   }
 
   function cleanup()
@@ -688,7 +688,23 @@ class IFODirector extends Module
       var split = w * (1 - Math.max(0, Math.min(2, ps().health)) / 2);
       hbOpp.clipRect = new FlxRect(0, 0, Math.max(1, split), h);
       hbPl.clipRect = new FlxRect(split, 0, Math.max(1, w - split), h);
+      var barVis:Float = barObj != null ? barObj.v : 1.0;
+      a = a * barVis;
       hbBg.alpha = a; hbOpp.alpha = a; hbPl.alpha = a;
+      if (barVis < 1)
+      {
+        if (ps().iconP1 != null) ps().iconP1.visible = barVis > 0.01;
+        if (ps().iconP2 != null) ps().iconP2.visible = barVis > 0.01;
+        if (ps().scoreText != null) ps().scoreText.visible = barVis > 0.01;
+      }
+      else if (!barShown)
+      {
+        barShown = true;
+        if (ps().iconP1 != null) ps().iconP1.visible = true;
+        if (ps().iconP2 != null) ps().iconP2.visible = true;
+        if (ps().scoreText != null) ps().scoreText.visible = true;
+      }
+      if (barVis < 1) barShown = false;
       for (s in [hbBg, hbOpp, hbPl]) s.x = FlxG.width / 2 - s.width / 2;
       var st:Dynamic = ps().scoreText;
       if (st != null)
@@ -1116,6 +1132,8 @@ class IFODirector extends Module
 
   // ------------------------------------------------------------------ timed looks (from the official gameplay video)
   var propInit:Dynamic = null;
+  var barObj:Dynamic = null;
+  var barShown:Bool = true;
 
   function fxSetup()
   {
@@ -1441,6 +1459,7 @@ class IFODirector extends Module
     }
     if (ps() != null) { FlxTween.cancelTweensOf(ps(), ['currentCameraZoom']); ps().currentCameraZoom = ps().stageZoom; }
     if (ps() != null) ps().cameraZoomRate = 4;
+    if (barObj != null) { FlxTween.cancelTweensOf(barObj); barObj.v = 1.0; }
     if (outlineOn) setOutline(false);
   }
 
@@ -1500,6 +1519,12 @@ class IFODirector extends Module
           else ps().currentCameraZoom = e[2];
         case 'outline':
           setOutline(e[2] == 1);
+        case 'hudbar':
+          // health bar, icons and score hidden/shown (the Deadly Blast intro hides them until ~18 s)
+          if (barObj == null) barObj = {v: 1.0};
+          FlxTween.cancelTweensOf(barObj);
+          if (e[3] > 0) FlxTween.tween(barObj, {v: e[2]}, e[3]);
+          else barObj.v = e[2];
         case 'bop':
           ps().cameraZoomRate = e[2];
         case 'uncam':

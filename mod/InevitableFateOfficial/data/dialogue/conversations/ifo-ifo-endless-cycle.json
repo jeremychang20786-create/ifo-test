@@ -13,7 +13,7 @@
     {
       "speaker": "ifo-endlesscyclewhitty",
       "speakerAnimation": "scared",
-      "box": "ifo-bubble-left",
+      "box": "ifo-dark",
       "boxAnimation": "normal",
       "text": [
         "(Well, I guess we can't hide from these things forever)"
@@ -23,7 +23,7 @@
     {
       "speaker": "ifo-bfcorrupted",
       "speakerAnimation": "cbf",
-      "box": "ifo-bubble-right",
+      "box": "ifo-dark",
       "boxAnimation": "normal",
       "text": [
         "..."
@@ -33,7 +33,7 @@
     {
       "speaker": "ifo-endlesscyclewhitty",
       "speakerAnimation": "curious",
-      "box": "ifo-bubble-left",
+      "box": "ifo-dark",
       "boxAnimation": "normal",
       "text": [
         "Let me guess, you are one more of those 'Corrupted Things' around the city..."
@@ -43,7 +43,7 @@
     {
       "speaker": "ifo-endlesscyclewhitty",
       "speakerAnimation": "scared",
-      "box": "ifo-bubble-left",
+      "box": "ifo-dark",
       "boxAnimation": "normal",
       "text": [
         "*Sigh* ...  I guess I don't have any other choice than fight ya', do I?"
@@ -53,7 +53,7 @@
     {
       "speaker": "ifo-endlesscyclewhitty",
       "speakerAnimation": "curious",
-      "box": "ifo-bubble-left",
+      "box": "ifo-dark",
       "boxAnimation": "normal",
       "text": [
         "But... Something feels off..."
@@ -63,7 +63,7 @@
     {
       "speaker": "ifo-endlesscyclewhitty",
       "speakerAnimation": "normal",
-      "box": "ifo-bubble-left",
+      "box": "ifo-dark",
       "boxAnimation": "normal",
       "text": [
         "There's something different about you..."
@@ -73,7 +73,7 @@
     {
       "speaker": "ifo-endlesscyclewhitty",
       "speakerAnimation": "normal",
-      "box": "ifo-bubble-left",
+      "box": "ifo-dark",
       "boxAnimation": "normal",
       "text": [
         "It seems like you have been like that for a long time by now..."
@@ -83,7 +83,7 @@
     {
       "speaker": "ifo-bfcorrupted",
       "speakerAnimation": "cbf",
-      "box": "ifo-bubble-right",
+      "box": "ifo-dark",
       "boxAnimation": "normal",
       "text": [
         "..."
@@ -93,7 +93,7 @@
     {
       "speaker": "ifo-endlesscyclewhitty",
       "speakerAnimation": "scared",
-      "box": "ifo-bubble-left",
+      "box": "ifo-dark",
       "boxAnimation": "normal",
       "text": [
         "Ok then... Let's do this."

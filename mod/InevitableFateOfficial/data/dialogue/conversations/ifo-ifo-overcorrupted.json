@@ -13,7 +13,7 @@
     {
       "speaker": "ifo-overcorruptedwhitty",
       "speakerAnimation": "ouch",
-      "box": "ifo-bubble-left",
+      "box": "ifo-dark",
       "boxAnimation": "normal",
       "text": [
         "Damn it..."
@@ -23,7 +23,7 @@
     {
       "speaker": "ifo-bfcorrupted",
       "speakerAnimation": "cbf",
-      "box": "ifo-bubble-right",
+      "box": "ifo-dark",
       "boxAnimation": "normal",
       "text": [
         "..."
@@ -33,7 +33,7 @@
     {
       "speaker": "ifo-overcorruptedwhitty",
       "speakerAnimation": "mad",
-      "box": "ifo-bubble-left",
+      "box": "ifo-dark",
       "boxAnimation": "normal",
       "text": [
         "So, this is how things will be..."
@@ -43,7 +43,7 @@
     {
       "speaker": "ifo-bfcorrupted",
       "speakerAnimation": "cbf",
-      "box": "ifo-bubble-right",
+      "box": "ifo-dark",
       "boxAnimation": "normal",
       "text": [
         "..."
@@ -53,7 +53,7 @@
     {
       "speaker": "ifo-overcorruptedwhitty",
       "speakerAnimation": "mad",
-      "box": "ifo-bubble-left",
+      "box": "ifo-dark",
       "boxAnimation": "normal",
       "text": [
         "Your silence is... Unnerving... Are you even able to speak...?"
@@ -63,7 +63,7 @@
     {
       "speaker": "ifo-bfcorrupted",
       "speakerAnimation": "cbf",
-      "box": "ifo-bubble-right",
+      "box": "ifo-dark",
       "boxAnimation": "normal",
       "text": [
         "..."
@@ -73,7 +73,7 @@
     {
       "speaker": "ifo-overcorruptedwhitty",
       "speakerAnimation": "mad",
-      "box": "ifo-bubble-left",
+      "box": "ifo-dark",
       "boxAnimation": "normal",
       "text": [
         "Whatever... It doesn't matter... But I'm gonna be honest, I don't want this thing to kill me..."
@@ -83,7 +83,7 @@
     {
       "speaker": "ifo-overcorruptedwhitty",
       "speakerAnimation": "ouch",
-      "box": "ifo-bubble-left",
+      "box": "ifo-dark",
       "boxAnimation": "normal",
       "text": [
         "You're making me do this..."

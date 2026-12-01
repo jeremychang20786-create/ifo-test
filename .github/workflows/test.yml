@@ -15,10 +15,14 @@ concurrency:
   group: ifo-test
   cancel-in-progress: true
 
+env:
+  HXCPP_COMPILE_THREADS: 4
+  HXCPP_SILENT: 0
+
 jobs:
   test:
     runs-on: ubuntu-22.04
-    timeout-minutes: 240
+    timeout-minutes: 300
     steps:
       - name: Checkout mod
         uses: actions/checkout@v4
@@ -49,7 +53,7 @@ jobs:
 
       - name: Restore haxelibs
         id: cache-hmm
-        uses: actions/cache@v4
+        uses: actions/cache/restore@v4
         with:
           path: funkin/.haxelib
           key: hmm-v087-${{ hashFiles('funkin/hmm.json') }}
@@ -67,30 +71,53 @@ jobs:
           haxelib fixrepo || true
           haxelib list
 
+      - name: Save haxelibs
+        if: steps.cache-hmm.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: funkin/.haxelib
+          key: hmm-v087-${{ hashFiles('funkin/hmm.json') }}
+
       - name: Build hxcpp tools
         working-directory: funkin
         run: |
           pushd .haxelib/hxcpp/git/tools/hxcpp && haxe compile.hxml && popd
 
-      - name: Restore build cache
-        uses: actions/cache@v4
+      - name: Restore lime build
+        id: cache-lime
+        uses: actions/cache/restore@v4
         with:
-          path: |
-            funkin/.haxelib/lime/git/ndll/Linux64
-            funkin/export/release/linux/obj
-          key: build-v087-${{ github.sha }}
-          restore-keys: build-v087-
+          path: funkin/.haxelib/lime/git/ndll/Linux64
+          key: lime-ndll-v087-${{ hashFiles('funkin/hmm.json') }}
 
       - name: Build lime
+        if: steps.cache-lime.outputs.cache-hit != 'true'
+        working-directory: funkin
+        timeout-minutes: 75
+        run: |
+          git -C .haxelib/lime/git submodule update --init --recursive --depth 1 2>&1 | tail -5 || true
+          haxelib run lime rebuild cpp -64 -release -nocolor 2>&1 | tee $GITHUB_WORKSPACE/results/lime-full.log | grep -v "^ - " | tail -200
+          tail -300 $GITHUB_WORKSPACE/results/lime-full.log > $GITHUB_WORKSPACE/results/lime.log; rm -f $GITHUB_WORKSPACE/results/lime-full.log
+
+      - name: Save lime build
+        if: steps.cache-lime.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: funkin/.haxelib/lime/git/ndll/Linux64
+          key: lime-ndll-v087-${{ hashFiles('funkin/hmm.json') }}
+
+      - name: Check lime
         working-directory: funkin
         run: |
-          if [ ! -f .haxelib/lime/git/ndll/Linux64/lime.ndll ]; then
-            git -C .haxelib/lime/git submodule update --init --recursive --depth 1 || true
-            haxelib run lime rebuild hxcpp || true
-            haxelib run lime rebuild cpp -64 -release -nocolor 2>&1 | tail -300 > $GITHUB_WORKSPACE/results/lime.log
-          fi
           ls -la .haxelib/lime/git/ndll/Linux64/
           test -f .haxelib/lime/git/ndll/Linux64/lime.ndll
+
+      - name: Restore game build cache
+        uses: actions/cache/restore@v4
+        with:
+          path: funkin/export/release/linux/obj
+          key: game-obj-v087-${{ github.run_id }}
+          restore-keys: game-obj-v087-
 
       - name: Make error popups print instead (no one to click them on a server)
         working-directory: funkin
@@ -114,6 +141,13 @@ jobs:
           tail -400 $GITHUB_WORKSPACE/results/build-full.log > $GITHUB_WORKSPACE/results/build.log
           rm $GITHUB_WORKSPACE/results/build-full.log
           test -f export/release/linux/bin/Funkin
+
+      - name: Save game build cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: funkin/export/release/linux/obj
+          key: game-obj-v087-${{ github.run_id }}
 
       - name: Install the mod
         run: |
@@ -157,7 +191,7 @@ jobs:
         if: always()
         run: |
           mkdir -p results
-          rm -f results/build-full.log
+          rm -f results/build-full.log results/lime-full.log
           cd results
           git init -q
           git config user.name "ifo-test-bot"

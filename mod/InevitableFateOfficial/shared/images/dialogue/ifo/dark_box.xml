@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="dark_box.png">
+  <SubTexture name="darkbox0000" x="0" y="0" width="1104" height="210"/>
+</TextureAtlas>
