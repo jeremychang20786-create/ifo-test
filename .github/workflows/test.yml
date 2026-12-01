@@ -47,9 +47,10 @@ jobs:
           sudo apt-get install -y g++ libx11-dev libxi-dev libxext-dev libxinerama-dev libxrandr-dev \
             libgl-dev libgl1-mesa-dev libgl1-mesa-dri libasound2-dev libpulse-dev \
             libvlc-dev libvlccore-dev vlc-plugin-base xvfb imagemagick \
-            libwayland-dev wayland-protocols libxkbcommon-dev libxcursor-dev libxss-dev libxfixes-dev \
-            libdbus-1-dev libudev-dev libdrm-dev libgbm-dev libegl1-mesa-dev libgles2-mesa-dev libdecor-0-dev || true
-          sudo apt-get install -y wayland-protocols libwayland-bin || true
+            libwayland-dev wayland-protocols libwayland-bin libxkbcommon-dev libxcursor-dev libxss-dev libxfixes-dev \
+            libdbus-1-dev libudev-dev libdrm-dev libgbm-dev libegl-dev
+          for p in libgles-dev libgles2-mesa-dev libdecor-0-dev libpipewire-0.3-dev; do sudo apt-get install -y $p || true; done
+          g++ --version | head -1
 
       - name: Restore haxelibs
         id: cache-hmm
