@@ -1,0 +1,34 @@
+<TextureAtlas imagePath="EGF_Standing.png">
+	
+	
+	<SubTexture name="Idle Left0000" x="0" y="0" width="360" height="507" />
+	<SubTexture name="Idle Left0001" x="362" y="0" width="360" height="507" />
+	<SubTexture name="Idle Left0002" x="362" y="0" width="360" height="507" />
+	<SubTexture name="Idle Left0003" x="724" y="0" width="360" height="507" />
+	<SubTexture name="Idle Left0004" x="724" y="0" width="360" height="507" />
+	<SubTexture name="Idle Left0005" x="0" y="509" width="360" height="507" />
+	<SubTexture name="Idle Left0006" x="0" y="509" width="360" height="507" />
+	<SubTexture name="Idle Left0007" x="0" y="509" width="360" height="507" />
+	<SubTexture name="Idle Left0008" x="0" y="509" width="360" height="507" />
+	<SubTexture name="Idle Left0009" x="0" y="509" width="360" height="507" />
+	<SubTexture name="Idle Left0010" x="0" y="509" width="360" height="507" />
+	<SubTexture name="Idle Left0011" x="0" y="509" width="360" height="507" />
+	<SubTexture name="Idle Left0012" x="0" y="509" width="360" height="507" />
+	<SubTexture name="Idle Left0013" x="0" y="509" width="360" height="507" />
+	<SubTexture name="Idle Left0014" x="0" y="509" width="360" height="507" />
+	<SubTexture name="Idle Right0000" x="362" y="509" width="347" height="507" />
+	<SubTexture name="Idle Right0001" x="362" y="509" width="347" height="507" />
+	<SubTexture name="Idle Right0002" x="711" y="509" width="347" height="507" />
+	<SubTexture name="Idle Right0003" x="711" y="509" width="347" height="507" />
+	<SubTexture name="Idle Right0004" x="0" y="1018" width="347" height="507" />
+	<SubTexture name="Idle Right0005" x="0" y="1018" width="347" height="507" />
+	<SubTexture name="Idle Right0006" x="349" y="1018" width="347" height="507" />
+	<SubTexture name="Idle Right0007" x="349" y="1018" width="347" height="507" />
+	<SubTexture name="Idle Right0008" x="349" y="1018" width="347" height="507" />
+	<SubTexture name="Idle Right0009" x="349" y="1018" width="347" height="507" />
+	<SubTexture name="Idle Right0010" x="349" y="1018" width="347" height="507" />
+	<SubTexture name="Idle Right0011" x="349" y="1018" width="347" height="507" />
+	<SubTexture name="Idle Right0012" x="349" y="1018" width="347" height="507" />
+	<SubTexture name="Idle Right0013" x="349" y="1018" width="347" height="507" />
+	<SubTexture name="Idle Right0014" x="349" y="1018" width="347" height="507" />
+</TextureAtlas>
