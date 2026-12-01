@@ -93,11 +93,12 @@ jobs:
       - name: Build lime
         if: steps.cache-lime.outputs.cache-hit != 'true'
         working-directory: funkin
-        timeout-minutes: 75
+        timeout-minutes: 50
         run: |
           git -C .haxelib/lime/git submodule update --init --recursive --depth 1 2>&1 | tail -5 || true
-          haxelib run lime rebuild cpp -64 -release -nocolor 2>&1 | tee $GITHUB_WORKSPACE/results/lime-full.log | grep -v "^ - " | tail -200
-          tail -300 $GITHUB_WORKSPACE/results/lime-full.log > $GITHUB_WORKSPACE/results/lime.log; rm -f $GITHUB_WORKSPACE/results/lime-full.log
+          # print everything live (so a hang shows where it is) and never wait on keyboard input
+          timeout 40m haxelib run lime rebuild linux -64 -release -nocolor -v < /dev/null 2>&1 | tee $GITHUB_WORKSPACE/results/lime.log || true
+          ps aux | grep -E "neko|haxelib|g\+\+|gcc|cc1" | head -30 || true
 
       - name: Save lime build
         if: steps.cache-lime.outputs.cache-hit != 'true'
