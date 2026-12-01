@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="LiteralFire.png">
+<SubTexture name="Fire0000" x="772" y="0" width="375" height="520" frameX="-31" frameY="-39" frameWidth="424" frameHeight="574" />
+<SubTexture name="Fire0001" x="772" y="0" width="375" height="520" frameX="-31" frameY="-39" frameWidth="424" frameHeight="574" />
+<SubTexture name="Fire0002" x="350" y="0" width="422" height="553" frameX="-2" frameY="-21" frameWidth="424" frameHeight="574" />
+<SubTexture name="Fire0003" x="695" y="557" width="400" height="505" frameX="0" frameY="-50" frameWidth="424" frameHeight="574" />
+<SubTexture name="Fire0004" x="695" y="557" width="400" height="505" frameX="0" frameY="-50" frameWidth="424" frameHeight="574" />
+<SubTexture name="Fire0005" x="335" y="557" width="360" height="507" frameX="-19" frameY="-50" frameWidth="424" frameHeight="574" />
+<SubTexture name="Fire0006" x="335" y="557" width="360" height="507" frameX="-19" frameY="-50" frameWidth="424" frameHeight="574" />
+<SubTexture name="Fire0007" x="0" y="557" width="335" height="515" frameX="-52" frameY="-43" frameWidth="424" frameHeight="574" />
+<SubTexture name="Fire0008" x="0" y="557" width="335" height="515" frameX="-52" frameY="-43" frameWidth="424" frameHeight="574" />
+<SubTexture name="Fire0009" x="0" y="0" width="350" height="557" frameX="-46" frameY="0" frameWidth="424" frameHeight="574" />
+</TextureAtlas>

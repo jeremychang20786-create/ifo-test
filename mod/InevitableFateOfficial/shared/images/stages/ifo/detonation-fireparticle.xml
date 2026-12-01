@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="FireParticle.png">
+	<!-- Created with Adobe Animate version 21.0.4.39603 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="FireParticle0000" x="0" y="0" width="147" height="147"/>
+	<SubTexture name="FireParticle0001" x="0" y="0" width="147" height="147"/>
+	<SubTexture name="FireParticle0002" x="147" y="0" width="147" height="147"/>
+	<SubTexture name="FireParticle0003" x="294" y="0" width="147" height="147"/>
+	<SubTexture name="FireParticle0004" x="294" y="0" width="147" height="147"/>
+	<SubTexture name="FireParticle0005" x="147" y="0" width="147" height="147"/>
+</TextureAtlas>
