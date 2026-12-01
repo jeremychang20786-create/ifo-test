@@ -1,0 +1,44 @@
+{
+  "version": "1.0.0",
+  "name": "endlesscyclewhitty",
+  "assetPath": "dialogue/ifo/endlesscyclewhitty-dialogue",
+  "flipX": false,
+  "isPixel": false,
+  "offsets": [
+    -349.9,
+    -53.6
+  ],
+  "scale": 0.875,
+  "animations": [
+    {
+      "name": "curious",
+      "prefix": "EndlessCycleCurious_Loop instancia 1",
+      "offsets": [
+        0,
+        0
+      ],
+      "looped": true,
+      "frameRate": 24
+    },
+    {
+      "name": "normal",
+      "prefix": "EndlessCycleNormal_Loop instancia 1",
+      "offsets": [
+        0,
+        0
+      ],
+      "looped": true,
+      "frameRate": 24
+    },
+    {
+      "name": "scared",
+      "prefix": "EndlessCycleScared_Loop instancia 1",
+      "offsets": [
+        0,
+        0
+      ],
+      "looped": true,
+      "frameRate": 24
+    }
+  ]
+}

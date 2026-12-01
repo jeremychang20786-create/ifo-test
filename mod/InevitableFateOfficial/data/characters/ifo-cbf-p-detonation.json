@@ -1,0 +1,199 @@
+{
+  "version": "1.0.0",
+  "name": "CBF",
+  "renderType": "multisparrow",
+  "assetPath": "characters/ifo/cbf-b004f0",
+  "scale": 1.1475,
+  "isPixel": false,
+  "flipX": true,
+  "singTime": 4.4,
+  "danceEvery": 2,
+  "offsets": [
+    359.953,
+    417.229
+  ],
+  "cameraOffsets": [
+    82.05,
+    245.27
+  ],
+  "startingAnimation": "idle",
+  "healthIcon": {
+    "id": "ifo-cbf",
+    "isPixel": false,
+    "scale": 1.0,
+    "flipX": false,
+    "offsets": [
+      0,
+      0
+    ]
+  },
+  "death": {
+    "cameraOffsets": [
+      0,
+      0
+    ],
+    "cameraZoom": 1.0,
+    "preTransitionDelay": 0.0
+  },
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "BF idle dance",
+      "offsets": [
+        -4.357298474945534,
+        0.0
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "BF NOTE LEFT0",
+      "offsets": [
+        -6.1002178649237475,
+        -2.6143790849673203
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "BF NOTE DOWN0",
+      "offsets": [
+        -19.17211328976035,
+        -27.886710239651418
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singUP",
+      "prefix": "BF NOTE UP0",
+      "offsets": [
+        -33.98692810457516,
+        26.143790849673202
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "BF NOTE RIGHT0",
+      "offsets": [
+        -40.95860566448802,
+        3.485838779956427
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singLEFTmiss",
+      "prefix": "BF NOTE LEFT MISS",
+      "offsets": [
+        -6.1002178649237475,
+        -5.228758169934641
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singDOWNmiss",
+      "prefix": "BF NOTE DOWN MISS",
+      "offsets": [
+        -13.943355119825709,
+        -48.80174291938998
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singUPmiss",
+      "prefix": "BF NOTE UP MISS",
+      "offsets": [
+        -33.11546840958606,
+        21.78649237472767
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singRIGHTmiss",
+      "prefix": "BF NOTE RIGHT MISS",
+      "offsets": [
+        -39.21568627450981,
+        -6.971677559912854
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "attack",
+      "prefix": "BF GRRAAGH",
+      "offsets": [
+        -33.11546840958606,
+        26.143790849673202
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "firstDeath",
+      "prefix": "BF dies",
+      "offsets": [
+        -82.5040413943355,
+        -384.74016122004355
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false,
+      "assetPath": "characters/ifo/bf-dead-440"
+    },
+    {
+      "name": "deathLoop",
+      "prefix": "BF Dead Loop",
+      "offsets": [
+        -82.5040413943355,
+        -382.6409045751634
+      ],
+      "looped": true,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false,
+      "assetPath": "characters/ifo/bf-dead-440"
+    },
+    {
+      "name": "deathConfirm",
+      "prefix": "BF Dead confirm",
+      "offsets": [
+        -61.514286274509814,
+        -368.5481045751634
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false,
+      "assetPath": "characters/ifo/bf-dead-440"
+    }
+  ]
+}

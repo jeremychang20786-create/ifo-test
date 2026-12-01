@@ -1,0 +1,13 @@
+{
+  "version": "1.0.1",
+  "name": "R E T R Y",
+  "titleAsset": "storymenu/titles/ifo-retry",
+  "background": "#1A0610",
+  "visible": true,
+  "songs": [
+    "ifo-cycles-end",
+    "ifo-abnormal",
+    "ifo-detonation"
+  ],
+  "props": []
+}

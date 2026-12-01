@@ -1,0 +1,66 @@
+{
+  "version": "1.0.1",
+  "name": "DeadlyBallistic",
+  "cameraZoom": 0.75,
+  "props": [
+    {
+      "name": "bg",
+      "assetPath": "stages/ifo/deadlyblast-bg",
+      "position": [
+        -1000.0,
+        -520.0
+      ],
+      "scale": [
+        1.0,
+        1.0
+      ],
+      "scroll": [
+        1,
+        1
+      ],
+      "zIndex": 10,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0
+    }
+  ],
+  "characters": {
+    "bf": {
+      "zIndex": 300,
+      "position": [
+        0,
+        0
+      ],
+      "cameraOffsets": [
+        0,
+        0
+      ]
+    },
+    "dad": {
+      "zIndex": 200,
+      "position": [
+        0,
+        0
+      ],
+      "cameraOffsets": [
+        0,
+        0
+      ]
+    },
+    "gf": {
+      "zIndex": 100,
+      "position": [
+        0,
+        0
+      ],
+      "cameraOffsets": [
+        0,
+        0
+      ],
+      "scroll": [
+        0.95,
+        0.95
+      ]
+    }
+  }
+}

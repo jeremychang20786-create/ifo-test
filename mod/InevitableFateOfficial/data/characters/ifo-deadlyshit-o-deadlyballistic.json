@@ -1,0 +1,100 @@
+{
+  "version": "1.0.0",
+  "name": "DeadlyShit",
+  "renderType": "sparrow",
+  "assetPath": "characters/ifo/deadlywhittyold-5bfb54",
+  "scale": 1.4628571428571429,
+  "isPixel": false,
+  "flipX": false,
+  "singTime": 6.71,
+  "danceEvery": 2,
+  "offsets": [
+    104.756,
+    350.0
+  ],
+  "cameraOffsets": [
+    303.24,
+    412.0
+  ],
+  "startingAnimation": "idle",
+  "healthIcon": {
+    "id": "ifo-dbwhittyold",
+    "isPixel": false,
+    "scale": 1.0,
+    "flipX": false,
+    "offsets": [
+      0,
+      0
+    ]
+  },
+  "death": {
+    "cameraOffsets": [
+      0,
+      0
+    ],
+    "cameraZoom": 1.0,
+    "preTransitionDelay": 0.0
+  },
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "Idle",
+      "offsets": [
+        0.0,
+        0.0
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "Left",
+      "offsets": [
+        0.0,
+        0.0
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "Down",
+      "offsets": [
+        20.5078125,
+        -102.5390625
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singUP",
+      "prefix": "Up",
+      "offsets": [
+        -0.68359375,
+        56.0546875
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "Right",
+      "offsets": [
+        36.9140625,
+        -50.5859375
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    }
+  ]
+}

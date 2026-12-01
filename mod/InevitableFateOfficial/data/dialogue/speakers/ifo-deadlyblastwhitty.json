@@ -1,0 +1,54 @@
+{
+  "version": "1.0.0",
+  "name": "deadlyblastwhitty",
+  "assetPath": "dialogue/ifo/deadlyblastwhitty-dialogue",
+  "flipX": false,
+  "isPixel": false,
+  "offsets": [
+    -3.4,
+    -137.1
+  ],
+  "scale": 1.1962890625,
+  "animations": [
+    {
+      "name": "yavete",
+      "prefix": "DeadlyBlastDeathStare_Idle instancia 1",
+      "offsets": [
+        0,
+        -60
+      ],
+      "looped": true,
+      "frameRate": 24
+    },
+    {
+      "name": "delciber",
+      "prefix": "DeadlyBlastDeathVegetaPose_Idle instancia 1",
+      "offsets": [
+        -25,
+        -60
+      ],
+      "looped": true,
+      "frameRate": 24
+    },
+    {
+      "name": "raa",
+      "prefix": "DeadlyBlastThreateningSecond_Loop instancia 1",
+      "offsets": [
+        -375,
+        90
+      ],
+      "looped": true,
+      "frameRate": 24
+    },
+    {
+      "name": "graah",
+      "prefix": "DeadlyBlastThreatening_Loop instancia 1",
+      "offsets": [
+        -400,
+        150
+      ],
+      "looped": true,
+      "frameRate": 24
+    }
+  ]
+}

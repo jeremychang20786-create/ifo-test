@@ -1,0 +1,64 @@
+{
+  "version": "1.0.0",
+  "name": "EGF_Shit",
+  "renderType": "sparrow",
+  "assetPath": "characters/ifo/egf-losingcontrol-assets-12b93d",
+  "scale": 1.0,
+  "isPixel": false,
+  "flipX": false,
+  "singTime": 4.4,
+  "danceEvery": 2,
+  "offsets": [
+    132.5,
+    445.0
+  ],
+  "cameraOffsets": [
+    -27.5,
+    345.0
+  ],
+  "startingAnimation": "idle",
+  "healthIcon": {
+    "id": "ifo-cgf",
+    "isPixel": false,
+    "scale": 1.0,
+    "flipX": false,
+    "offsets": [
+      0,
+      0
+    ]
+  },
+  "death": {
+    "cameraOffsets": [
+      0,
+      0
+    ],
+    "cameraZoom": 1.0,
+    "preTransitionDelay": 0.0
+  },
+  "animations": [
+    {
+      "name": "Stringless",
+      "prefix": "Stringless",
+      "offsets": [
+        484.0,
+        25.0
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "idle",
+      "prefix": "Idle",
+      "offsets": [
+        0.0,
+        -4.0
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "version": "1.0.1",
+  "name": "EXTRAS",
+  "titleAsset": "storymenu/titles/ifo-extra",
+  "background": "#1A0610",
+  "visible": false,
+  "songs": [
+    "ifo-deadly-ballistic",
+    "ifo-detonation-but-yippeee"
+  ],
+  "props": []
+}

@@ -1,0 +1,9 @@
+import funkin.play.notes.notekind.NoteKind;
+
+class IFOLosingNoteKind extends NoteKind
+{
+  function new()
+  {
+    super('ifo-losing', 'Opponent Losing (Whitty loses health)');
+  }
+}

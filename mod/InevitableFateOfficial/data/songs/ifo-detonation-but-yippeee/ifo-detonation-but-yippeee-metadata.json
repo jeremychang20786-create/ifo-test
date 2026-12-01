@@ -1,0 +1,57 @@
+{
+  "version": "2.2.4",
+  "songName": "Detonation but YIPPEEE",
+  "artist": "Inevitable Fate Team",
+  "charter": "Inevitable Fate Team",
+  "looped": false,
+  "divisions": 96,
+  "generatedBy": "Inevitable Fate (official) V-Slice port",
+  "timeFormat": "ms",
+  "timeChanges": [
+    {
+      "t": 0,
+      "b": 0,
+      "bpm": 215,
+      "n": 4,
+      "d": 4,
+      "bt": [
+        4,
+        4,
+        4,
+        4
+      ]
+    }
+  ],
+  "offsets": {
+    "instrumental": 0,
+    "altInstrumentals": {},
+    "vocals": {}
+  },
+  "playData": {
+    "previewStart": 0,
+    "previewEnd": 15000,
+    "songVariations": [],
+    "difficulties": [
+      "easy",
+      "normal",
+      "hard"
+    ],
+    "characters": {
+      "player": "ifo-cbf-p-detonationold",
+      "girlfriend": "ifo-no-gf-g-detonationold",
+      "opponent": "ifo-cyippeee-o-detonationold",
+      "instrumental": "",
+      "playerVocals": [
+        "ifvocals"
+      ],
+      "opponentVocals": []
+    },
+    "stage": "ifo-detonationold",
+    "noteStyle": "ifo",
+    "ratings": {
+      "easy": 0,
+      "normal": 0,
+      "hard": 0
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "version": "1.0.1",
+  "name": "MISTY BACK ALLEY",
+  "titleAsset": "storymenu/titles/ifo-whitty",
+  "background": "#1A0610",
+  "visible": true,
+  "songs": [
+    "ifo-endless-cycle",
+    "ifo-overcorrupted",
+    "ifo-deadly-blast"
+  ],
+  "props": []
+}

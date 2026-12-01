@@ -1,0 +1,13 @@
+{
+  "title": "Inevitable Fate (Official)",
+  "description": "FNF Corruption: Inevitable Fate (official full release) ported from Psych Engine to V-Slice. Stage layouts and note-type effects were rebuilt from the art because the original stage/event scripts were not included.",
+  "contributors": [
+    {
+      "name": "Renx The Hedgehog & the Inevitable Fate team",
+      "role": "Original mod"
+    }
+  ],
+  "api_version": "0.8.7",
+  "mod_version": "1.7.9",
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,242 @@
+{
+  "version": "1.0.1",
+  "name": "DetonationOld",
+  "cameraZoom": 0.7,
+  "props": [
+    {
+      "name": "bg",
+      "assetPath": "stages/ifo/detonation-detbg",
+      "position": [
+        -1028.0,
+        -415.5
+      ],
+      "scale": [
+        1.1,
+        1.1
+      ],
+      "scroll": [
+        0.8,
+        0.8
+      ],
+      "zIndex": 10,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0
+    },
+    {
+      "name": "limos",
+      "assetPath": "stages/ifo/detonation-detlimos",
+      "position": [
+        -975.45,
+        636.15
+      ],
+      "scale": [
+        1.1,
+        1.1
+      ],
+      "scroll": [
+        0.85,
+        0.85
+      ],
+      "zIndex": 11,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0
+    },
+    {
+      "name": "wall",
+      "assetPath": "stages/ifo/detonation-detwall",
+      "position": [
+        -1192.0,
+        -516.77
+      ],
+      "scale": [
+        1.15,
+        1.15
+      ],
+      "scroll": [
+        1,
+        1
+      ],
+      "zIndex": 12,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0
+    },
+    {
+      "name": "evil0",
+      "assetPath": "stages/ifo/detonation-mmevil",
+      "position": [
+        -331.75,
+        284.75
+      ],
+      "scale": [
+        0.5,
+        0.5
+      ],
+      "scroll": [
+        0.95,
+        0.95
+      ],
+      "zIndex": 13,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "animType": "sparrow",
+      "animations": [
+        {
+          "name": "idle",
+          "prefix": "Idle",
+          "frameRate": 24,
+          "looped": true,
+          "offsets": [
+            0,
+            0
+          ]
+        }
+      ],
+      "startingAnimation": "idle"
+    },
+    {
+      "name": "evil1",
+      "assetPath": "stages/ifo/detonation-picoevil",
+      "position": [
+        -52.0,
+        429.6
+      ],
+      "scale": [
+        0.6,
+        0.6
+      ],
+      "scroll": [
+        0.95,
+        0.95
+      ],
+      "zIndex": 14,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "animType": "sparrow",
+      "animations": [
+        {
+          "name": "idle",
+          "prefix": "Idle",
+          "frameRate": 24,
+          "looped": true,
+          "offsets": [
+            0,
+            0
+          ]
+        }
+      ],
+      "startingAnimation": "idle"
+    },
+    {
+      "name": "evil2",
+      "assetPath": "stages/ifo/detonation-spevil",
+      "position": [
+        1221.25,
+        364.5
+      ],
+      "scale": [
+        0.5,
+        0.5
+      ],
+      "scroll": [
+        0.95,
+        0.95
+      ],
+      "zIndex": 15,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "animType": "sparrow",
+      "animations": [
+        {
+          "name": "idle",
+          "prefix": "Idle",
+          "frameRate": 24,
+          "looped": true,
+          "offsets": [
+            0,
+            0
+          ]
+        }
+      ],
+      "startingAnimation": "idle"
+    },
+    {
+      "name": "evil3",
+      "assetPath": "stages/ifo/detonation-renxevil",
+      "position": [
+        1323.0,
+        531.0
+      ],
+      "scale": [
+        0.6,
+        0.6
+      ],
+      "scroll": [
+        0.95,
+        0.95
+      ],
+      "zIndex": 16,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "animType": "sparrow",
+      "animations": [
+        {
+          "name": "idle",
+          "prefix": "Idle",
+          "frameRate": 24,
+          "looped": true,
+          "offsets": [
+            0,
+            0
+          ]
+        }
+      ],
+      "startingAnimation": "idle"
+    }
+  ],
+  "characters": {
+    "bf": {
+      "zIndex": 300,
+      "position": [
+        0,
+        0
+      ],
+      "cameraOffsets": [
+        0,
+        0
+      ]
+    },
+    "dad": {
+      "zIndex": 200,
+      "position": [
+        0,
+        0
+      ],
+      "cameraOffsets": [
+        0,
+        0
+      ]
+    },
+    "gf": {
+      "zIndex": 100,
+      "position": [
+        0,
+        0
+      ],
+      "cameraOffsets": [
+        0,
+        0
+      ],
+      "scroll": [
+        0.95,
+        0.95
+      ]
+    }
+  }
+}

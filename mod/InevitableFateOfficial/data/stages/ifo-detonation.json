@@ -1,0 +1,684 @@
+{
+  "version": "1.0.1",
+  "name": "Detonation",
+  "cameraZoom": 0.671,
+  "props": [
+    {
+      "name": "bg",
+      "assetPath": "stages/ifo/detonation-detbg",
+      "position": [
+        -1028.0,
+        -415.5
+      ],
+      "scale": [
+        1.1,
+        1.1
+      ],
+      "scroll": [
+        0.8,
+        0.8
+      ],
+      "zIndex": 10,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0
+    },
+    {
+      "name": "limos",
+      "assetPath": "stages/ifo/detonation-detlimos",
+      "position": [
+        -975.45,
+        636.15
+      ],
+      "scale": [
+        1.1,
+        1.1
+      ],
+      "scroll": [
+        0.85,
+        0.85
+      ],
+      "zIndex": 11,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0
+    },
+    {
+      "name": "wall",
+      "assetPath": "stages/ifo/detonation-detwall",
+      "position": [
+        -1192.0,
+        -516.77
+      ],
+      "scale": [
+        1.15,
+        1.15
+      ],
+      "scroll": [
+        1,
+        1
+      ],
+      "zIndex": 12,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0
+    },
+    {
+      "name": "evil0",
+      "assetPath": "stages/ifo/detonation-evil-printer",
+      "position": [
+        28.48,
+        11.08
+      ],
+      "scale": [
+        0.7548628182246767,
+        0.7548628182246767
+      ],
+      "scroll": [
+        1,
+        1
+      ],
+      "zIndex": 13,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "animType": "sparrow",
+      "animations": [
+        {
+          "name": "idle",
+          "prefix": "Idle",
+          "frameRate": 24,
+          "looped": true,
+          "offsets": [
+            0,
+            0
+          ]
+        }
+      ],
+      "startingAnimation": "idle"
+    },
+    {
+      "name": "evil1",
+      "assetPath": "stages/ifo/detonation-mmevil",
+      "position": [
+        -978.97,
+        179.83
+      ],
+      "scale": [
+        0.7137560252131999,
+        0.7137560252131999
+      ],
+      "scroll": [
+        1,
+        1
+      ],
+      "zIndex": 14,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "animType": "sparrow",
+      "animations": [
+        {
+          "name": "idle",
+          "prefix": "Idle",
+          "frameRate": 24,
+          "looped": true,
+          "offsets": [
+            0,
+            0
+          ]
+        }
+      ],
+      "startingAnimation": "idle"
+    },
+    {
+      "name": "evil2",
+      "assetPath": "stages/ifo/detonation-evilcosmetic",
+      "position": [
+        336.48,
+        115.25
+      ],
+      "scale": [
+        1.1969904240766074,
+        1.1969904240766074
+      ],
+      "scroll": [
+        1,
+        1
+      ],
+      "zIndex": 15,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "animType": "sparrow",
+      "animations": [
+        {
+          "name": "idle",
+          "prefix": "Idle",
+          "frameRate": 24,
+          "looped": true,
+          "offsets": [
+            0,
+            0
+          ]
+        }
+      ],
+      "startingAnimation": "idle"
+    },
+    {
+      "name": "evil3",
+      "assetPath": "stages/ifo/detonation-picoevil",
+      "position": [
+        1168.58,
+        371.5
+      ],
+      "scale": [
+        0.9370816599732262,
+        0.9370816599732262
+      ],
+      "scroll": [
+        1,
+        1
+      ],
+      "zIndex": 16,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "animType": "sparrow",
+      "animations": [
+        {
+          "name": "idle",
+          "prefix": "Idle",
+          "frameRate": 24,
+          "looped": true,
+          "offsets": [
+            0,
+            0
+          ]
+        }
+      ],
+      "startingAnimation": "idle"
+    },
+    {
+      "name": "evil4",
+      "assetPath": "stages/ifo/detonation-renxevil",
+      "position": [
+        -7.31,
+        740.25
+      ],
+      "scale": [
+        1.0802469135802468,
+        1.0802469135802468
+      ],
+      "scroll": [
+        1,
+        1
+      ],
+      "zIndex": 160,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "animType": "sparrow",
+      "animations": [
+        {
+          "name": "idle",
+          "prefix": "Idle",
+          "frameRate": 24,
+          "looped": true,
+          "offsets": [
+            0,
+            0
+          ]
+        }
+      ],
+      "startingAnimation": "idle"
+    },
+    {
+      "name": "evil5",
+      "assetPath": "stages/ifo/detonation-brendevil",
+      "position": [
+        168.54,
+        284.0
+      ],
+      "scale": [
+        0.672606568832984,
+        0.672606568832984
+      ],
+      "scroll": [
+        1,
+        1
+      ],
+      "zIndex": 150,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "animType": "sparrow",
+      "animations": [
+        {
+          "name": "idle",
+          "prefix": "Idle",
+          "frameRate": 24,
+          "looped": true,
+          "offsets": [
+            0,
+            0
+          ]
+        }
+      ],
+      "startingAnimation": "idle"
+    },
+    {
+      "name": "evil6",
+      "assetPath": "stages/ifo/detonation-shroomevil",
+      "position": [
+        923.45,
+        215.25
+      ],
+      "scale": [
+        0.6936579841449604,
+        0.6936579841449604
+      ],
+      "scroll": [
+        1,
+        1
+      ],
+      "zIndex": 17,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "animType": "sparrow",
+      "animations": [
+        {
+          "name": "idle",
+          "prefix": "Idle",
+          "frameRate": 24,
+          "looped": true,
+          "offsets": [
+            0,
+            0
+          ]
+        }
+      ],
+      "startingAnimation": "idle"
+    },
+    {
+      "name": "fire",
+      "assetPath": "stages/ifo/detonation-literalfire",
+      "position": [
+        598.32,
+        81.92
+      ],
+      "scale": [
+        1.16869918699187,
+        1.16869918699187
+      ],
+      "scroll": [
+        1,
+        1
+      ],
+      "zIndex": 151,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "animType": "sparrow",
+      "animations": [
+        {
+          "name": "idle",
+          "prefix": "Fire",
+          "frameRate": 24,
+          "looped": true,
+          "offsets": [
+            0,
+            0
+          ]
+        }
+      ],
+      "startingAnimation": "idle"
+    },
+    {
+      "name": "evil7",
+      "assetPath": "stages/ifo/detonation-spevil",
+      "position": [
+        499.01,
+        350.67
+      ],
+      "scale": [
+        0.7092198581560284,
+        0.7092198581560284
+      ],
+      "scroll": [
+        1,
+        1
+      ],
+      "zIndex": 152,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "animType": "sparrow",
+      "animations": [
+        {
+          "name": "idle",
+          "prefix": "Idle",
+          "frameRate": 24,
+          "looped": true,
+          "offsets": [
+            0,
+            0
+          ]
+        }
+      ],
+      "startingAnimation": "idle"
+    },
+    {
+      "name": "ember0",
+      "assetPath": "stages/ifo/detonation-fireparticle",
+      "position": [
+        -73.6,
+        -283.6
+      ],
+      "scale": [
+        1.6,
+        1.6
+      ],
+      "scroll": [
+        1,
+        1
+      ],
+      "zIndex": 400,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "animType": "sparrow",
+      "animations": [
+        {
+          "name": "idle",
+          "prefix": "FireParticle",
+          "frameRate": 18,
+          "looped": true,
+          "offsets": [
+            0,
+            0
+          ]
+        }
+      ],
+      "startingAnimation": "idle"
+    },
+    {
+      "name": "ember1",
+      "assetPath": "stages/ifo/detonation-fireparticle",
+      "position": [
+        301.4,
+        -33.6
+      ],
+      "scale": [
+        1.6,
+        1.6
+      ],
+      "scroll": [
+        1,
+        1
+      ],
+      "zIndex": 401,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "animType": "sparrow",
+      "animations": [
+        {
+          "name": "idle",
+          "prefix": "FireParticle",
+          "frameRate": 19,
+          "looped": true,
+          "offsets": [
+            0,
+            0
+          ]
+        }
+      ],
+      "startingAnimation": "idle"
+    },
+    {
+      "name": "ember2",
+      "assetPath": "stages/ifo/detonation-fireparticle",
+      "position": [
+        1176.4,
+        -158.6
+      ],
+      "scale": [
+        1.6,
+        1.6
+      ],
+      "scroll": [
+        1,
+        1
+      ],
+      "zIndex": 402,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "animType": "sparrow",
+      "animations": [
+        {
+          "name": "idle",
+          "prefix": "FireParticle",
+          "frameRate": 20,
+          "looped": true,
+          "offsets": [
+            0,
+            0
+          ]
+        }
+      ],
+      "startingAnimation": "idle"
+    },
+    {
+      "name": "ember3",
+      "assetPath": "stages/ifo/detonation-fireparticle",
+      "position": [
+        -531.93,
+        466.4
+      ],
+      "scale": [
+        1.6,
+        1.6
+      ],
+      "scroll": [
+        1,
+        1
+      ],
+      "zIndex": 403,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "animType": "sparrow",
+      "animations": [
+        {
+          "name": "idle",
+          "prefix": "FireParticle",
+          "frameRate": 21,
+          "looped": true,
+          "offsets": [
+            0,
+            0
+          ]
+        }
+      ],
+      "startingAnimation": "idle"
+    },
+    {
+      "name": "ember4",
+      "assetPath": "stages/ifo/detonation-fireparticle",
+      "position": [
+        801.4,
+        841.4
+      ],
+      "scale": [
+        1.6,
+        1.6
+      ],
+      "scroll": [
+        1,
+        1
+      ],
+      "zIndex": 404,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "animType": "sparrow",
+      "animations": [
+        {
+          "name": "idle",
+          "prefix": "FireParticle",
+          "frameRate": 22,
+          "looped": true,
+          "offsets": [
+            0,
+            0
+          ]
+        }
+      ],
+      "startingAnimation": "idle"
+    },
+    {
+      "name": "ember5",
+      "assetPath": "stages/ifo/detonation-fireparticle",
+      "position": [
+        -781.93,
+        -75.27
+      ],
+      "scale": [
+        1.6,
+        1.6
+      ],
+      "scroll": [
+        1,
+        1
+      ],
+      "zIndex": 405,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "animType": "sparrow",
+      "animations": [
+        {
+          "name": "idle",
+          "prefix": "FireParticle",
+          "frameRate": 23,
+          "looped": true,
+          "offsets": [
+            0,
+            0
+          ]
+        }
+      ],
+      "startingAnimation": "idle"
+    },
+    {
+      "name": "ember6",
+      "assetPath": "stages/ifo/detonation-fireparticle",
+      "position": [
+        1426.4,
+        216.4
+      ],
+      "scale": [
+        1.6,
+        1.6
+      ],
+      "scroll": [
+        1,
+        1
+      ],
+      "zIndex": 406,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "animType": "sparrow",
+      "animations": [
+        {
+          "name": "idle",
+          "prefix": "FireParticle",
+          "frameRate": 24,
+          "looped": true,
+          "offsets": [
+            0,
+            0
+          ]
+        }
+      ],
+      "startingAnimation": "idle"
+    },
+    {
+      "name": "ember7",
+      "assetPath": "stages/ifo/detonation-fireparticle",
+      "position": [
+        134.73,
+        674.73
+      ],
+      "scale": [
+        1.6,
+        1.6
+      ],
+      "scroll": [
+        1,
+        1
+      ],
+      "zIndex": 407,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "animType": "sparrow",
+      "animations": [
+        {
+          "name": "idle",
+          "prefix": "FireParticle",
+          "frameRate": 25,
+          "looped": true,
+          "offsets": [
+            0,
+            0
+          ]
+        }
+      ],
+      "startingAnimation": "idle"
+    }
+  ],
+  "characters": {
+    "bf": {
+      "zIndex": 300,
+      "position": [
+        0,
+        0
+      ],
+      "cameraOffsets": [
+        0,
+        0
+      ]
+    },
+    "dad": {
+      "zIndex": 200,
+      "position": [
+        0,
+        0
+      ],
+      "cameraOffsets": [
+        0,
+        0
+      ]
+    },
+    "gf": {
+      "zIndex": 100,
+      "position": [
+        0,
+        0
+      ],
+      "cameraOffsets": [
+        0,
+        0
+      ],
+      "scroll": [
+        0.95,
+        0.95
+      ]
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "version": "1.0.0",
+  "name": "overcorruptedwhitty",
+  "assetPath": "dialogue/ifo/overcorruptedwhitty-dialogue",
+  "flipX": false,
+  "isPixel": false,
+  "offsets": [
+    -371.7,
+    -50.2
+  ],
+  "scale": 0.875,
+  "animations": [
+    {
+      "name": "ouch",
+      "prefix": "OvercorruptedHurt_Loop instancia 1",
+      "offsets": [
+        0,
+        0
+      ],
+      "looped": true,
+      "frameRate": 24
+    },
+    {
+      "name": "mad",
+      "prefix": "OvercorruptedMenace_Loop instancia 1",
+      "offsets": [
+        0,
+        0
+      ],
+      "looped": true,
+      "frameRate": 24
+    }
+  ]
+}

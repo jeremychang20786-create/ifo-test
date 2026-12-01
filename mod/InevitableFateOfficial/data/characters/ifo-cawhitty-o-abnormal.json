@@ -1,0 +1,100 @@
+{
+  "version": "1.0.0",
+  "name": "CAWhitty",
+  "renderType": "sparrow",
+  "assetPath": "characters/ifo/cawhitty-assets-7e5749",
+  "scale": 1.414642857142857,
+  "isPixel": false,
+  "flipX": false,
+  "singTime": 4.4,
+  "danceEvery": 2,
+  "offsets": [
+    119.894,
+    372.726
+  ],
+  "cameraOffsets": [
+    319.61,
+    427.27
+  ],
+  "startingAnimation": "idle",
+  "healthIcon": {
+    "id": "ifo-awhitty",
+    "isPixel": false,
+    "scale": 1.0,
+    "flipX": false,
+    "offsets": [
+      0,
+      0
+    ]
+  },
+  "death": {
+    "cameraOffsets": [
+      0,
+      0
+    ],
+    "cameraZoom": 1.0,
+    "preTransitionDelay": 0.0
+  },
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "CAWhitty idle",
+      "offsets": [
+        0.7068921989396617,
+        0.0
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singUP",
+      "prefix": "CAWhitty up",
+      "offsets": [
+        -14.137843978793235,
+        35.344609946983084
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "CAWhitty left",
+      "offsets": [
+        -21.206765968189853,
+        0.0
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "CAWhitty right",
+      "offsets": [
+        -36.05150214592275,
+        0.0
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "CAWhitty down",
+      "offsets": [
+        -28.27568795758647,
+        -66.4478667003282
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    }
+  ]
+}

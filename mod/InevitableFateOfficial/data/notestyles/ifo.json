@@ -1,0 +1,292 @@
+{
+  "version": "1.1.0",
+  "name": "Inevitable Fate (official)",
+  "author": "Inevitable Fate Team",
+  "fallback": "funkin",
+  "assets": {
+    "note": {
+      "assetPath": "shared:notes/ifo/notes",
+      "scale": 0.7,
+      "data": {
+        "left": {
+          "prefix": "purple0"
+        },
+        "down": {
+          "prefix": "blue0"
+        },
+        "up": {
+          "prefix": "green0"
+        },
+        "right": {
+          "prefix": "red0"
+        }
+      }
+    },
+    "noteStrumline": {
+      "assetPath": "shared:notes/ifo/notes",
+      "scale": 0.7,
+      "offsets": [
+        0,
+        0
+      ],
+      "data": {
+        "leftStatic": {
+          "prefix": "arrowLEFT"
+        },
+        "leftPress": {
+          "prefix": "left press"
+        },
+        "leftConfirm": {
+          "prefix": "left confirm"
+        },
+        "leftConfirmHold": {
+          "prefix": "left confirm"
+        },
+        "downStatic": {
+          "prefix": "arrowDOWN"
+        },
+        "downPress": {
+          "prefix": "down press"
+        },
+        "downConfirm": {
+          "prefix": "down confirm"
+        },
+        "downConfirmHold": {
+          "prefix": "down confirm"
+        },
+        "upStatic": {
+          "prefix": "arrowUP"
+        },
+        "upPress": {
+          "prefix": "up press"
+        },
+        "upConfirm": {
+          "prefix": "up confirm"
+        },
+        "upConfirmHold": {
+          "prefix": "up confirm"
+        },
+        "rightStatic": {
+          "prefix": "arrowRIGHT"
+        },
+        "rightPress": {
+          "prefix": "right press"
+        },
+        "rightConfirm": {
+          "prefix": "right confirm"
+        },
+        "rightConfirmHold": {
+          "prefix": "right confirm"
+        }
+      }
+    },
+    "holdNote": {
+      "assetPath": "shared:notes/ifo/hold",
+      "scale": 0.7,
+      "data": {}
+    },
+    "noteSplash": {
+      "assetPath": "shared:notes/ifo-splash/noteSplashes",
+      "alpha": 0.6,
+      "offsets": [
+        -6,
+        -33
+      ],
+      "data": {
+        "enabled": true,
+        "leftSplashes": [
+          {
+            "prefix": "note splash purple 1"
+          },
+          {
+            "prefix": "note splash purple 2"
+          }
+        ],
+        "downSplashes": [
+          {
+            "prefix": "note splash blue 1"
+          },
+          {
+            "prefix": "note splash blue 2"
+          }
+        ],
+        "upSplashes": [
+          {
+            "prefix": "note splash green 1"
+          },
+          {
+            "prefix": "note splash green 2"
+          }
+        ],
+        "rightSplashes": [
+          {
+            "prefix": "note splash red 1"
+          },
+          {
+            "prefix": "note splash red 2"
+          }
+        ]
+      }
+    },
+    "holdNoteCover": {
+      "assetPath": "",
+      "offsets": [
+        0,
+        0
+      ],
+      "data": {
+        "enabled": true,
+        "left": {
+          "assetPath": "shared:holdCoverPurple",
+          "start": {
+            "prefix": "holdCoverStartPurple"
+          },
+          "hold": {
+            "prefix": "holdCoverPurple"
+          },
+          "end": {
+            "prefix": "holdCoverEndPurple"
+          }
+        },
+        "right": {
+          "assetPath": "shared:holdCoverRed",
+          "start": {
+            "prefix": "holdCoverStartRed"
+          },
+          "hold": {
+            "prefix": "holdCoverRed"
+          },
+          "end": {
+            "prefix": "holdCoverEndRed"
+          }
+        },
+        "up": {
+          "assetPath": "shared:holdCoverGreen",
+          "start": {
+            "prefix": "holdCoverStartGreen"
+          },
+          "hold": {
+            "prefix": "holdCoverGreen"
+          },
+          "end": {
+            "prefix": "holdCoverEndGreen"
+          }
+        },
+        "down": {
+          "assetPath": "shared:holdCoverBlue",
+          "start": {
+            "prefix": "holdCoverStartBlue"
+          },
+          "hold": {
+            "prefix": "holdCoverBlue"
+          },
+          "end": {
+            "prefix": "holdCoverEndBlue"
+          }
+        }
+      }
+    },
+    "countdownThree": {
+      "data": {
+        "audioPath": "shared:gameplay/countdown/ifo/introTHREE"
+      },
+      "assetPath": null,
+      "scale": 1.0,
+      "isPixel": false
+    },
+    "countdownTwo": {
+      "data": {
+        "audioPath": "shared:gameplay/countdown/ifo/introTWO"
+      },
+      "assetPath": "shared:ui/countdown/ifo/ready",
+      "scale": 1.0,
+      "isPixel": false
+    },
+    "countdownOne": {
+      "data": {
+        "audioPath": "shared:gameplay/countdown/ifo/introONE"
+      },
+      "assetPath": "shared:ui/countdown/ifo/set",
+      "scale": 1.0,
+      "isPixel": false
+    },
+    "countdownGo": {
+      "data": {
+        "audioPath": "shared:gameplay/countdown/ifo/introGO"
+      },
+      "assetPath": "shared:ui/countdown/ifo/go",
+      "scale": 1.0,
+      "isPixel": false
+    },
+    "judgementSick": {
+      "assetPath": "default:ui/popup/ifo/sick",
+      "scale": 0.65,
+      "isPixel": false
+    },
+    "judgementGood": {
+      "assetPath": "default:ui/popup/ifo/good",
+      "scale": 0.65,
+      "isPixel": false
+    },
+    "judgementBad": {
+      "assetPath": "default:ui/popup/ifo/bad",
+      "scale": 0.65,
+      "isPixel": false
+    },
+    "judgementShit": {
+      "assetPath": "default:ui/popup/ifo/shit",
+      "scale": 0.65,
+      "isPixel": false
+    },
+    "comboNumber0": {
+      "assetPath": "default:ui/popup/ifo/num0",
+      "isPixel": false,
+      "scale": 0.45
+    },
+    "comboNumber1": {
+      "assetPath": "default:ui/popup/ifo/num1",
+      "isPixel": false,
+      "scale": 0.45
+    },
+    "comboNumber2": {
+      "assetPath": "default:ui/popup/ifo/num2",
+      "isPixel": false,
+      "scale": 0.45
+    },
+    "comboNumber3": {
+      "assetPath": "default:ui/popup/ifo/num3",
+      "isPixel": false,
+      "scale": 0.45
+    },
+    "comboNumber4": {
+      "assetPath": "default:ui/popup/ifo/num4",
+      "isPixel": false,
+      "scale": 0.45
+    },
+    "comboNumber5": {
+      "assetPath": "default:ui/popup/ifo/num5",
+      "isPixel": false,
+      "scale": 0.45
+    },
+    "comboNumber6": {
+      "assetPath": "default:ui/popup/ifo/num6",
+      "isPixel": false,
+      "scale": 0.45
+    },
+    "comboNumber7": {
+      "assetPath": "default:ui/popup/ifo/num7",
+      "isPixel": false,
+      "scale": 0.45
+    },
+    "comboNumber8": {
+      "assetPath": "default:ui/popup/ifo/num8",
+      "isPixel": false,
+      "scale": 0.45
+    },
+    "comboNumber9": {
+      "assetPath": "default:ui/popup/ifo/num9",
+      "isPixel": false,
+      "scale": 0.45
+    }
+  }
+}

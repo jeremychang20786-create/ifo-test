@@ -1,0 +1,67 @@
+{
+  "version": "1.0.0",
+  "name": "IFO bubble right",
+  "assetPath": "dialogue/ifo/speech_bubble_right",
+  "flipX": false,
+  "flipY": false,
+  "isPixel": false,
+  "offsets": [
+    -602,
+    -38
+  ],
+  "scale": 1.8056640624999998,
+  "text": {
+    "offsets": [
+      136,
+      173
+    ],
+    "width": 920,
+    "size": 34,
+    "color": "#FFFFFF",
+    "shadowColor": "#00000000",
+    "shadowWidth": 0,
+    "fontFamily": "VCR OSD Mono"
+  },
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "speech bubble normal",
+      "offsets": [
+        0,
+        0
+      ],
+      "looped": true,
+      "frameRate": 24
+    },
+    {
+      "name": "normal",
+      "prefix": "speech bubble normal",
+      "offsets": [
+        0,
+        0
+      ],
+      "looped": true,
+      "frameRate": 24
+    },
+    {
+      "name": "enter",
+      "prefix": "Speech Bubble Normal Open",
+      "offsets": [
+        0,
+        0
+      ],
+      "looped": false,
+      "frameRate": 24
+    },
+    {
+      "name": "angry",
+      "prefix": "AHH speech bubble",
+      "offsets": [
+        0,
+        0
+      ],
+      "looped": true,
+      "frameRate": 24
+    }
+  ]
+}

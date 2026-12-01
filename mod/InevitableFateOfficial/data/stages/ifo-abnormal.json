@@ -1,0 +1,86 @@
+{
+  "version": "1.0.1",
+  "name": "Abnormal",
+  "cameraZoom": 0.82,
+  "props": [
+    {
+      "name": "wall",
+      "assetPath": "stages/ifo/abnormal-ab2wall",
+      "position": [
+        -505.0,
+        -435.0
+      ],
+      "scale": [
+        1.2,
+        1.2
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 10,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0
+    },
+    {
+      "name": "floor",
+      "assetPath": "stages/ifo/abnormal-ab2floor",
+      "position": [
+        -505.0,
+        -435.0
+      ],
+      "scale": [
+        1.2,
+        1.2
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 11,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 0.6
+    }
+  ],
+  "characters": {
+    "bf": {
+      "zIndex": 300,
+      "position": [
+        0,
+        0
+      ],
+      "cameraOffsets": [
+        0,
+        0
+      ]
+    },
+    "dad": {
+      "zIndex": 200,
+      "position": [
+        0,
+        0
+      ],
+      "cameraOffsets": [
+        0,
+        0
+      ]
+    },
+    "gf": {
+      "zIndex": 100,
+      "position": [
+        0,
+        0
+      ],
+      "cameraOffsets": [
+        0,
+        0
+      ],
+      "scroll": [
+        0.95,
+        0.95
+      ]
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "version": "1.0.0",
+  "backdrop": {
+    "type": "solid",
+    "color": "#FF000000",
+    "fadeTime": 0.5
+  },
+  "outro": {
+    "type": "fade",
+    "fadeTime": 0.5
+  },
+  "dialogue": [
+    {
+      "speaker": "ifo-endlesscyclewhitty",
+      "speakerAnimation": "scared",
+      "box": "ifo-bubble-left",
+      "boxAnimation": "normal",
+      "text": [
+        "(Well, I guess we can't hide from these things forever)"
+      ],
+      "speed": 0.83
+    },
+    {
+      "speaker": "ifo-bfcorrupted",
+      "speakerAnimation": "cbf",
+      "box": "ifo-bubble-right",
+      "boxAnimation": "normal",
+      "text": [
+        "..."
+      ],
+      "speed": 0.3
+    },
+    {
+      "speaker": "ifo-endlesscyclewhitty",
+      "speakerAnimation": "curious",
+      "box": "ifo-bubble-left",
+      "boxAnimation": "normal",
+      "text": [
+        "Let me guess, you are one more of those 'Corrupted Things' around the city..."
+      ],
+      "speed": 1.0
+    },
+    {
+      "speaker": "ifo-endlesscyclewhitty",
+      "speakerAnimation": "scared",
+      "box": "ifo-bubble-left",
+      "boxAnimation": "normal",
+      "text": [
+        "*Sigh* ...  I guess I don't have any other choice than fight ya', do I?"
+      ],
+      "speed": 1.0
+    },
+    {
+      "speaker": "ifo-endlesscyclewhitty",
+      "speakerAnimation": "curious",
+      "box": "ifo-bubble-left",
+      "boxAnimation": "normal",
+      "text": [
+        "But... Something feels off..."
+      ],
+      "speed": 0.48
+    },
+    {
+      "speaker": "ifo-endlesscyclewhitty",
+      "speakerAnimation": "normal",
+      "box": "ifo-bubble-left",
+      "boxAnimation": "normal",
+      "text": [
+        "There's something different about you..."
+      ],
+      "speed": 0.83
+    },
+    {
+      "speaker": "ifo-endlesscyclewhitty",
+      "speakerAnimation": "normal",
+      "box": "ifo-bubble-left",
+      "boxAnimation": "normal",
+      "text": [
+        "It seems like you have been like that for a long time by now..."
+      ],
+      "speed": 1.0
+    },
+    {
+      "speaker": "ifo-bfcorrupted",
+      "speakerAnimation": "cbf",
+      "box": "ifo-bubble-right",
+      "boxAnimation": "normal",
+      "text": [
+        "..."
+      ],
+      "speed": 0.3
+    },
+    {
+      "speaker": "ifo-endlesscyclewhitty",
+      "speakerAnimation": "scared",
+      "box": "ifo-bubble-left",
+      "boxAnimation": "normal",
+      "text": [
+        "Ok then... Let's do this."
+      ],
+      "speed": 0.56
+    }
+  ]
+}

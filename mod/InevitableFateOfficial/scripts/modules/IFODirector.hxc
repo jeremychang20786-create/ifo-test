@@ -1,0 +1,1524 @@
+import flixel.FlxG;
+import flixel.FlxSprite;
+import flixel.math.FlxRect;
+import flixel.text.FlxText;
+import flixel.addons.display.FlxRuntimeShader;
+import openfl.filters.ShaderFilter;
+import funkin.Assets;
+import funkin.graphics.video.FunkinVideoSprite;
+import funkin.Conductor;
+import flixel.tweens.FlxTween;
+import flixel.tweens.FlxEase;
+import flixel.util.FlxTimer;
+import funkin.Paths;
+import funkin.Preferences;
+import funkin.audio.FunkinSound;
+import funkin.data.character.CharacterDataParser;
+import funkin.modding.module.Module;
+import funkin.modding.events.ScriptEvent;
+import funkin.play.Countdown;
+import funkin.play.PlayState;
+import funkin.play.GameOverSubState;
+import funkin.play.PlayStatePlaylist;
+import funkin.play.character.CharacterType;
+import funkin.play.cutscene.VideoCutscene;
+import funkin.play.cutscene.CutsceneType;
+import Std;
+import StringTools;
+import Math;
+
+/**
+ * Inevitable Fate (Last Recreation) - replaces the Psych Engine lua of the original build:
+ * character swaps, camera, custom events, note types, cutscenes, dialogue and the Detonation pressure meter.
+ * Only does anything during this mod's songs.
+ */
+class IFODirector extends Module
+{
+  var songs:Map<String, Dynamic> = null;
+  var preload:Map<String, Array<String>> = null;
+  var vars:Map<String, Array<Float>> = null;
+  var blamColors:Map<String, Int> = null;
+  var imgScale:Map<String, Float> = null;
+
+  // ---- per-song state
+  var sid:String = null;
+  var cfg:Dynamic = null;
+  var ready:Bool = false;
+  var cache:Map<String, Dynamic> = null;
+  var seenVideo:Bool = false;
+  var seenDialogue:Bool = false;
+  var seenEnd:Bool = false;
+  // cutscenes already shown this session (cleared when leaving gameplay), so restarts never replay them
+  var played:Dynamic = null;
+  var skipPending:Bool = false;
+  var focusRole:String = 'p';
+  var gfSpeed:Int = 1;
+  var lastBeat:Int = -9999;
+  var startIds:Array<String> = null;
+
+  // scripted look of the official mod, timed from its gameplay footage
+  var fx:Array<Dynamic> = null;
+  var fxIdx:Int = 0;
+  var fxCam:Array<Float> = null;
+  var fxVids:Dynamic = null;
+  var fxOv:Dynamic = null;
+  var fxText:FlxText = null;
+  var fxDark:FlxSprite = null;
+  var mood:FlxRuntimeShader = null;
+  var moodFilter:ShaderFilter = null;
+  var hbBg:FlxSprite = null;
+  var hbOpp:FlxSprite = null;
+  var hbPl:FlxSprite = null;
+  var flash:FlxSprite = null;
+  var flashTween:FlxTween = null;
+  var barTop:FlxSprite = null;
+  var barBottom:FlxSprite = null;
+  var cineOn:Bool = false;
+  var strumBaseY:Array<Float> = [0, 0];
+  var images:Map<String, FlxSprite> = null;
+  var appear:FlxSprite = null;
+  var bgImage:FlxSprite = null;
+  var whiteBg:FlxSprite = null;
+  var blamBlack:FlxSprite = null;
+  var blamLights:Map<String, FlxSprite> = null;
+  var blamThis:Int = 0;
+  var blamColor:Int = 0;
+  var eff:FlxSprite = null;
+  var midVideo:FlxSprite = null;
+  var fire:FlxSprite = null;
+  var pBar:FlxSprite = null;
+  var pMeter:FlxSprite = null;
+  var pFull:FlxSprite = null;
+  var pAttack:FlxSprite = null;
+
+  function new()
+  {
+    super('IFODirector', 5);
+    songs = newMap();
+    preload = newMap();
+    vars = newMap();
+    blamColors = newMap();
+    imgScale = newMap();
+    cache = newMap();
+    images = newMap();
+    blamLights = newMap();
+        songs.set("ifo-endless-cycle", {drain: 0, shift: 40, shake: false, skip: false, video: "ifo-ecs", dialogue: "ifo-ifo-endless-cycle", dialogueDelay: 0.0, endVideo: "", hitHealth: 0.0, pressure: false, fire: false, stage: "EndlessCycle", lockCam: false, customBar: true, fx: [[-10000, "vid", "smoke", 0.45, 1, 0, 6], [-10000, "cam", 0.84, 717, 463, 0], [3692, "bop", 2], [11077, "bop", 4], [18000, "zoom", 0.753, 1.0], [18462, "bop", 2], [31750, "mood", 0.9, 0.75, 0], [36923, "bop", 4], [44308, "bop", 2], [48500, "mood", 0, 0, 0], [62769, "bop", 4], [74000, "vidoff", "smoke"], [74000, "dark", 0.8, 1.5], [75600, "ov", "static", 0.7, 0], [75600, "hide", "back,floor,darkness", 0], [75600, "hide", "ocback,ocfloor", 1], [75600, "dark", 0, 0.5], [75600, "flash", 0.5], [76100, "ov", "static", 0, 0.2], [94000, "dark", 1, 1.0]], camX: -82.0, camY: -20.0});
+    preload.set("ifo-endless-cycle", ["ifo-cbf-p-endlesscycle", "ifo-cbf-pinkglow2-p-endlesscycle", "ifo-no-gf-g-endlesscycle", "ifo-ocwhitty-o-endlesscycle", "ifo-whitty-o-endlesscycle"]);
+    songs.set("ifo-overcorrupted", {drain: 0.005, shift: 40, shake: false, skip: false, video: "", dialogue: "ifo-ifo-overcorrupted", dialogueDelay: 0.0, endVideo: "", hitHealth: 0.0, pressure: false, fire: false, stage: "OverCorrupted", lockCam: false, customBar: true, fx: [[-10000, "vid", "smokevin", 0.8, 1, 9, 4], [-10000, "dark", 1, 0], [400, "dark", 0, 1.4], [2667, "bop", 2], [8000, "bop", 4], [24000, "bop", 2], [29333, "bop", 4], [37750, "snd", "OvercorruptedHurt", 1], [37750, "vid", "wave", 0.25, 1, 12, 5], [37750, "mood", 1, 0, 0], [58500, "vidoff", "wave"], [58500, "snd", "OvercorruptedUncorrupt", 1], [58500, "mood", 0, 0, 0], [77333, "dark", 0.45, 1], [96000, "dark", 0.9, 2.5], [101000, "dark", 0, 0.25], [104000, "bop", 2], [133333, "bop", 4], [133333, "bop", 1], [141333, "bop", 4], [145250, "dark", 1, 1.0]], camX: -19.0, camY: -6.0});
+    preload.set("ifo-overcorrupted", ["ifo-cbf-pinkglow2-p-overcorrupted", "ifo-no-gf-g-overcorrupted", "ifo-ocwhitty-o-overcorrupted", "ifo-ocwhitty2-o-overcorrupted", "ifo-ocwhitty3-o-overcorrupted", "ifo-ocwhitty4-o-overcorrupted"]);
+    songs.set("ifo-deadly-blast", {drain: 0.012, shift: 40, shake: true, skip: false, video: "ifo-deadlyblast", dialogue: "ifo-ifo-deadly-blast", dialogueDelay: 0.0, endVideo: "ifo-dbaftermath", hitHealth: 0.0, pressure: false, fire: false, stage: "DeadlyBlast", lockCam: false, customBar: true, fx: [[-10000, "hide", "bg,glow,fire,corrupt", 0], [-10000, "hide", "wallD", 1], [-10000, "cam", 0.428, 843, 354, 0], [-10000, "mood", 1, 0.85, 1.2], [3500, "cam", 0.66, 786, 494, 1.2], [7750, "vid", "sparks", 0.9, 1, 0, 6], [7750, "cam", 0.88, 665, 505, 0], [7750, "mood", 0, 0, 0], [7750, "outline", 1], [8727, "bop", 2], [15545, "ov", "borde", 0.8, 0.5], [15545, "uncam"], [15545, "hide", "wallD", 0], [15545, "hide", "wallN", 1], [15545, "hide", "glow,fire", 1], [15545, "hide", "bg", 0.4], [15545, "hide", "corrupt", 1], [15545, "outline", 0], [15545, "mood", 0, 0, 0], [15545, "flash", 0.4], [34909, "bop", 4], [35500, "ov", "borde", 0, 0.3], [35500, "ov", "thunder", 0.6, 0.2], [35500, "vidoff", "sparks"], [35500, "mood", 1, 0.3, 0.9], [52250, "ov", "vwhite", 1, 1.75], [52600, "ov", "thunder", 0, 0.2], [56000, "vid", "stop", 1, 0, 9, 1901], [58909, "bop", 2], [60750, "ov", "static", 0.7, 0], [60750, "ov", "borde", 0.8, 0.5], [60750, "vid", "sparks", 0.9, 1, 0, 6], [60750, "vidoff", "stop"], [60750, "ov", "vwhite", 0, 0], [60750, "mood", 0, 0, 0], [60750, "flash", 0.6], [61250, "ov", "static", 0, 0.2], [71600, "ov", "crack3", 1, 0], [75600, "ov", "crack5", 1, 0], [75600, "ov", "crack3", 0, 0], [80600, "ov", "crack5", 0, 0.4], [94600, "ov", "crack4", 1, 0], [96000, "bop", 4], [97600, "ov", "crack5", 1, 0], [97600, "ov", "crack4", 0, 0], [100600, "ov", "crack5", 0, 0.4], [102750, "ov", "borde", 0, 0.3], [102750, "vidoff", "sparks"], [102750, "cam", 0.8, 750, 206, 0], [102750, "hide", "bg,glow,fire,corrupt,wallN", 0], [102750, "hide", "wallD", 1], [102750, "mood", 1, 0.85, 1.2], [115250, "dark", 1, 0], [118750, "cam", 0.66, 878, 395, 0], [118750, "dark", 0, 0], [118750, "mood", 0, 0, 0], [118750, "outline", 1], [121500, "ov", "borde", 1, 0.5], [121500, "uncam"], [121500, "hide", "wallD", 0], [121500, "hide", "glow,fire,corrupt,wallN", 1], [121500, "hide", "bg", 0.4], [121500, "outline", 0], [121500, "flash", 0.5], [122000, "vid", "fire", 0.85, 1, 0, 6], [122182, "bop", 2], [137750, "snd", "DBExplosion", 1], [137750, "flash", 2.5], [139636, "bop", 4]], camX: -451.0, camY: 2.0});
+    preload.set("ifo-deadly-blast", ["ifo-blastwhitty-o-deadlyblast", "ifo-cbf-db-p-deadlyblast", "ifo-dbwhitty-o-deadlyblast", "ifo-no-gf-g-deadlyblast"]);
+    songs.set("ifo-cycles-end", {drain: 0, shift: 40, shake: false, skip: false, video: "ifo-cycles-end-cutscene", dialogue: "", dialogueDelay: 0.0, endVideo: "", hitHealth: 0.0, pressure: false, fire: false, stage: "CyclesEnd", lockCam: false, customBar: true, fx: [[-10000, "vid", "snow", 0.7, 1, 0, 5], [-10000, "vid", "scope", 0.5, 1, 0, 6], [-10000, "cam", 0.63, 475, 349, 0], [-10000, "ov", "tint", 0.15, 0], [6000, "cam", 0.95, 832, 441, 1.5], [8000, "uncam"], [121500, "dark", 1, 1.0]], camX: 250.0, camY: 38.0});
+    preload.set("ifo-cycles-end", ["ifo-cbf-p-cyclesend", "ifo-cewhitty-o-cyclesend", "ifo-egf-g-cyclesend"]);
+    songs.set("ifo-abnormal", {drain: 0.005, shift: 40, shake: false, skip: false, video: "", dialogue: "", dialogueDelay: 0.0, endVideo: "", hitHealth: 0.0, pressure: false, fire: false, stage: "Abnormal", lockCam: false, customBar: true, fx: [[30000, "ov", "whitelo", 1, 1.0], [31500, "cam", 0.8, 650, 500, 0.4], [34250, "ov", "whitelo", 0, 0.6], [34250, "dark", 1, 0.6], [35250, "dark", 0, 0.4], [35250, "ov", "whitelo", 1, 0.4], [35750, "ov", "whitelo", 0, 0.6], [81000, "ov", "whitelo", 1, 1.0], [81500, "ov", "thunder", 0.5, 0.2], [81500, "ov", "experiment", 0.4, 0.2], [81500, "vid", "vhs", 0.25, 1, 12, 5], [81500, "mood", 1, 0, 0], [83750, "ov", "whitelo", 0, 0.6], [84000, "uncam"], [105000, "ov", "whitelo", 1, 1.0], [107750, "ov", "whitelo", 0, 0.6], [108000, "ov", "static", 0.6, 0], [108000, "cam", 0.8, 650, 500, 0.4], [108250, "ov", "thunder", 0, 0.3], [108250, "ov", "experiment", 0, 0.3], [108250, "vidoff", "vhs"], [108250, "mood", 0, 0, 0], [108500, "ov", "static", 0, 0.2], [130750, "flash", 1], [132000, "ov", "static", 0.6, 0], [132000, "uncam"], [132500, "ov", "static", 0, 0.2], [132500, "dark", 1, 0], [133250, "dark", 0, 0], [145250, "dark", 1, 1.0]], camX: 185.0, camY: 5.0});
+    preload.set("ifo-abnormal", ["ifo-awhitty-o-abnormal", "ifo-cawhitty-o-abnormal", "ifo-cawhitty2-o-abnormal", "ifo-cbf-abnormal-p-abnormal", "ifo-cbf-glow-p-abnormal", "ifo-cbf-p-abnormal", "ifo-egf-g-abnormal", "ifo-egfm-floating-g-abnormal", "ifo-egfm-g-abnormal"]);
+    songs.set("ifo-detonation", {drain: 0.011, shift: 40, shake: false, skip: false, video: "ifo-detonation-cutscene", dialogue: "", dialogueDelay: 0.0, endVideo: "ifo-despairfight", hitHealth: 0.0, pressure: true, fire: false, stage: "Detonation", lockCam: false, customBar: true, fx: [[-10000, "hide", "bg,limos,wall", 0], [-10000, "gf", 0], [-10000, "hide", "evil0,evil1,evil2,evil3,evil4,evil5,evil6,evil7,fire,ember0,ember1,ember2,ember3,ember4,ember5,ember6,ember7", 0], [-10000, "vid", "rain", 0.8, 1, 0, 6], [-10000, "dark", 1, 0], [-10000, "cam", 0.671, 384, 473, 0], [2000, "dark", 0.45, 2.5], [13750, "ov", "gftake", 0.7, 0.3], [13750, "gf", 1], [13750, "vidoff", "rain"], [13750, "dark", 0, 0.5], [13750, "vid", "zoom", 0.9, 1, 0, 6], [16000, "ov", "gftake", 0, 1.0], [21750, "ov", "corrupt", 0.8, 0], [21750, "hide", "bg,limos", 0.3], [21750, "hide", "wall", 0.5], [21750, "vid", "sparks", 0.6, 1, 0, 7], [21750, "flash", 1], [21750, "hide", "evil0,evil1,evil2,evil3,evil4,evil5,evil6,evil7,fire,ember0,ember1,ember2,ember3,ember4,ember5,ember6,ember7", 1], [21750, "cam", 0.48, 294, 459, 0], [22250, "ov", "corrupt", 0, 0.6], [31000, "zoom", 0.72, 0.6], [75907, "bop", 2], [80372, "bop", 4], [82605, "bop", 2], [87070, "bop", 4], [100000, "cam", 0.48, 294, 459, 0.6], [112000, "zoom", 0.72, 0.6], [126000, "cam", 0.48, 294, 459, 0.6], [128000, "hide", "fire", 0], [131721, "bop", 2], [136186, "bop", 4], [140000, "hide", "fire", 1], [160000, "zoom", 0.72, 0.6], [174140, "bop", 2], [189767, "bop", 4], [190000, "vid", "vortex", 0.5, 1, 12, 5], [210000, "vidoff", "vortex"], [210000, "dark", 0.5, 2]], camX: -141.0, camY: 145.0});
+    preload.set("ifo-detonation", ["ifo-cbf-p-detonation", "ifo-dwhitty-o-detonation", "ifo-egf-shit-g-detonation"]);
+    songs.set("ifo-deadly-ballistic", {drain: 0.008, shift: 40, shake: false, skip: false, video: "", dialogue: "", dialogueDelay: 0.0, endVideo: "", hitHealth: 0.0, pressure: false, fire: false, stage: "DeadlyBallistic", lockCam: false, customBar: true, fx: [], camX: 0.0, camY: 0.0});
+    preload.set("ifo-deadly-ballistic", ["ifo-cbfold-p-deadlyballistic", "ifo-deadlyshit-o-deadlyballistic", "ifo-no-gf-g-deadlyballistic"]);
+    songs.set("ifo-detonation-but-yippeee", {drain: 0.01, shift: 0, shake: false, skip: false, video: "", dialogue: "", dialogueDelay: 0.0, endVideo: "", hitHealth: 0.0, pressure: false, fire: false, stage: "DetonationOld", lockCam: false, customBar: true, fx: [], camX: 0.0, camY: 0.0});
+    preload.set("ifo-detonation-but-yippeee", ["ifo-cbf-p-detonationold", "ifo-cyippeee-o-detonationold", "ifo-no-gf-g-detonationold"]);
+    vars.set("ifo-cbf-p-endlesscycle", [272.68, -10.76, 712.0, 437.0, 1.0, 0, 0]);
+    vars.set("ifo-whitty-o-endlesscycle", [-78.04, -310.94, 544.5, 308.0, 1.0, 0, 0]);
+    vars.set("ifo-no-gf-g-endlesscycle", [-382.39, -687.71, 808.5, 492.0, 0.95, 0, 1]);
+    vars.set("ifo-ocwhitty-o-endlesscycle", [-90.75, -290.07, 464.9, 351.8, 1.0, 0, 0]);
+    vars.set("ifo-cbf-pinkglow2-p-endlesscycle", [285.09, -0.96, 665.0, 357.5, 1.0, 0, 0]);
+    vars.set("ifo-cbf-pinkglow2-p-overcorrupted", [285.09, -0.96, 665.0, 357.5, 1.0, 0, 0]);
+    vars.set("ifo-ocwhitty-o-overcorrupted", [-90.75, -290.07, 464.9, 351.8, 1.0, 0, 0]);
+    vars.set("ifo-no-gf-g-overcorrupted", [-382.39, -687.71, 808.5, 492.0, 0.95, 0, 1]);
+    vars.set("ifo-ocwhitty2-o-overcorrupted", [-49.38, -95.12, 457.8, 270.35, 1.0, 0, 0]);
+    vars.set("ifo-ocwhitty3-o-overcorrupted", [-169.85, -351.32, 478.35, 329.9, 1.0, 0, 0]);
+    vars.set("ifo-ocwhitty4-o-overcorrupted", [-125.9, -361.08, 483.85, 288.5, 1.0, 0, 0]);
+    vars.set("ifo-cbf-db-p-deadlyblast", [395.15, -0.96, 1034.0, 509.0, 1.0, 0, 0]);
+    vars.set("ifo-dbwhitty-o-deadlyblast", [-258.75, -613.4, 807.5, 353.5, 1.0, 0, 0]);
+    vars.set("ifo-no-gf-g-deadlyblast", [-379.16, -691.91, 908.5, 362.0, 0.95, 0, 1]);
+    vars.set("ifo-blastwhitty-o-deadlyblast", [-285.53, -666.74, 507.5, 353.5, 1.0, 0, 0]);
+    vars.set("ifo-cbf-p-cyclesend", [272.68, -10.76, 712.0, 437.0, 1.0, 0, 0]);
+    vars.set("ifo-cewhitty-o-cyclesend", [-123.46, -285.82, 452.0, 369.0, 1.0, 0, 0]);
+    vars.set("ifo-egf-g-cyclesend", [153.25, -98.5, 663.0, 563.5, 0.95, 0, 1]);
+    vars.set("ifo-cbf-p-abnormal", [272.68, -10.76, 712.0, 437.0, 1.0, 0, 0]);
+    vars.set("ifo-awhitty-o-abnormal", [-54.89, -289.2, 440.5, 430.0, 1.0, 0, 0]);
+    vars.set("ifo-egf-g-abnormal", [153.25, -98.5, 663.0, 563.5, 0.95, 0, 1]);
+    vars.set("ifo-cawhitty2-o-abnormal", [-366.28, -645.84, 601.25, 357.95, 1.0, 0, 0]);
+    vars.set("ifo-cbf-abnormal-p-abnormal", [210.92, -189.32, 820.0, 361.5, 1.0, 0, 0]);
+    vars.set("ifo-egfm-floating-g-abnormal", [213.75, -206.0, 592.5, 271.0, 0.95, 0, 1]);
+    vars.set("ifo-cawhitty-o-abnormal", [-70.61, -327.27, 439.5, 450.0, 1.0, 0, 0]);
+    vars.set("ifo-cbf-glow-p-abnormal", [285.28, -0.12, 803.5, 475.5, 1.0, 0, 0]);
+    vars.set("ifo-egfm-g-abnormal", [153.25, -98.5, 663.0, 563.5, 0.95, 0, 1]);
+    vars.set("ifo-cbf-p-detonation", [146.95, -3.77, 442.0, 452.0, 1.0, 0, 0]);
+    vars.set("ifo-dwhitty-o-detonation", [-451.48, -378.07, 49.5, 337.5, 1.0, 0, 0]);
+    vars.set("ifo-egf-shit-g-detonation", [-52.5, -55.0, 105.0, 540.0, 0.95, 0, 0]);
+    vars.set("ifo-cbfold-p-deadlyballistic", [163.28, -255.12, 1119.5, 567.5, 1.0, 0, 0]);
+    vars.set("ifo-deadlyshit-o-deadlyballistic", [-203.24, -412.0, 408.0, 381.0, 1.0, 0, 0]);
+    vars.set("ifo-no-gf-g-deadlyballistic", [-379.16, -691.91, 908.5, 362.0, 0.95, 0, 1]);
+    vars.set("ifo-cbf-p-detonationold", [333.22, -3.77, 842.0, 452.0, 1.0, 0, 0]);
+    vars.set("ifo-cyippeee-o-detonationold", [47.0, 410.5, 420.5, 629.5, 1.0, 0, 0]);
+    vars.set("ifo-no-gf-g-detonationold", [-382.39, -685.13, 808.5, 572.0, 0.95, 0, 1]);
+    imgScale.set("black", 1.0);
+    imgScale.set("white", 1.0);
+    imgScale.set("pressure_assets", 1.6640625);
+  }
+
+  // ------------------------------------------------------------------ helpers
+  // "new Map()" isn't allowed in scripts, a map literal is
+  function newMap()
+  {
+    var m = ['_' => null];
+    m.remove('_');
+    return m;
+  }
+
+  // phones are wider than 16:9: V-Slice widens the game (FlxG.width > 1280), so full-screen layers must follow it
+  function fitScreen(s:Dynamic, cover:Bool)
+  {
+    if (s == null || s.frameWidth <= 0 || s.frameHeight <= 0) return;
+    var W = FlxG.width + 4;
+    var H = FlxG.height + 4;
+    if (cover)
+    {
+      var k = Math.max(W / s.frameWidth, H / s.frameHeight);
+      s.setGraphicSize(Math.ceil(s.frameWidth * k), Math.ceil(s.frameHeight * k));
+    }
+    else s.setGraphicSize(W, H);
+    s.updateHitbox();
+    s.setPosition((FlxG.width - s.width) / 2, (FlxG.height - s.height) / 2);
+  }
+
+  function ps()
+  {
+    return PlayState.instance;
+  }
+
+  function isOurSong():Bool
+  {
+    return ready && cfg != null && ps() != null;
+  }
+
+  function roleChar(r:String)
+  {
+    var st = ps()?.currentStage;
+    if (st == null) return null;
+    if (r == 'p') return st.getBoyfriend();
+    if (r == 'o') return st.getDad();
+    return st.getGirlfriend();
+  }
+
+  function roleType(r:String)
+  {
+    if (r == 'p') return CharacterType.BF;
+    if (r == 'o') return CharacterType.DAD;
+    return CharacterType.GF;
+  }
+
+  function place(ch)
+  {
+    if (ch == null) return;
+    var v = vars.get(ch.characterId);
+    if (v == null) return;
+    ch.x = v[0];
+    ch.y = v[1];
+    ch.originalPosition.set(v[0], v[1]);
+    ch.cameraFocusPoint.set(v[2], v[3]);
+    ch.scrollFactor.set(v[4], v[4]);
+    if (ch.characterType == CharacterType.GF) ch.danceEvery = (v[6] == 1 ? 1 : 2) * gfSpeed;
+  }
+
+  function hudSprite(z:Int)
+  {
+    var s = new FlxSprite();
+    s.cameras = [ps().camHUD];
+    s.scrollFactor.set(0, 0);
+    s.zIndex = z;
+    return s;
+  }
+
+  function addToState(s)
+  {
+    ps().add(s);
+    ps().refresh();
+  }
+
+  function addToStage(s, z:Int)
+  {
+    s.zIndex = z;
+    ps().currentStage.add(s);
+    ps().currentStage.refresh();
+  }
+
+  function img(name:String)
+  {
+    return Paths.image('ui/ifo/' + name, 'shared');
+  }
+
+  function tweenAlpha(o, a:Float, d:Float)
+  {
+    if (o == null) return;
+    FlxTween.cancelTweensOf(o, ['alpha']);
+    if (d <= 0.0001) o.alpha = a;
+    else FlxTween.tween(o, {alpha: a}, d);
+  }
+
+  function num(s:String, def:Float):Float
+  {
+    if (s == null || s == '') return def;
+    var f = Std.parseFloat(s);
+    return Math.isNaN(f) ? def : f;
+  }
+
+  // ------------------------------------------------------------------ lifecycle
+  public override function onStateChangeBegin(event)
+  {
+    super.onStateChangeBegin(event);
+    stopFxVideos(true);
+    cleanup();
+  }
+
+  public override function onStateChangeEnd(event)
+  {
+    super.onStateChangeEnd(event);
+    reset();
+    if (played == null || !Std.isOfType(FlxG.state, PlayState)) played = newMap();
+  }
+
+  function once(kind:String):Bool
+  {
+    if (played == null) played = newMap();
+    var key = sid + ':' + kind;
+    if (played.exists(key)) return false;
+    played.set(key, true);
+    return true;
+  }
+
+  function cutsceneBusy():Bool
+  {
+    return VideoCutscene.isPlaying() || ps().currentConversation != null;
+  }
+
+  function reset()
+  {
+    sid = null;
+    cfg = null;
+    ready = false;
+    cache = newMap();
+    seenVideo = false;
+    seenDialogue = false;
+    seenEnd = false;
+    skipPending = false;
+    focusRole = 'p';
+    gfSpeed = 1;
+    lastBeat = -9999;
+    flash = null; flashTween = null; barTop = null; barBottom = null; cineOn = false;
+    images = newMap(); appear = null; bgImage = null; whiteBg = null; blamBlack = null; blamLights = newMap();
+    blamThis = 0; blamColor = 0; pAttack = null; eff = null; midVideo = null; fire = null; pBar = null; pMeter = null; pFull = null;
+    hbBg = null; hbOpp = null; hbPl = null;
+    fxVids = null; fx = null; fxIdx = 0; fxOv = null; fxText = null; fxDark = null; mood = null; moodFilter = null; outlineOn = false; skipBg = null; skipTxt = null; skipShown = false;
+  }
+
+  function cleanup()
+  {
+    if (!ready) return;
+    // characters that were preloaded but are not on stage right now would leak
+    var onStage = [roleChar('p'), roleChar('o'), roleChar('g')];
+    for (id in cache.keys())
+    {
+      var ch = cache.get(id);
+      if (ch != null && !onStage.contains(ch)) ch.destroy();
+    }
+    cache = newMap();
+    ready = false;
+  }
+
+  function setup()
+  {
+    if (ready || ps() == null || ps().currentSong == null || ps().currentStage == null) return;
+    sid = ps().currentSong.id;
+    cfg = songs.get(sid);
+    if (cfg == null) return;
+    ready = true;
+    var st = ps().currentStage;
+
+    startIds = [];
+    for (r in ['p', 'o', 'g'])
+    {
+      var ch = roleChar(r);
+      startIds.push(ch != null ? ch.characterId : null);
+      if (ch != null)
+      {
+        cache.set(ch.characterId, ch);
+        place(ch);
+      }
+    }
+    // Psych preloads every character a song switches to
+    for (id in preload.get(sid))
+    {
+      if (cache.exists(id)) continue;
+      var ch = CharacterDataParser.fetchCharacter(id);
+      if (ch != null)
+      {
+        ch.visible = false;
+        cache.set(id, ch);
+      }
+    }
+
+    strumBaseY = [ps().playerStrumline.y, ps().opponentStrumline.y];
+
+    // the official mod's own health bar (snake bar: Whitty orange on the left, BF pink on the right)
+    if (cfg.customBar)
+    {
+      var bgY = ps().healthBarBG != null ? ps().healthBarBG.y + ps().healthBarBG.height / 2 : 648;
+      hbBg = hudSprite(801);
+      hbBg.loadGraphic(Paths.image('ui/ifo/hb-bg', 'shared'));
+      hbOpp = hudSprite(802);
+      hbOpp.loadGraphic(Paths.image('ui/ifo/hb-opp', 'shared'));
+      hbPl = hudSprite(802);
+      hbPl.loadGraphic(Paths.image('ui/ifo/hb-player', 'shared'));
+      for (s in [hbBg, hbOpp, hbPl])
+      {
+        s.x = FlxG.width / 2 - s.width / 2;
+        s.y = bgY - s.height / 2;
+        addToState(s);
+      }
+    }
+
+    fxSetup();
+
+    // flash (above the HUD) and cinematic bars (under the HUD)
+    flash = hudSprite(2000);
+    flash.makeGraphic(FlxG.width + 4, FlxG.height + 4, 0xFFFFFFFF);
+    flash.alpha = 0;
+    addToState(flash);
+    barTop = hudSprite(760);
+    barTop.makeGraphic(FlxG.width + 4, 120, 0xFF000000);
+    barTop.y = -120;
+    addToState(barTop);
+    barBottom = hudSprite(760);
+    barBottom.makeGraphic(FlxG.width + 4, 120, 0xFF000000);
+    barBottom.y = FlxG.height;
+    addToState(barBottom);
+
+    // badapplelol / Blammed Lights backgrounds (behind the characters)
+    whiteBg = new FlxSprite().makeGraphic(16, 16, 0xFFFFFFFF);
+    whiteBg.scale.set(240, 135);
+    whiteBg.updateHitbox();
+    whiteBg.scrollFactor.set(0, 0);
+    whiteBg.screenCenter();
+    whiteBg.alpha = 0;
+    addToStage(whiteBg, 95);
+    blamBlack = new FlxSprite().makeGraphic(16, 16, blamColors.get('black'));
+    blamBlack.scale.set(240, 135);
+    blamBlack.updateHitbox();
+    blamBlack.scrollFactor.set(0, 0);
+    blamBlack.screenCenter();
+    blamBlack.alpha = 0;
+    addToStage(blamBlack, 94);
+    for (c in ['blue', 'orange', 'green', 'pink', 'red'])
+    {
+      var l = new FlxSprite().makeGraphic(16, 16, blamColors.get(c));
+      l.scale.set(240, 135);
+      l.updateHitbox();
+      l.scrollFactor.set(0, 0);
+      l.screenCenter();
+      l.alpha = 0;
+      l.blend = 9; // multiply
+      l.cameras = [ps().camGame];
+      l.zIndex = 1500;
+      addToState(l);
+      blamLights.set(c, l);
+    }
+
+    if (cfg.stage == 'alley-balls')
+    {
+      // alley-balls.lua: a multiply vignette on the HUD that follows your health
+      eff = hudSprite(700);
+      eff.loadGraphic(Paths.image('ui/ifo/thefunnyeffect', 'shared'));
+      fitScreen(eff, false);
+      eff.blend = 9;
+      addToState(eff);
+    }
+
+    if (cfg.fire)
+    {
+      // data/detonation/Fire.lua
+      fire = new FlxSprite(1050, 250);
+      fire.frames = Paths.getSparrowAtlas('ui/ifo/fire', 'shared');
+      fire.animation.addByPrefix('idle', 'Fire Fire', 24, true);
+      fire.animation.addByPrefix('0', 'Fire Out', 24, true);
+      fire.animation.addByPrefix('1', 'Fire Without', 24, false);
+      var k = imgScale.get('fire');
+      if (k != 1) { fire.scale.set(k, k); fire.updateHitbox(); }
+      fire.animation.play('idle');
+      addToStage(fire, 96);
+    }
+
+    if (cfg.pressure)
+    {
+      // data/detonation/pressure.lua (SPACE, or tap the meter on a phone)
+      pBar = makePressure('pressureBar', 1450, 300);
+      pMeter = makePressure('pressureMeter', 1455, 306);
+      pFull = makePressure('pressureMeterPilled', 1445, 296);
+      pFull.visible = false;
+      pAttack = new FlxSprite(-600, 200);
+      pAttack.frames = Paths.getSparrowAtlas('ui/ifo/pressure_assets', 'shared');
+      pAttack.animation.addByPrefix('nada', 'nada', 24, true);
+      pAttack.animation.addByPrefix('wave', 'pressureAttack', 24, false);
+      var ka = imgScale.get('pressure_assets');
+      if (ka != 1) { pAttack.scale.set(ka, ka); pAttack.updateHitbox(); }
+      pAttack.animation.play('nada');
+      pAttack.cameras = [ps().camGame];
+      pAttack.zIndex = 1390;
+      addToState(pAttack);
+    }
+
+    setFocus(focusRole, true);
+  }
+
+  function makePressure(n:String, x:Float, y:Float)
+  {
+    var s = new FlxSprite(x, y).loadGraphic(img(n));
+    s.scrollFactor.set(0, 0);
+    s.cameras = [ps().camGame];
+    s.zIndex = 1400;
+    addToState(s);
+    return s;
+  }
+
+  // ------------------------------------------------------------------ cutscenes
+  // the dialogue text font ships with the mod; register it so text fields can use it by name
+  // V-Slice dialogue boxes look fonts up by system name, which can miss a font that ships inside a mod.
+  // Point each new box's text at the mod font file directly (falling back to the game's VCR font).
+  var fontBox:Dynamic = null;
+  function fixDialogueFont()
+  {
+    var conv:Dynamic = ps().currentConversation;
+    if (conv == null) return;
+    var box:Dynamic = null;
+    try { box = conv.currentDialogueBox; } catch (e:Dynamic) { return; }
+    if (box == null || box == fontBox) return;
+    fontBox = box;
+    try
+    {
+      var td:Dynamic = box.textDisplay;
+      if (td == null) return;
+      td.font = Paths.font('vcr.ttf');
+      td.size = 34;
+    }
+    catch (e:Dynamic) {}
+  }
+
+  public override function onCountdownStart(event)
+  {
+    super.onCountdownStart(event);
+    setup();
+    if (!isOurSong()) return;
+
+    // cutscenes and dialogue play in Story Mode and Freeplay, once each time the song is picked (not on retry)
+    if (cutsceneBusy())
+    {
+      event.cancel();
+      return;
+    }
+    if (true)
+    {
+      if (cfg.video != '' && !seenVideo && once('video'))
+      {
+        seenVideo = true;
+        event.cancel();
+        VideoCutscene.play(Paths.videos(cfg.video));
+        return;
+      }
+      seenVideo = true;
+      if (cfg.dialogue != '' && !seenDialogue && once('dialogue'))
+      {
+        seenDialogue = true;
+        event.cancel();
+        ps().isInCutscene = true;
+        if (cfg.dialogueDelay > 0)
+          new FlxTimer().start(cfg.dialogueDelay, function(t) { if (ps().currentConversation == null) ps().startConversation(cfg.dialogue); });
+        else
+          ps().startConversation(cfg.dialogue);
+        return;
+      }
+      seenDialogue = true;
+    }
+    if (cfg.skip) skipPending = true;
+  }
+
+  public override function onCountdownStep(event)
+  {
+    super.onCountdownStep(event);
+    if (!isOurSong() || !skipPending) return;
+    // Psych's skipCountdown
+    skipPending = false;
+    event.cancel();
+    Countdown.skipCountdown();
+  }
+
+  public override function onSongEnd(event)
+  {
+    super.onSongEnd(event);
+    if (!isOurSong()) return;
+    if (cfg.endVideo != '' && !seenEnd && !VideoCutscene.isPlaying() && once('end'))
+    {
+      seenEnd = true;
+      event.cancel();
+      VideoCutscene.play(Paths.videos(cfg.endVideo), CutsceneType.ENDING);
+    }
+  }
+
+  public override function onSongRetry(event)
+  {
+    super.onSongRetry(event);
+    if (!isOurSong()) return;
+    resetVisuals();
+  }
+
+  // A retry in V-Slice keeps the state, so undo everything the events changed (Psych reloaded the whole song)
+  function resetVisuals()
+  {
+    fxReset();
+    lastBeat = -9999;
+    gfSpeed = 1;
+    focusRole = 'p';
+    var roles = ['p', 'o', 'g'];
+    for (i in 0...3)
+    {
+      if (startIds != null && startIds[i] != null) changeCharacter(roles[i], startIds[i]);
+      var ch = roleChar(roles[i]);
+      if (ch != null)
+      {
+        FlxTween.cancelTweensOf(ch);
+        ch.color = 0xFFFFFFFF;
+        ch.alpha = 1;
+        ch.visible = true;
+        place(ch);
+      }
+    }
+    for (o in [ps().iconP1, ps().iconP2]) if (o != null) { FlxTween.cancelTweensOf(o); o.color = 0xFFFFFFFF; }
+    for (o in [ps().camHUD, ps().camGame]) if (o != null) { FlxTween.cancelTweensOf(o); o.alpha = 1; }
+    hudBits(1, 0, true);
+    if (flashTween != null) flashTween.cancel();
+    if (flash != null) flash.alpha = 0;
+    if (cineOn) cinematics(false);
+    FlxTween.cancelTweensOf(barTop); FlxTween.cancelTweensOf(barBottom);
+    if (barTop != null) barTop.y = -120;
+    if (barBottom != null) barBottom.y = FlxG.height;
+    ps().playerStrumline.y = strumBaseY[0];
+    ps().opponentStrumline.y = strumBaseY[1];
+    for (n in images.keys()) { var s = images.get(n); FlxTween.cancelTweensOf(s); ps().remove(s, true); s.destroy(); }
+    images = newMap();
+    if (appear != null) { FlxTween.cancelTweensOf(appear); ps().remove(appear, true); appear.destroy(); appear = null; }
+    if (midVideo != null) { ps().remove(midVideo, true); midVideo.destroy(); midVideo = null; }
+    bgChange('');
+    if (whiteBg != null) { FlxTween.cancelTweensOf(whiteBg); whiteBg.alpha = 0; }
+    if (blamBlack != null) { FlxTween.cancelTweensOf(blamBlack); blamBlack.alpha = 0; }
+    for (c in blamLights.keys()) { FlxTween.cancelTweensOf(blamLights.get(c)); blamLights.get(c).alpha = 0; }
+    blamThis = 0;
+    blamColor = 0;
+    if (pMeter != null) pMeter.scale.y = 1;
+    if (fire != null) fire.animation.play('idle');
+    ps().currentCameraZoom = ps().stageZoom;
+    if (cfg.skip) skipPending = true;
+  }
+
+  // ------------------------------------------------------------------ camera (Psych moveCameraSection + note shift)
+  function setFocus(r:String, snap:Bool)
+  {
+    focusRole = r;
+    updateCamera();
+    if (snap) ps().resetCamera(false, true, true);
+  }
+
+  function updateCamera()
+  {
+    var ch = roleChar(focusRole);
+    if (ch == null) return;
+    var v = vars.get(ch.characterId);
+    var tx = v != null ? v[2] : ch.cameraFocusPoint.x;
+    var ty = v != null ? v[3] : ch.cameraFocusPoint.y;
+    if (cfg.lockCam)
+    {
+      // camera sits between the two singers
+      var p = roleChar('p');
+      var o = roleChar('o');
+      var vp = p != null ? vars.get(p.characterId) : null;
+      var vo = o != null ? vars.get(o.characterId) : null;
+      if (vp != null && vo != null)
+      {
+        tx = (vp[2] + vo[2]) / 2 + cfg.camX;
+        ty = (vp[3] + vo[3]) / 2 + cfg.camY;
+      }
+    }
+    // scripted camera shots (intros, close-ups) override whoever is singing
+    if (fxCam != null)
+    {
+      tx = fxCam[0];
+      ty = fxCam[1];
+    }
+    if (cfg.shift > 0)
+    {
+      var a = ch.getCurrentAnimation();
+      if (a != null)
+      {
+        if (StringTools.startsWith(a, 'singLEFT')) tx -= cfg.shift;
+        else if (StringTools.startsWith(a, 'singRIGHT')) tx += cfg.shift;
+        else if (StringTools.startsWith(a, 'singUP')) ty -= cfg.shift;
+        else if (StringTools.startsWith(a, 'singDOWN')) ty += cfg.shift;
+      }
+    }
+    ps().cameraFollowPoint.setPosition(tx, ty);
+  }
+
+  public override function onUpdate(event)
+  {
+    super.onUpdate(event);
+    if (!isOurSong() || ps().subState != null) return;
+    updateSkipButton();
+    fixDialogueFont();
+    updateCamera();
+
+    fxUpdate();
+
+    if (hbBg != null)
+    {
+      var a = ps().iconP1 != null ? ps().iconP1.alpha : 1.0;
+      if (ps().healthBar != null) { ps().healthBar.alpha = 0; ps().healthBar.visible = false; }
+      if (ps().healthBarBG != null) { ps().healthBarBG.alpha = 0; ps().healthBarBG.visible = false; }
+      var w = hbPl.frameWidth;
+      var h = hbPl.frameHeight;
+      var split = w * (1 - Math.max(0, Math.min(2, ps().health)) / 2);
+      hbOpp.clipRect = new FlxRect(0, 0, Math.max(1, split), h);
+      hbPl.clipRect = new FlxRect(split, 0, Math.max(1, w - split), h);
+      hbBg.alpha = a; hbOpp.alpha = a; hbPl.alpha = a;
+      for (s in [hbBg, hbOpp, hbPl]) s.x = FlxG.width / 2 - s.width / 2;
+      var st:Dynamic = ps().scoreText;
+      if (st != null)
+      {
+        st.x = FlxG.width / 2 - st.width / 2;
+        st.y = Math.min(hbBg.y + hbBg.height - 6, FlxG.height - st.height - 4);
+      }
+    }
+
+    if (eff != null) eff.alpha = Preferences.flashingLights ? ps().health / 1.5 : 0;
+
+    if (pMeter != null)
+    {
+      if (pMeter.scale.y >= 1)
+      {
+        pMeter.scale.y = 1;
+        pFull.visible = true;
+        var press = (FlxG.keys != null && FlxG.keys.justPressed.SPACE);
+        if (!press && FlxG.touches != null)
+        {
+          for (t in FlxG.touches.justStarted())
+            if (t.overlaps(pBar, ps().camGame)) press = true;
+        }
+        if (press) pressure();
+      }
+      else
+      {
+        pMeter.scale.y = pMeter.scale.y + 0.001 * event.elapsed * 60;
+        pFull.visible = false;
+      }
+    }
+  }
+
+  function pressure()
+  {
+    ps().health = ps().health + 0.325;
+    pMeter.scale.y = 0;
+    pFull.visible = false;
+    if (pAttack != null) pAttack.animation.play('wave', true);
+    var bf = roleChar('p');
+    if (bf != null && bf.hasAnimation('attack')) bf.playAnimation('attack', true, true);
+    FunkinSound.playOnce(Paths.sound('ifo/pressureScream', 'shared'), 1.0);
+    FunkinSound.playOnce(Paths.sound('ifo/pressureattack', 'shared'), 0.8);
+  }
+
+  public override function onBeatHit(event)
+  {
+    super.onBeatHit(event);
+    if (!isOurSong()) return;
+    var beat = event.beat;
+    if (beat <= lastBeat) return;
+    lastBeat = beat;
+    // Blammed Lights.lua: "curBeat % 4" is always truthy in lua, so this steps every beat
+    if (blamThis == 2) blamThis = 3;
+    else if (blamThis == 3) blamThis = 0;
+    if (fire != null && beat % 2 == 0) fire.animation.play('idle');
+  }
+
+  // ------------------------------------------------------------------ notes
+  public override function onNoteHit(event)
+  {
+    super.onNoteHit(event);
+    if (!isOurSong() || event.note == null) return;
+    var note = event.note;
+    var kind = note.kind;
+    var player = note.noteData.getMustHitNote();
+    var dir = note.noteData.getDirection();
+
+    // Botplay must let the "do not hit" notes go by, like the original mod's bot does
+    if (player && kind == 'ifo-hurt' && ps().isBotPlayMode)
+    {
+      event.cancel();
+      return;
+    }
+
+    if (player)
+    {
+      if (cfg.hitHealth > 0 && event.healthChange > 0) event.healthChange = event.healthChange * (cfg.hitHealth / 0.023);
+      if (kind == 'ifo-balls') FunkinSound.playOnce(Paths.sound('ifo/firenotehit' + FlxG.random.int(1, 3), 'shared'), 0.6);
+      if (kind == 'ifo-red' || kind == 'ifo-dedly')
+      {
+        var bf = roleChar('p');
+        if (bf != null && bf.hasAnimation('dodge')) bf.playAnimation('dodge', true, true);
+        FunkinSound.playOnce(Paths.sound('ifo/shot', 'shared'), 1.0);
+        if (kind == 'ifo-red' && pMeter != null)
+        {
+          pMeter.scale.y = pMeter.scale.y + 0.2;
+          if (pMeter.scale.y >= 1) ps().health = ps().health + 0.0017;
+        }
+      }
+      else if (kind == 'ifo-hurt')
+      {
+        // Psych Hurt Note: hitting it counts as a miss and takes 0.3 health
+        event.healthChange = -0.3;
+        event.isComboBreak = true;
+        event.doesNotesplash = false;
+        var bf = roleChar('p');
+        if (bf != null && bf.hasAnimation('hurt')) bf.playAnimation('hurt', true, true);
+      }
+    }
+    else
+    {
+      if (kind == 'ifo-losing') ps().health = Math.min(2.0, ps().health + 0.02);
+      else if (cfg.drain > 0 && ps().health > 0.1) ps().health = ps().health - cfg.drain;
+      if (cfg.shake)
+      {
+        FlxG.camera.shake(0.005, 1);
+        ps().camHUD.shake(0.005, 0.005);
+      }
+      if (kind == 'ifo-fire' && fire != null)
+      {
+        if (dir == 0 || dir == 1) fire.animation.play('' + dir, true);
+      }
+    }
+    if (kind == 'ifo-duet')
+    {
+      var gf = roleChar('g');
+      if (gf != null)
+      {
+        gf.playAnimation(['singLEFT', 'singDOWN', 'singUP', 'singRIGHT'][dir], true);
+        gf.holdTimer = 0;
+      }
+    }
+  }
+
+  public override function onNoteMiss(event)
+  {
+    super.onNoteMiss(event);
+    if (!isOurSong() || event.note == null) return;
+    var kind = event.note.kind;
+    if (!event.note.noteData.getMustHitNote()) return;
+    if (kind == 'ifo-hurt')
+    {
+      // you're supposed to let these go by
+      event.cancel();
+      return;
+    }
+    if (kind == 'ifo-red' || kind == 'ifo-dedly' || kind == 'ifo-balls')
+    {
+      // Psych set health to exactly half here (which could also heal you); now it only ever takes you down to half
+      FunkinSound.playOnce(Paths.sound('ifo/shot', 'shared'), 1.0);
+      event.healthChange = Math.min(event.healthChange, 1.0 - ps().health);
+    }
+  }
+
+  // ------------------------------------------------------------------ chart events
+  public override function onSongEvent(event)
+  {
+    super.onSongEvent(event);
+    if (!isOurSong()) return;
+    var e = event.eventData;
+    if (e == null || e.eventKind == null || !StringTools.startsWith(e.eventKind, 'IFO ')) return;
+    var v:Dynamic = e.value;
+    var v1:String = v.v1 != null ? '' + v.v1 : '';
+    var v2:String = v.v2 != null ? '' + v.v2 : '';
+    switch (e.eventKind)
+    {
+      case 'IFO Camera':
+        focusRole = v.role;
+      case 'IFO Change Character':
+        changeCharacter(v.role, v.id);
+      case 'IFO Play Animation':
+        var ch = roleChar(v.role);
+        if (ch != null && ch.hasAnimation(v.anim)) ch.playAnimation(v.anim, true, true);
+      case 'IFO Flash':
+        doFlash(num(v1, 1), Std.int(num(v2, 1)));
+      case 'IFO Cinematics':
+        if (v1 == '1') cinematics(true);
+        if (v2 == '2') cinematics(false);
+      case 'IFO Image Fade In':
+        imageFadeIn(v1, num(v2, 0));
+      case 'IFO Image Fade Out':
+        imageFadeOut(v1, num(v2, 0));
+      case 'IFO Image Appearance':
+        imageAppear(v1, num(v2, 0));
+      case 'IFO Hud and Arrow Gone Tween':
+        hudAlpha(num(v1, 1), num(v2, 0));
+      case 'IFO badapplelol':
+        badApple(v1.toLowerCase() == 'a', num(v2, 0));
+      case 'IFO bgchange':
+        bgChange(v1);
+      case 'IFO Blammed Lights':
+        blammed(v1);
+      case 'IFO Camera Switch':
+        var a = v2 == 'on' ? 1.0 : 0.0;
+        tweenAlpha(ps().camHUD, a, num(v1, 0));
+        tweenAlpha(ps().camGame, a, num(v1, 0));
+      case 'IFO playVideo':
+        playMidVideo();
+      case 'IFO Set Cam Zoom':
+        var z = num(v1, ps().currentCameraZoom);
+        ps().currentCameraZoom = z;
+      case 'IFO Add Camera Zoom':
+        ps().cameraBopMultiplier = ps().cameraBopMultiplier + num(v1, 0.015);
+        ps().camHUD.zoom = ps().camHUD.zoom + num(v2, 0.03);
+      case 'IFO Screen Shake':
+        shake(FlxG.camera, v1);
+        shake(ps().camHUD, v2);
+      case 'IFO Set GF Speed':
+        gfSpeed = Std.int(Math.max(1, num(v1, 1)));
+        place(roleChar('g'));
+      default:
+    }
+  }
+
+  function shake(cam, s:String)
+  {
+    if (cam == null || s == null || s == '') return;
+    var p = s.split(',');
+    var dur = num(StringTools.trim(p[0]), 0);
+    var inten = p.length > 1 ? num(StringTools.trim(p[1]), 0) : 0;
+    if (dur > 0 && inten != 0) cam.shake(inten, dur);
+  }
+
+  function changeCharacter(r:String, id:String)
+  {
+    var st = ps().currentStage;
+    var old = roleChar(r);
+    if (old != null && old.characterId == id) return;
+    var nc = cache.get(id);
+    if (nc == null)
+    {
+      nc = CharacterDataParser.fetchCharacter(id);
+      if (nc == null) return;
+      cache.set(id, nc);
+    }
+    var lastAlpha = old != null ? old.alpha : 1.0;
+    var wasGfDad = false;
+    if (old != null)
+    {
+      var ov = vars.get(old.characterId);
+      wasGfDad = ov != null && ov[5] == 1;
+      old.visible = false;
+      st.remove(old, true);
+    }
+    nc.visible = true;
+    st.addCharacter(nc, roleType(r));
+    place(nc);
+    nc.alpha = lastAlpha;
+    if (r == 'o')
+    {
+      var nv = vars.get(id);
+      var gf = roleChar('g');
+      if (gf != null)
+      {
+        if (nv != null && nv[5] == 1) gf.visible = false;
+        else if (wasGfDad) gf.visible = true;
+      }
+    }
+    st.refresh();
+  }
+
+  function doFlash(dur:Float, col:Int)
+  {
+    var colors = [0xFF000000, 0xFFFFFFFF, 0xFFFF0000, 0xFF00FF00, 0xFF0000FF, 0xFFCEC070, 0xFF0000FF, 0xFF8300FF];
+    if (col < 0 || col >= colors.length) col = 1;
+    if (flashTween != null) flashTween.cancel();
+    flash.color = colors[col];
+    flash.alpha = 1;
+    flashTween = FlxTween.tween(flash, {alpha: 0}, Math.max(0.01, dur));
+  }
+
+  function cinematics(on:Bool)
+  {
+    if (cineOn == on) return;
+    cineOn = on;
+    var down = Preferences.downscroll;
+    FlxTween.cancelTweensOf(barTop);
+    FlxTween.cancelTweensOf(barBottom);
+    FlxTween.tween(barTop, {y: on ? 0 : -120}, 0.5);
+    FlxTween.tween(barBottom, {y: on ? FlxG.height - 120 : FlxG.height}, 0.5);
+    var dy = on ? (down ? -90 : 70) : 0;
+    FlxTween.tween(ps().playerStrumline, {y: strumBaseY[0] + dy}, 0.5);
+    FlxTween.tween(ps().opponentStrumline, {y: strumBaseY[1] + dy}, 0.5);
+    hudBits(on ? 0 : 1, 0.25, false);
+  }
+
+  function hudBits(a:Float, d:Float, notes:Bool)
+  {
+    for (o in [ps().healthBar, ps().healthBarBG, ps().iconP1, ps().iconP2, ps().scoreText]) tweenAlpha(o, a, d);
+    if (notes)
+    {
+      tweenAlpha(ps().playerStrumline, a, d);
+      tweenAlpha(ps().opponentStrumline, a, d);
+    }
+  }
+
+  function hudAlpha(a:Float, d:Float)
+  {
+    hudBits(a, d, true);
+  }
+
+  function imageFadeIn(name:String, d:Float)
+  {
+    var old = images.get(name);
+    if (old != null) { FlxTween.cancelTweensOf(old); ps().remove(old, true); old.destroy(); }
+    var s = hudSprite(700);
+    s.loadGraphic(img(name));
+    var k = imgScale.exists(name) ? imgScale.get(name) : 1.0;
+    if (k != 1) { s.scale.set(k, k); s.updateHitbox(); }
+    s.alpha = 0;
+    addToState(s);
+    images.set(name, s);
+    tweenAlpha(s, 1, d);
+  }
+
+  function imageFadeOut(name:String, d:Float)
+  {
+    var s = images.get(name);
+    if (s == null) return;
+    FlxTween.cancelTweensOf(s);
+    FlxTween.tween(s, {alpha: 0}, Math.max(0.01, d), {onComplete: function(t) {
+      if (images.get(name) == s) images.remove(name);
+      ps()?.remove(s, true);
+      s.destroy();
+    }});
+  }
+
+  function imageAppear(name:String, wait:Float)
+  {
+    if (appear != null) { FlxTween.cancelTweensOf(appear); ps().remove(appear, true); appear.destroy(); }
+    var s = new FlxSprite(0, -200).loadGraphic(img(name));
+    var k = imgScale.exists(name) ? imgScale.get(name) : 1.0;
+    if (k != 1) { s.scale.set(k, k); s.updateHitbox(); }
+    s.scrollFactor.set(0, 0);
+    s.cameras = [ps().camCutscene];
+    s.zIndex = 500;
+    addToState(s);
+    appear = s;
+    new FlxTimer().start(Math.max(0.01, wait), function(t) {
+      if (appear != s) return;
+      FlxTween.tween(s, {alpha: 0}, 0.3);
+    });
+  }
+
+  function badApple(on:Bool, d:Float)
+  {
+    tweenAlpha(whiteBg, on ? 1 : 0, d);
+    var target = on ? 0xFF000000 : 0xFFFFFFFF;
+    for (o in [roleChar('p'), roleChar('o'), roleChar('g'), ps().iconP1, ps().iconP2])
+    {
+      if (o == null) continue;
+      FlxTween.cancelTweensOf(o, ['color']);
+      if (d <= 0.0001) o.color = target;
+      else FlxTween.color(o, d, o.color, target);
+    }
+    // keep the preloaded characters in step so a swap mid-section looks the same as in Psych
+    for (id in cache.keys())
+    {
+      var ch = cache.get(id);
+      if (ch != null && !ch.visible) ch.color = target;
+    }
+  }
+
+  function bgChange(name:String)
+  {
+    if (bgImage != null)
+    {
+      ps().currentStage.remove(bgImage, true);
+      bgImage.destroy();
+      bgImage = null;
+    }
+    // "philly" and "stage" have no image in this build: Psych just ended up showing the normal stage again
+    if (name != 'errorline' && name != 'lol' && name != 'lol2') return;
+    var s = new FlxSprite(0, 0).loadGraphic(img(name));
+    var k = imgScale.exists(name) ? imgScale.get(name) : 1.0;
+    if (k != 1) { s.scale.set(k, k); s.updateHitbox(); }
+    addToStage(s, 98);
+    bgImage = s;
+  }
+
+  function blammed(v:String)
+  {
+    var names = ['', 'blue', 'green', 'pink', 'red', 'orange'];
+    if (v == '0')
+    {
+      blamThis = 2;
+      tweenAlpha(blamBlack, 0, 0.55);
+      for (c in blamLights.keys()) tweenAlpha(blamLights.get(c), 0, 0.55);
+      blamColor = 0;
+    }
+    else
+    {
+      var n = Std.parseInt(v);
+      if (n == null || n < 1 || n > 5)
+      {
+        n = FlxG.random.int(1, 5);
+        if (n == blamColor) n = (n % 5) + 1;
+      }
+      var col = names[n];
+      if (blamThis == 0)
+      {
+        tweenAlpha(blamBlack, 1, 0.66);
+        tweenAlpha(blamLights.get(col), 0.7, 0.66);
+      }
+      else
+      {
+        for (c in blamLights.keys()) if (c != col) { FlxTween.cancelTweensOf(blamLights.get(c)); blamLights.get(c).alpha = 0; }
+        tweenAlpha(blamBlack, 1, 0);
+        tweenAlpha(blamLights.get(col), 0.7, 0);
+      }
+      blamColor = n;
+    }
+    if (blamThis != 2) blamThis = 1;
+  }
+
+  function playMidVideo()
+  {
+    // deadlymid.mp4 (the "WHAT DO YOU THINK YOU ARE DOING?" text), turned into an animation
+    if (midVideo != null) { ps().remove(midVideo, true); midVideo.destroy(); }
+    var s = hudSprite(2100);
+    s.frames = Paths.getSparrowAtlas('ui/ifo/deadlymid', 'shared');
+    s.animation.addByPrefix('play', 'mid', 6, false);
+    fitScreen(s, true);
+    s.animation.play('play');
+    addToState(s);
+    midVideo = s;
+    new FlxTimer().start(4.0, function(t) {
+      if (midVideo != s) return;
+      ps()?.remove(s, true);
+      s.destroy();
+      midVideo = null;
+    });
+  }
+
+  // ------------------------------------------------------------------ timed looks (from the official gameplay video)
+  var propInit:Dynamic = null;
+
+  function fxSetup()
+  {
+    fx = cfg.fx;
+    fxIdx = 0;
+    fxOv = newMap();
+    if (fx == null || fx.length == 0) return;
+    var need = newMap();
+    for (e in fx) if (e[1] == 'ov') need.set(e[2], true);
+    propInit = newMap();
+    var stg = ps().currentStage;
+    for (e in fx) if (e[1] == 'hide' && stg != null)
+      for (n in Std.string(e[2]).split(','))
+      {
+        var p = stg.getNamedProp(n);
+        if (p != null && !propInit.exists(n)) propInit.set(n, p.alpha);
+      }
+    for (name in need.keys())
+    {
+      var s = hudSprite(5);
+      var pre = sheetPrefix(name);
+      if (pre != null)
+      {
+        s.frames = Paths.getSparrowAtlas('ui/ifo/fx-' + name, 'shared');
+        s.animation.addByPrefix('idle', pre, 24, true);
+        s.animation.play('idle');
+      }
+      else s.loadGraphic(Paths.image('ui/ifo/fx-' + name, 'shared'));
+      fitScreen(s, false);
+      s.alpha = 0;
+      if (pre != null || name == 'corrupt' || name == 'borde') s.blend = 0; // ADD: these are light-on-black
+      if (name == 'white' || name == 'vwhite') s.zIndex = 1900;
+      addToState(s);
+      fxOv.set(name, s);
+    }
+    fxDark = hudSprite(4);
+    fxDark.makeGraphic(16, 16, 0xFF000000);
+    fitScreen(fxDark, false);
+    fxDark.alpha = 0;
+    addToState(fxDark);
+    fxText = new FlxText(0, FlxG.height / 2 - 40, FlxG.width, '', 44);
+    fxText.setFormat(null, 44, 0xFF8A0F1E, 'center');
+    fxText.cameras = [ps().camHUD];
+    fxText.scrollFactor.set(0, 0);
+    fxText.zIndex = 1901;
+    addToState(fxText);
+    var src = Assets.getText(Paths.frag('ifo-mood'));
+    if (src != null)
+    {
+      mood = new FlxRuntimeShader(src);
+      setMood(0, 0, 0);
+      moodFilter = new ShaderFilter(mood);
+    }
+  }
+
+  function sheetPrefix(name:String):String
+  {
+    switch (name)
+    {
+      case 'thunder': return 'thunder idle';
+      case 'static': return 'CameraStatic';
+      case 'gftake': return 'GfTake idle';
+      case 'experiment': return 'experiment idle';
+      default: return null;
+    }
+  }
+
+  // silhouette + glowing outline on the two singers (Deadly Blast intro in the video)
+  var outlineSrc:String = null;
+  var outlineOn:Bool = false;
+
+  function setOutline(on:Bool)
+  {
+    outlineOn = on;
+    if (on && outlineSrc == null) outlineSrc = Assets.getText(Paths.frag('ifo-outline'));
+    for (r in ['p', 'o'])
+    {
+      var ch:Dynamic = roleChar(r);
+      if (ch == null) continue;
+      if (on && outlineSrc != null)
+      {
+        var sh = new FlxRuntimeShader(outlineSrc);
+        if (r == 'o') sh.setFloatArray('uColor', [1.0, 0.82, 0.15]);
+        else sh.setFloatArray('uColor', [0.3, 0.85, 1.0]);
+        sh.setFloat('uDim', 0.35);
+        // keep the outline about the same thickness on screen whatever size the sheet was packed at
+        sh.setFloat('uPx', Math.max(1.5, Math.min(6.0, 3.0 / Math.max(0.2, Math.abs(ch.scale.x)))));
+        ch.shader = sh;
+      }
+      else ch.shader = null;
+    }
+  }
+
+  // ------------------------------------------------------------------ SKIP button for cutscenes and dialogue
+  var skipBg:FlxSprite = null;
+  var skipTxt:FlxText = null;
+  var skipShown:Bool = false;
+
+  function skipTapped():Bool
+  {
+    var hit = false;
+    try
+    {
+      if (FlxG.touches != null)
+        for (t in FlxG.touches.list)
+          if (t != null && t.justPressed && t.overlaps(skipBg, ps().camCutscene)) hit = true;
+    }
+    catch (e:Dynamic) {}
+    try
+    {
+      if (!hit && FlxG.mouse != null && FlxG.mouse.justPressed && FlxG.mouse.overlaps(skipBg, ps().camCutscene)) hit = true;
+    }
+    catch (e:Dynamic) {}
+    return hit;
+  }
+
+  function updateSkipButton()
+  {
+    var video = VideoCutscene.isPlaying();
+    var talk = ps().currentConversation != null;
+    var want = video || talk;
+    if (want && skipBg == null)
+    {
+      skipBg = new FlxSprite(0, 0).makeGraphic(230, 84, 0xAA000000);
+      skipBg.scrollFactor.set(0, 0);
+      skipTxt = new FlxText(0, 0, 230, 'SKIP >>', 40);
+      skipTxt.setFormat(Paths.font('vcr.ttf'), 40, 0xFFFFFFFF, 'center');
+      skipTxt.scrollFactor.set(0, 0);
+    }
+    if (skipBg == null) return;
+    if (want && !skipShown)
+    {
+      // (re)add on top of the video / dialogue every time a cutscene starts
+      for (s in [skipBg, skipTxt])
+      {
+        ps().remove(s, true);
+        s.cameras = [ps().camCutscene];
+        s.zIndex = 999999;
+        ps().add(s);
+      }
+      skipShown = true;
+    }
+    if (!want && skipShown)
+    {
+      ps().remove(skipBg, true);
+      ps().remove(skipTxt, true);
+      skipShown = false;
+    }
+    if (!skipShown) return;
+    // bottom-right corner, clear of the pause button (top-right)
+    skipBg.setPosition(FlxG.width - skipBg.width - 30, FlxG.height - skipBg.height - 30);
+    skipTxt.setPosition(skipBg.x, skipBg.y + (skipBg.height - skipTxt.height) / 2);
+    if (skipTapped())
+    {
+      if (video) VideoCutscene.finishVideo(0.3);
+      else if (talk) ps().currentConversation.skipConversation();
+      ps().remove(skipBg, true);
+      ps().remove(skipTxt, true);
+      skipShown = false;
+    }
+  }
+
+  function setMood(gray:Float, dark:Float, edge:Float)
+  {
+    if (mood == null) return;
+    mood.setFloat('uMix', gray);
+    mood.setFloat('uDark', dark);
+    mood.setFloat('uEdge', edge);
+    if (gray == 0 && dark == 0 && edge == 0) ps().camGame.filters = [];
+    else ps().camGame.filters = [moodFilter];
+  }
+
+  // ------------------------------------------------------------------ effect videos (the mod's own overlay clips)
+  function fxVideo(name:String, alpha:Float, loop:Bool, blend:Int, z:Int)
+  {
+    if (fxVids == null) fxVids = newMap();
+    var v:FunkinVideoSprite = fxVids.get(name);
+    if (v == null)
+    {
+      v = new FunkinVideoSprite(0, 0);
+      if (v == null || v.bitmap == null) return;
+      v.cameras = [ps().camHUD];
+      v.scrollFactor.set(0, 0);
+      v.zIndex = z;
+      v.antialiasing = true;
+      var vv = v;
+      v.bitmap.onFormatSetup.add(function() {
+        if (vv.bitmap != null && vv.bitmap.bitmapData != null)
+        {
+          fitScreen(vv, true);
+        }
+      });
+      addToState(v);
+      fxVids.set(name, v);
+    }
+    else v.stop();
+    v.blend = blend;
+    v.alpha = alpha;
+    v.visible = true;
+    var opts = loop ? [':input-repeat=65535'] : [];
+    if (v.load(Paths.videos('ifo-fx-' + name), opts)) v.play();
+  }
+
+  function fxVideoOff(name:String)
+  {
+    if (fxVids == null) return;
+    var v:FunkinVideoSprite = fxVids.get(name);
+    if (v == null) return;
+    v.stop();
+    v.visible = false;
+  }
+
+  function stopFxVideos(destroy:Bool)
+  {
+    if (fxVids == null) return;
+    for (k in fxVids.keys())
+    {
+      var v:FunkinVideoSprite = fxVids.get(k);
+      if (v == null) continue;
+      v.stop();
+      v.visible = false;
+      if (destroy)
+      {
+        if (ps() != null) ps().remove(v);
+        v.destroy();
+      }
+    }
+    if (destroy) fxVids = null;
+  }
+
+  var deathVid:FunkinVideoSprite = null;
+
+  public override function onGameOver(event)
+  {
+    super.onGameOver(event);
+    stopFxVideos(false);
+    if (!isOurSong()) return;
+    // the game-over screen should not keep the song's filters and overlays
+    if (outlineOn) setOutline(false);
+    if (moodFilter != null) setMood(0, 0, 0);
+    if (fxOv != null) for (k in fxOv.keys()) { var s = fxOv.get(k); FlxTween.cancelTweensOf(s); s.alpha = 0; }
+    if (fxDark != null) { FlxTween.cancelTweensOf(fxDark); fxDark.alpha = 0; }
+    if (flashTween != null) flashTween.cancel();
+    if (flash != null) flash.alpha = 0;
+    // the mod's own game-over music and sound
+    GameOverSubState.musicSuffix = '-ifo';
+    GameOverSubState.blueBallSuffix = '-ifo';
+    // and its per-song death clip, shown over the game-over screen
+    new FlxTimer().start(0.05, function(t) { playDeathVideo(); });
+  }
+
+  function playDeathVideo()
+  {
+    var sub = FlxG.state.subState;
+    if (sub == null || sid == null) return;
+    stopDeathVideo();
+    var longClip = (sid == 'ifo-deadly-blast' || sid == 'ifo-detonation');
+    var v = new FunkinVideoSprite(0, 0);
+    if (v == null || v.bitmap == null) return;
+    v.cameras = [ps().camCutscene];
+    v.scrollFactor.set(0, 0);
+    var vv = v;
+    v.bitmap.onFormatSetup.add(function() {
+      if (vv.bitmap != null && vv.bitmap.bitmapData != null) fitScreen(vv, true);
+    });
+    if (longClip) { v.blend = 12; v.alpha = 0.6; }
+    else
+    {
+      // short sting: show it, then fade out to reveal the death animation
+      v.bitmap.onEndReached.add(function() { FlxTween.tween(vv, {alpha: 0}, 0.4); });
+    }
+    sub.add(v);
+    deathVid = v;
+    var opts = longClip ? [':input-repeat=65535'] : [];
+    if (v.load(Paths.videos('ifo-fx-die-' + StringTools.replace(sid, 'ifo-', '')), opts)) v.play();
+  }
+
+  function stopDeathVideo()
+  {
+    if (deathVid == null) return;
+    deathVid.stop();
+    if (FlxG.state.subState != null) FlxG.state.subState.remove(deathVid);
+    deathVid.destroy();
+    deathVid = null;
+  }
+
+  public override function onPause(event)
+  {
+    super.onPause(event);
+    if (fxVids == null) return;
+    for (k in fxVids.keys()) { var v:FunkinVideoSprite = fxVids.get(k); if (v != null && v.visible) v.pause(); }
+  }
+
+  public override function onResume(event)
+  {
+    super.onResume(event);
+    if (fxVids == null) return;
+    for (k in fxVids.keys()) { var v:FunkinVideoSprite = fxVids.get(k); if (v != null && v.visible) v.resume(); }
+  }
+
+  function fxReset()
+  {
+    stopFxVideos(false);
+    deathVid = null;   // it lived in the game-over screen, which is destroyed on retry
+    fxIdx = 0;
+    fxCam = null;
+    var g0 = roleChar('g');
+    if (g0 != null && fx != null && fx.length > 0) g0.alpha = 1;
+    var p0 = roleChar('p');
+    if (p0 != null && fx != null && fx.length > 0) p0.alpha = 1;
+    if (fxOv != null) for (k in fxOv.keys()) { var s = fxOv.get(k); FlxTween.cancelTweensOf(s); s.alpha = 0; }
+    if (fxDark != null) { FlxTween.cancelTweensOf(fxDark); fxDark.alpha = 0; }
+    if (fxText != null) fxText.text = '';
+    if (moodFilter != null) setMood(0, 0, 0);
+    if (propInit != null)
+    {
+      var stg = ps().currentStage;
+      for (n in propInit.keys())
+      {
+        var p = stg != null ? stg.getNamedProp(n) : null;
+        if (p != null) { FlxTween.cancelTweensOf(p); p.alpha = propInit.get(n); }
+      }
+    }
+    if (ps() != null) { FlxTween.cancelTweensOf(ps(), ['currentCameraZoom']); ps().currentCameraZoom = ps().stageZoom; }
+    if (ps() != null) ps().cameraZoomRate = 4;
+    if (outlineOn) setOutline(false);
+  }
+
+  function propsAlpha(names:String, a:Float)
+  {
+    var st = ps().currentStage;
+    if (st == null) return;
+    for (n in names.split(','))
+    {
+      var p = st.getNamedProp(n);
+      if (p != null) p.alpha = a;
+    }
+  }
+
+  function fxUpdate()
+  {
+    if (fx == null) return;
+    var t = Conductor.instance.songPosition;
+    while (fxIdx < fx.length && fx[fxIdx][0] <= t)
+    {
+      var e = fx[fxIdx];
+      fxIdx++;
+      switch (e[1])
+      {
+        case 'mood':
+          setMood(e[2], e[3], e[4]);
+        case 'ov':
+          var s = fxOv.get(e[2]);
+          if (s != null)
+          {
+            FlxTween.cancelTweensOf(s);
+            if (e[4] > 0) FlxTween.tween(s, {alpha: e[3]}, e[4]);
+            else s.alpha = e[3];
+          }
+        case 'dark':
+          FlxTween.cancelTweensOf(fxDark);
+          if (e[3] > 0) FlxTween.tween(fxDark, {alpha: e[2]}, e[3]);
+          else fxDark.alpha = e[2];
+        case 'text':
+          fxText.text = e[2];
+          fxText.y = FlxG.height / 2 - fxText.height / 2;
+        case 'hide':
+          propsAlpha(e[2], e[3]);
+        case 'flash':
+          doFlash(e[2], 1);
+        case 'snd':
+          FunkinSound.playOnce(Paths.sound('ifo/' + e[2], 'shared'), e[3]);
+        case 'vid':
+          fxVideo(e[2], e[3], e[4] == 1, e[5], e[6]);
+        case 'vidoff':
+          fxVideoOff(e[2]);
+        case 'zoom':
+          // zoom change that keeps following the singers
+          fxCam = null;
+          FlxTween.cancelTweensOf(ps(), ['currentCameraZoom']);
+          if (e[3] > 0) FlxTween.tween(ps(), {currentCameraZoom: e[2]}, e[3]);
+          else ps().currentCameraZoom = e[2];
+        case 'outline':
+          setOutline(e[2] == 1);
+        case 'bop':
+          ps().cameraZoomRate = e[2];
+        case 'uncam':
+          fxCam = null;
+          FlxTween.cancelTweensOf(ps(), ['currentCameraZoom']);
+          FlxTween.tween(ps(), {currentCameraZoom: ps().stageZoom}, 0.6);
+        case 'gf':
+          var g = roleChar('g');
+          if (g != null) g.alpha = e[2];
+        case 'bf':
+          var bfc = roleChar('p');
+          if (bfc != null) bfc.alpha = e[2];
+        case 'cam':
+          fxCam = [e[3], e[4]];
+          FlxTween.cancelTweensOf(ps(), ['currentCameraZoom']);
+          if (e[5] > 0) FlxTween.tween(ps(), {currentCameraZoom: e[2]}, e[5]);
+          else ps().currentCameraZoom = e[2];
+        default:
+      }
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "version": "1.0.0",
+  "backdrop": {
+    "type": "solid",
+    "color": "#FF000000",
+    "fadeTime": 0.5
+  },
+  "outro": {
+    "type": "fade",
+    "fadeTime": 0.5
+  },
+  "dialogue": [
+    {
+      "speaker": "ifo-deadlyblastwhitty",
+      "speakerAnimation": "graah",
+      "box": "ifo-bubble-center",
+      "boxAnimation": "angry",
+      "text": [
+        "THAT'S IT, ENOUGH OF THIS CRAP"
+      ],
+      "speed": 1.43
+    },
+    {
+      "speaker": "ifo-deadlyblastwhitty",
+      "speakerAnimation": "raa",
+      "box": "ifo-bubble-center",
+      "boxAnimation": "angry",
+      "text": [
+        "I KNOW WHAT YOU'RE TRYING TO DO, YOU DESPICABLE PARASITE"
+      ],
+      "speed": 1.43
+    },
+    {
+      "speaker": "ifo-deadlyblastwhitty",
+      "speakerAnimation": "raa",
+      "box": "ifo-bubble-center",
+      "boxAnimation": "angry",
+      "text": [
+        "WANNA MAKE ME BELIEVE THIS IS THE END OF THIS WORLD?"
+      ],
+      "speed": 1.43
+    },
+    {
+      "speaker": "ifo-deadlyblastwhitty",
+      "speakerAnimation": "graah",
+      "box": "ifo-bubble-center",
+      "boxAnimation": "angry",
+      "text": [
+        "WELL, GUESS WHAT YOU FUCKING BRAT, THIS WILL BE THE END INDEED..."
+      ],
+      "speed": 1.43
+    },
+    {
+      "speaker": "ifo-deadlyblastwhitty",
+      "speakerAnimation": "graah",
+      "box": "ifo-bubble-center",
+      "boxAnimation": "angry",
+      "text": [
+        "I DON'T GIVE A DAMN SHIT ANYMORE, YOU, AND ALL OF THOSE MONSTERS IN HERE ARE GOING TO PERISH"
+      ],
+      "speed": 1.0
+    },
+    {
+      "speaker": "ifo-deadlyblastwhitty",
+      "speakerAnimation": "raa",
+      "box": "ifo-bubble-center",
+      "boxAnimation": "angry",
+      "text": [
+        "I WILL MAKE YOU ALL GO BACK TO THE PITS OF HELL WHERE YOU BELONG, HERE AND NOW!"
+      ],
+      "speed": 1.43
+    },
+    {
+      "speaker": "ifo-bfcorrupted",
+      "speakerAnimation": "shit",
+      "box": "ifo-bubble-right",
+      "boxAnimation": "normal",
+      "text": [
+        ". . ."
+      ],
+      "speed": 0.33
+    },
+    {
+      "speaker": "ifo-deadlyblastwhitty",
+      "speakerAnimation": "yavete",
+      "box": "ifo-bubble-center",
+      "boxAnimation": "angry",
+      "text": [
+        "..."
+      ],
+      "speed": 0.91
+    },
+    {
+      "speaker": "ifo-deadlyblastwhitty",
+      "speakerAnimation": "delciber",
+      "box": "ifo-bubble-center",
+      "boxAnimation": "angry",
+      "text": [
+        "TRY ME."
+      ],
+      "speed": 0.91
+    }
+  ]
+}

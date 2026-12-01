@@ -1,0 +1,250 @@
+{
+  "version": "1.0.1",
+  "name": "DeadlyBlast",
+  "cameraZoom": 0.76,
+  "props": [
+    {
+      "name": "bg",
+      "assetPath": "stages/ifo/deadlybg",
+      "position": [
+        -600,
+        -200
+      ],
+      "scale": [
+        2.065185546875,
+        2.065185546875
+      ],
+      "scroll": [
+        1,
+        1
+      ],
+      "zIndex": 10,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "animType": "sparrow",
+      "animations": [
+        {
+          "name": "idle",
+          "prefix": "bg",
+          "frameRate": 8,
+          "looped": true,
+          "offsets": [
+            0,
+            0
+          ]
+        }
+      ],
+      "startingAnimation": "idle"
+    },
+    {
+      "name": "wallD",
+      "assetPath": "stages/ifo/db-crackwall",
+      "position": [
+        207,
+        -355
+      ],
+      "scale": [
+        1.56328125,
+        1.56328125
+      ],
+      "scroll": [
+        1,
+        1
+      ],
+      "zIndex": 11,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 0,
+      "animType": "sparrow",
+      "animations": [
+        {
+          "name": "idle",
+          "prefix": "CrackinDaWall-DARK",
+          "frameRate": 24,
+          "looped": true,
+          "offsets": [
+            0,
+            0
+          ]
+        }
+      ],
+      "startingAnimation": "idle"
+    },
+    {
+      "name": "wallN",
+      "assetPath": "stages/ifo/db-crackwall",
+      "position": [
+        207,
+        -355
+      ],
+      "scale": [
+        1.56328125,
+        1.56328125
+      ],
+      "scroll": [
+        1,
+        1
+      ],
+      "zIndex": 11,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 0,
+      "animType": "sparrow",
+      "animations": [
+        {
+          "name": "idle",
+          "prefix": "CrackinDaWall-NORMAL",
+          "frameRate": 24,
+          "looped": true,
+          "offsets": [
+            0,
+            0
+          ]
+        }
+      ],
+      "startingAnimation": "idle"
+    },
+    {
+      "name": "glow",
+      "assetPath": "stages/ifo/db-glowpink",
+      "position": [
+        -666.0,
+        -153.8
+      ],
+      "scale": [
+        1.6775214843750001,
+        1.6775214843750001
+      ],
+      "scroll": [
+        1,
+        1
+      ],
+      "zIndex": 12,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "animType": "sparrow",
+      "animations": [
+        {
+          "name": "idle",
+          "prefix": "GlowPink",
+          "frameRate": 24,
+          "looped": true,
+          "offsets": [
+            0,
+            0
+          ]
+        }
+      ],
+      "startingAnimation": "idle"
+    },
+    {
+      "name": "fire",
+      "assetPath": "stages/ifo/db-firecracks",
+      "position": [
+        -25.8,
+        -285.8
+      ],
+      "scale": [
+        1.50283203125,
+        1.50283203125
+      ],
+      "scroll": [
+        1,
+        1
+      ],
+      "zIndex": 13,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "animType": "sparrow",
+      "animations": [
+        {
+          "name": "idle",
+          "prefix": "FireCracks",
+          "frameRate": 24,
+          "looped": true,
+          "offsets": [
+            0,
+            0
+          ]
+        }
+      ],
+      "startingAnimation": "idle"
+    },
+    {
+      "name": "corrupt",
+      "assetPath": "stages/ifo/db-corruptcracks",
+      "position": [
+        152.4,
+        -213.2
+      ],
+      "scale": [
+        2.0673339843750003,
+        2.0673339843750003
+      ],
+      "scroll": [
+        1,
+        1
+      ],
+      "zIndex": 14,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 0.0,
+      "animType": "sparrow",
+      "animations": [
+        {
+          "name": "idle",
+          "prefix": "CorruptCracks",
+          "frameRate": 24,
+          "looped": true,
+          "offsets": [
+            0,
+            0
+          ]
+        }
+      ],
+      "startingAnimation": "idle"
+    }
+  ],
+  "characters": {
+    "bf": {
+      "zIndex": 300,
+      "position": [
+        0,
+        0
+      ],
+      "cameraOffsets": [
+        0,
+        0
+      ]
+    },
+    "dad": {
+      "zIndex": 200,
+      "position": [
+        0,
+        0
+      ],
+      "cameraOffsets": [
+        0,
+        0
+      ]
+    },
+    "gf": {
+      "zIndex": 100,
+      "position": [
+        0,
+        0
+      ],
+      "cameraOffsets": [
+        0,
+        0
+      ],
+      "scroll": [
+        0.95,
+        0.95
+      ]
+    }
+  }
+}

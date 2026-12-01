@@ -1,0 +1,100 @@
+{
+  "version": "1.0.0",
+  "name": "BLASTWhitty",
+  "renderType": "sparrow",
+  "assetPath": "characters/ifo/whittyall-c29da9",
+  "scale": 2.904642857142857,
+  "isPixel": false,
+  "flipX": false,
+  "singTime": 4.4,
+  "danceEvery": 2,
+  "offsets": [
+    87.972,
+    367.255
+  ],
+  "cameraOffsets": [
+    419.53,
+    503.24
+  ],
+  "startingAnimation": "idle",
+  "healthIcon": {
+    "id": "ifo-dbwhitty",
+    "isPixel": false,
+    "scale": 1.0,
+    "flipX": false,
+    "offsets": [
+      0,
+      0
+    ]
+  },
+  "death": {
+    "cameraOffsets": [
+      0,
+      0
+    ],
+    "cameraZoom": 1.0,
+    "preTransitionDelay": 0.0
+  },
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "Idle-END ",
+      "offsets": [
+        41.31316857248248,
+        144.5960900036887
+      ],
+      "looped": true,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "Down-END ",
+      "offsets": [
+        89.51186524037871,
+        132.20213943194395
+      ],
+      "looped": true,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singUP",
+      "prefix": "Up-END ",
+      "offsets": [
+        99.15160457395795,
+        167.66260912332473
+      ],
+      "looped": true,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "Right-END ",
+      "offsets": [
+        16.86954383376368,
+        59.21554162055822
+      ],
+      "looped": true,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "Left-END ",
+      "offsets": [
+        86.41337759744252,
+        111.54555514570269
+      ],
+      "looped": true,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    }
+  ]
+}

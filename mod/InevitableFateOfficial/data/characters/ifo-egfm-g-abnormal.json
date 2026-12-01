@@ -1,0 +1,64 @@
+{
+  "version": "1.0.0",
+  "name": "EGFM",
+  "renderType": "sparrow",
+  "assetPath": "characters/ifo/egf-standing-menacingly-10a579",
+  "scale": 1.0,
+  "isPixel": false,
+  "flipX": false,
+  "singTime": 4.4,
+  "danceEvery": 1,
+  "offsets": [
+    326.75,
+    408.5
+  ],
+  "cameraOffsets": [
+    336.25,
+    408.5
+  ],
+  "startingAnimation": "danceRight",
+  "healthIcon": {
+    "id": "ifo-cgf",
+    "isPixel": false,
+    "scale": 1.0,
+    "flipX": false,
+    "offsets": [
+      0,
+      0
+    ]
+  },
+  "death": {
+    "cameraOffsets": [
+      0,
+      0
+    ],
+    "cameraZoom": 1.0,
+    "preTransitionDelay": 0.0
+  },
+  "animations": [
+    {
+      "name": "danceLeft",
+      "prefix": "Idle Left",
+      "offsets": [
+        0.0,
+        -9.0
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "danceRight",
+      "prefix": "Idle Right",
+      "offsets": [
+        -18.0,
+        -9.0
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+import flixel.FlxG;
+import funkin.modding.module.Module;
+import funkin.play.PlayState;
+import funkin.play.PlayStatePlaylist;
+import funkin.data.song.SongRegistry;
+import funkin.ui.transition.LoadingState;
+import funkin.play.cutscene.VideoCutscene;
+import Std;
+import Date;
+import funkin.Conductor;
+
+// Test driver for GitHub Actions: plays every Inevitable Fate song on botplay, one after another,
+// and prints "IFOTEST ..." lines so the workflow can tell what happened.
+class IFOAutoTest extends Module
+{
+  var songs:Array<String> = ['ifo-endless-cycle', 'ifo-overcorrupted', 'ifo-deadly-blast', 'ifo-cycles-end', 'ifo-abnormal', 'ifo-detonation', 'ifo-deadly-ballistic', 'ifo-detonation-but-yippeee'];
+  var limits:Array<Int> = [210, 260, 260, 240, 260, 330, 290, 330];
+  var idx:Int = 0;
+  var current:String = '';
+  var songStart:Float = -1;
+  var idleSince:Float = -1;
+  var launching:Bool = false;
+  var launchAt:Float = -1;
+  var convSince:Float = -1;
+  var vidSince:Float = -1;
+  var done:Bool = false;
+  var lastBeat:Float = 0;
+  var sawPlay:Bool = false;
+
+  public function new()
+  {
+    super('IFOAutoTest', 1);
+  }
+
+  function now():Float
+  {
+    return Date.now().getTime() / 1000.0;
+  }
+
+  function log(msg:String)
+  {
+    trace('IFOTEST ' + Std.int(now()) + ' ' + msg);
+  }
+
+  function launchNext()
+  {
+    if (idx >= songs.length)
+    {
+      if (!done) log('DONE');
+      done = true;
+      return;
+    }
+    current = songs[idx];
+    var limit = limits[idx];
+    idx++;
+    var song = SongRegistry.instance.fetchEntry(current);
+    if (song == null)
+    {
+      log('MISSING ' + current);
+      return;
+    }
+    log('START ' + current + ' limit=' + limit);
+    PlayStatePlaylist.isStoryMode = false;
+    launching = true;
+    launchAt = now();
+    sawPlay = false;
+    LoadingState.loadPlayState({targetSong: song, targetDifficulty: 'normal', targetVariation: 'default', botPlayMode: true}, true);
+  }
+
+  public override function onUpdate(event)
+  {
+    super.onUpdate(event);
+    if (done) return;
+    var t = now();
+    var inPlay = Std.isOfType(FlxG.state, PlayState);
+    if (inPlay)
+    {
+      var ps = PlayState.instance;
+      if (!sawPlay)
+      {
+        sawPlay = true;
+        songStart = t;
+        launching = false;
+        log('PLAYSTATE ' + current);
+      }
+      idleSince = -1;
+      if (ps != null)
+      {
+        // dialogue needs a tap to advance: skip it after 3 s like a player would
+        if (ps.currentConversation != null)
+        {
+          if (convSince < 0) { convSince = t; log('DIALOGUE ' + current); }
+          else if (t - convSince > 3)
+          {
+            log('SKIP-DIALOGUE ' + current);
+            ps.currentConversation.skipConversation();
+            convSince = -1;
+          }
+        }
+        else convSince = -1;
+        if (VideoCutscene.isPlaying())
+        {
+          if (vidSince < 0) { vidSince = t; log('VIDEO ' + current); }
+          else if (t - vidSince > 15) { log('VIDEO-STUCK ' + current); VideoCutscene.finishVideo(0.1); vidSince = -1; }
+        }
+        else vidSince = -1;
+        if (t - lastBeat > 10)
+        {
+          lastBeat = t;
+          var pos = Conductor.instance.songPosition;
+          log('POS ' + current + ' ' + Std.int(pos) + 'ms');
+        }
+      }
+      var lim = limits[idx - 1];
+      if (songStart > 0 && t - songStart > lim)
+      {
+        log('TIMEOUT ' + current);
+        songStart = -1;
+        launchNext();
+      }
+      return;
+    }
+    if (sawPlay && current != '')
+    {
+      log('END ' + current + ' after ' + Std.int(t - songStart) + 's');
+      sawPlay = false;
+      songStart = -1;
+    }
+    if (launching)
+    {
+      if (t - launchAt > 60) { log('LOAD-STUCK ' + current); launching = false; }
+      return;
+    }
+    if (idleSince < 0) idleSince = t;
+    if (t - idleSince > 5) { idleSince = -1; launchNext(); }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "version": "1.0.0",
+  "backdrop": {
+    "type": "solid",
+    "color": "#FF000000",
+    "fadeTime": 0.5
+  },
+  "outro": {
+    "type": "fade",
+    "fadeTime": 0.5
+  },
+  "dialogue": [
+    {
+      "speaker": "ifo-overcorruptedwhitty",
+      "speakerAnimation": "ouch",
+      "box": "ifo-bubble-left",
+      "boxAnimation": "normal",
+      "text": [
+        "Damn it..."
+      ],
+      "speed": 0.48
+    },
+    {
+      "speaker": "ifo-bfcorrupted",
+      "speakerAnimation": "cbf",
+      "box": "ifo-bubble-right",
+      "boxAnimation": "normal",
+      "text": [
+        "..."
+      ],
+      "speed": 0.33
+    },
+    {
+      "speaker": "ifo-overcorruptedwhitty",
+      "speakerAnimation": "mad",
+      "box": "ifo-bubble-left",
+      "boxAnimation": "normal",
+      "text": [
+        "So, this is how things will be..."
+      ],
+      "speed": 0.91
+    },
+    {
+      "speaker": "ifo-bfcorrupted",
+      "speakerAnimation": "cbf",
+      "box": "ifo-bubble-right",
+      "boxAnimation": "normal",
+      "text": [
+        "..."
+      ],
+      "speed": 0.33
+    },
+    {
+      "speaker": "ifo-overcorruptedwhitty",
+      "speakerAnimation": "mad",
+      "box": "ifo-bubble-left",
+      "boxAnimation": "normal",
+      "text": [
+        "Your silence is... Unnerving... Are you even able to speak...?"
+      ],
+      "speed": 0.71
+    },
+    {
+      "speaker": "ifo-bfcorrupted",
+      "speakerAnimation": "cbf",
+      "box": "ifo-bubble-right",
+      "boxAnimation": "normal",
+      "text": [
+        "..."
+      ],
+      "speed": 0.33
+    },
+    {
+      "speaker": "ifo-overcorruptedwhitty",
+      "speakerAnimation": "mad",
+      "box": "ifo-bubble-left",
+      "boxAnimation": "normal",
+      "text": [
+        "Whatever... It doesn't matter... But I'm gonna be honest, I don't want this thing to kill me..."
+      ],
+      "speed": 1.0
+    },
+    {
+      "speaker": "ifo-overcorruptedwhitty",
+      "speakerAnimation": "ouch",
+      "box": "ifo-bubble-left",
+      "boxAnimation": "normal",
+      "text": [
+        "You're making me do this..."
+      ],
+      "speed": 0.62
+    }
+  ]
+}

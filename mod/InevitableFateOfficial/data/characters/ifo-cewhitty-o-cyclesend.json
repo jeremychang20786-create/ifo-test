@@ -1,0 +1,112 @@
+{
+  "version": "1.0.0",
+  "name": "CEWhitty",
+  "renderType": "sparrow",
+  "assetPath": "characters/ifo/cewhitty-assets-116961",
+  "scale": 1.5117857142857143,
+  "isPixel": false,
+  "flipX": false,
+  "singTime": 4.4,
+  "danceEvery": 2,
+  "offsets": [
+    161.041,
+    513.181
+  ],
+  "cameraOffsets": [
+    290.96,
+    255.32
+  ],
+  "startingAnimation": "idle",
+  "healthIcon": {
+    "id": "ifo-cewhitty",
+    "isPixel": false,
+    "scale": 1.0,
+    "flipX": false,
+    "offsets": [
+      0,
+      0
+    ]
+  },
+  "death": {
+    "cameraOffsets": [
+      0,
+      0
+    ],
+    "cameraZoom": 1.0,
+    "preTransitionDelay": 0.0
+  },
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "Idle",
+      "offsets": [
+        91.9442475785495,
+        257.9730687455705
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "Left",
+      "offsets": [
+        84.0066146940704,
+        265.2492322230097
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "Down",
+      "offsets": [
+        33.07347035199622,
+        230.85282305693363
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singUP",
+      "prefix": "Up",
+      "offsets": [
+        94.59012520670919,
+        285.75478384124733
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "Right",
+      "offsets": [
+        47.62579730687456,
+        261.94188518781004
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "Pain",
+      "prefix": "Pain",
+      "offsets": [
+        89.95983935742971,
+        248.71249704701157
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    }
+  ]
+}

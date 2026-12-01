@@ -1,0 +1,31 @@
+{
+  "version": "1.1.0",
+  "name": "Inevitable Fate Deadly Note",
+  "author": "Inevitable Fate Team",
+  "fallback": "ifo",
+  "assets": {
+    "note": {
+      "assetPath": "shared:notes/ifo-balls/notes",
+      "scale": 0.7,
+      "data": {
+        "left": {
+          "prefix": "purple0"
+        },
+        "down": {
+          "prefix": "blue0"
+        },
+        "up": {
+          "prefix": "green0"
+        },
+        "right": {
+          "prefix": "red0"
+        }
+      }
+    },
+    "holdNote": {
+      "assetPath": "shared:notes/ifo-balls/hold",
+      "scale": 0.7,
+      "data": {}
+    }
+  }
+}
