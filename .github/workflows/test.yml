@@ -34,7 +34,8 @@ jobs:
           mkdir -p results
           git clone --depth 1 --branch v0.8.7 https://github.com/FunkinCrew/Funkin funkin
           cd funkin
-          git submodule update --init --depth 1 assets art
+          git submodule update --init --depth 1 assets
+          mkdir -p art && echo "art" > art/readme.txt
 
       - name: Install Haxe
         uses: krdlab/setup-haxe@v1
