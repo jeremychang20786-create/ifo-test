@@ -1,9 +1,11 @@
 #pragma header
 
-// Inevitable Fate intro look: the character turns into a dark silhouette with a glowing coloured outline
+// Inevitable Fate dark look: the character becomes a near-black silhouette with a thin glowing outline;
+// bright fire/eye colours (orange, red) keep glowing like in the original
 uniform vec3 uColor;
 uniform float uDim;
 uniform float uPx;
+uniform float uEdge;
 
 void main()
 {
@@ -16,15 +18,15 @@ void main()
 	}
 	vec2 px = 1.0 / openfl_TextureSize;
 	float near = 1.0;
-	float far = 1.0;
 	for (int i = 0; i < 12; i++)
 	{
 		float a = float(i) * 0.5236;
 		vec2 d = vec2(cos(a), sin(a));
 		near = min(near, texture2D(bitmap, uv + d * px * uPx).a);
-		far = min(far, texture2D(bitmap, uv + d * px * uPx * 2.0).a);
 	}
-	float edge = max(1.0 - smoothstep(0.15, 0.6, near), 0.3 * (1.0 - smoothstep(0.15, 0.6, far)));
-	vec3 col = mix(c.rgb * uDim, uColor * c.a, edge);
-	gl_FragColor = vec4(col, c.a);
+	float edge = (1.0 - smoothstep(0.2, 0.7, near)) * uEdge;
+	vec3 rgb = c.a > 0.0 ? c.rgb / c.a : c.rgb;
+	float glow = smoothstep(0.8, 0.95, rgb.r) * (1.0 - smoothstep(0.35, 0.5, rgb.b)) * (1.0 - smoothstep(0.7, 0.8, rgb.g));
+	vec3 body = mix(c.rgb * uDim + vec3(0.01, 0.01, 0.04) * c.a, c.rgb, glow);
+	gl_FragColor = vec4(mix(body, uColor * c.a, edge), c.a);
 }
