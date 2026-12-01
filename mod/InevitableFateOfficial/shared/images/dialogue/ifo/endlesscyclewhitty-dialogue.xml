@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="EndlessCycleWhitty_Dialogue.png">
+	<!-- Created with Adobe Animate version 20.5.1.31044 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="EndlessCycleCurious_Idle instancia 10000" x="0" y="0" width="337" height="438"/>
+	<SubTexture name="EndlessCycleCurious_Idle instancia 10001" x="0" y="0" width="337" height="438"/>
+	<SubTexture name="EndlessCycleCurious_Idle instancia 10002" x="0" y="0" width="337" height="438"/>
+	<SubTexture name="EndlessCycleCurious_Idle instancia 10003" x="0" y="0" width="337" height="438"/>
+	<SubTexture name="EndlessCycleCurious_Loop instancia 10000" x="337" y="0" width="338" height="438"/>
+	<SubTexture name="EndlessCycleCurious_Loop instancia 10001" x="337" y="0" width="338" height="438"/>
+	<SubTexture name="EndlessCycleCurious_Loop instancia 10002" x="675" y="0" width="338" height="438"/>
+	<SubTexture name="EndlessCycleCurious_Loop instancia 10003" x="675" y="0" width="338" height="438"/>
+	<SubTexture name="EndlessCycleCurious_Loop instancia 10004" x="1013" y="0" width="338" height="438"/>
+	<SubTexture name="EndlessCycleCurious_Loop instancia 10005" x="1013" y="0" width="338" height="438"/>
+	<SubTexture name="EndlessCycleCurious_Loop instancia 10006" x="0" y="438" width="338" height="438"/>
+	<SubTexture name="EndlessCycleCurious_Loop instancia 10007" x="0" y="438" width="338" height="438"/>
+	<SubTexture name="EndlessCycleNormal_Idle instancia 10000" x="338" y="438" width="339" height="428"/>
+	<SubTexture name="EndlessCycleNormal_Idle instancia 10001" x="338" y="438" width="339" height="428"/>
+	<SubTexture name="EndlessCycleNormal_Idle instancia 10002" x="338" y="438" width="339" height="428"/>
+	<SubTexture name="EndlessCycleNormal_Idle instancia 10003" x="338" y="438" width="339" height="428"/>
+	<SubTexture name="EndlessCycleNormal_Loop instancia 10000" x="677" y="438" width="342" height="431"/>
+	<SubTexture name="EndlessCycleNormal_Loop instancia 10001" x="677" y="438" width="342" height="431"/>
+	<SubTexture name="EndlessCycleNormal_Loop instancia 10002" x="1019" y="438" width="342" height="431"/>
+	<SubTexture name="EndlessCycleNormal_Loop instancia 10003" x="1019" y="438" width="342" height="431"/>
+	<SubTexture name="EndlessCycleNormal_Loop instancia 10004" x="0" y="876" width="342" height="431"/>
+	<SubTexture name="EndlessCycleNormal_Loop instancia 10005" x="0" y="876" width="342" height="431"/>
+	<SubTexture name="EndlessCycleNormal_Loop instancia 10006" x="342" y="876" width="342" height="431"/>
+	<SubTexture name="EndlessCycleNormal_Loop instancia 10007" x="342" y="876" width="342" height="431"/>
+	<SubTexture name="EndlessCycleScared_Iddle instancia 10000" x="684" y="876" width="330" height="468"/>
+	<SubTexture name="EndlessCycleScared_Iddle instancia 10001" x="684" y="876" width="330" height="468"/>
+	<SubTexture name="EndlessCycleScared_Iddle instancia 10002" x="684" y="876" width="330" height="468"/>
+	<SubTexture name="EndlessCycleScared_Iddle instancia 10003" x="1014" y="876" width="330" height="468"/>
+	<SubTexture name="EndlessCycleScared_Iddle instancia 10004" x="1014" y="876" width="330" height="468"/>
+	<SubTexture name="EndlessCycleScared_Iddle instancia 10005" x="1014" y="876" width="330" height="468"/>
+	<SubTexture name="EndlessCycleScared_Loop instancia 10000" x="0" y="1344" width="337" height="466"/>
+	<SubTexture name="EndlessCycleScared_Loop instancia 10001" x="0" y="1344" width="337" height="466"/>
+	<SubTexture name="EndlessCycleScared_Loop instancia 10002" x="337" y="1344" width="337" height="466"/>
+	<SubTexture name="EndlessCycleScared_Loop instancia 10003" x="337" y="1344" width="337" height="466"/>
+	<SubTexture name="EndlessCycleScared_Loop instancia 10004" x="674" y="1344" width="337" height="466"/>
+	<SubTexture name="EndlessCycleScared_Loop instancia 10005" x="674" y="1344" width="337" height="466"/>
+	<SubTexture name="EndlessCycleScared_Loop instancia 10006" x="1011" y="1344" width="337" height="466"/>
+	<SubTexture name="EndlessCycleScared_Loop instancia 10007" x="1011" y="1344" width="337" height="466"/>
+</TextureAtlas>

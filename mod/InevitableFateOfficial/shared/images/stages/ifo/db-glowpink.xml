@@ -1,0 +1,8 @@
+<TextureAtlas imagePath="GlowPink.png">
+<SubTexture name="GlowPink0000" x="867" y="0" width="847" height="857" frameX="-11" frameY="0" frameWidth="867" frameHeight="860" />
+<SubTexture name="GlowPink0001" x="867" y="0" width="847" height="857" frameX="-11" frameY="0" frameWidth="867" frameHeight="860" />
+<SubTexture name="GlowPink0002" x="0" y="0" width="867" height="859" frameX="0" frameY="-1" frameWidth="867" frameHeight="860" />
+<SubTexture name="GlowPink0003" x="0" y="0" width="867" height="859" frameX="0" frameY="-1" frameWidth="867" frameHeight="860" />
+<SubTexture name="GlowPink0004" x="1714" y="0" width="846" height="857" frameX="-11" frameY="0" frameWidth="867" frameHeight="860" />
+<SubTexture name="GlowPink0005" x="1714" y="0" width="846" height="857" frameX="-11" frameY="0" frameWidth="867" frameHeight="860" />
+</TextureAtlas>

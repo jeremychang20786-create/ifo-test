@@ -1,0 +1,18 @@
+<TextureAtlas imagePath="FireCracks.png">
+<SubTexture name="FireCracks0000" x="0" y="0" width="640" height="706" frameX="-13" frameY="-30" frameWidth="666" frameHeight="750" />
+<SubTexture name="FireCracks0001" x="0" y="0" width="640" height="706" frameX="-13" frameY="-30" frameWidth="666" frameHeight="750" />
+<SubTexture name="FireCracks0002" x="640" y="0" width="639" height="699" frameX="-14" frameY="-35" frameWidth="666" frameHeight="750" />
+<SubTexture name="FireCracks0003" x="640" y="0" width="639" height="699" frameX="-14" frameY="-35" frameWidth="666" frameHeight="750" />
+<SubTexture name="FireCracks0004" x="1279" y="0" width="640" height="694" frameX="-14" frameY="-37" frameWidth="666" frameHeight="750" />
+<SubTexture name="FireCracks0005" x="1279" y="0" width="640" height="694" frameX="-14" frameY="-37" frameWidth="666" frameHeight="750" />
+<SubTexture name="FireCracks0006" x="0" y="706" width="640" height="688" frameX="-14" frameY="-42" frameWidth="666" frameHeight="750" />
+<SubTexture name="FireCracks0007" x="0" y="706" width="640" height="688" frameX="-14" frameY="-42" frameWidth="666" frameHeight="750" />
+<SubTexture name="FireCracks0008" x="640" y="706" width="639" height="677" frameX="-14" frameY="-48" frameWidth="666" frameHeight="750" />
+<SubTexture name="FireCracks0009" x="640" y="706" width="639" height="677" frameX="-14" frameY="-48" frameWidth="666" frameHeight="750" />
+<SubTexture name="FireCracks0010" x="1279" y="706" width="640" height="672" frameX="-14" frameY="-52" frameWidth="666" frameHeight="750" />
+<SubTexture name="FireCracks0011" x="1279" y="706" width="640" height="672" frameX="-14" frameY="-52" frameWidth="666" frameHeight="750" />
+<SubTexture name="FireCracks0012" x="1920" y="0" width="640" height="666" frameX="-14" frameY="-55" frameWidth="666" frameHeight="750" />
+<SubTexture name="FireCracks0013" x="1920" y="0" width="640" height="666" frameX="-14" frameY="-55" frameWidth="666" frameHeight="750" />
+<SubTexture name="FireCracks0014" x="1920" y="666" width="638" height="658" frameX="-17" frameY="-63" frameWidth="666" frameHeight="750" />
+<SubTexture name="FireCracks0015" x="1920" y="666" width="638" height="658" frameX="-17" frameY="-63" frameWidth="666" frameHeight="750" />
+</TextureAtlas>

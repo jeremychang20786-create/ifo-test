@@ -1,0 +1,6 @@
+<TextureAtlas imagePath="DeadlyBG.png">
+  <SubTexture name="bg0000" x="0" y="0" width="1365" height="748" />
+  <SubTexture name="bg0001" x="1365" y="0" width="1365" height="748" />
+  <SubTexture name="bg0002" x="2730" y="0" width="1365" height="748" />
+  <SubTexture name="bg0003" x="0" y="748" width="1365" height="748" />
+</TextureAtlas>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="BfCorrupted_Dialogue.png">
+	<!-- Created with Adobe Animate version 20.5.1.31044 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Bf Fear instancia 10000" x="0" y="0" width="334" height="414"/>
+	<SubTexture name="Bf Fear instancia 10001" x="334" y="0" width="334" height="414"/>
+	<SubTexture name="Bf Normal instancia 10000" x="0" y="414" width="344" height="422"/>
+	<SubTexture name="Bf Normal instancia 10001" x="0" y="414" width="344" height="422"/>
+	<SubTexture name="Bf Normal instancia 10002" x="0" y="414" width="344" height="422"/>
+	<SubTexture name="Bf Normal instancia 10003" x="344" y="414" width="344" height="422"/>
+	<SubTexture name="Bf Normal instancia 10004" x="344" y="414" width="344" height="422"/>
+	<SubTexture name="Bf Normal instancia 10005" x="344" y="414" width="344" height="422"/>
+</TextureAtlas>

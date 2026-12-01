@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="OvercorruptedWhitty_Dialogue.png">
+	<!-- Created with Adobe Animate version 20.5.1.31044 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="OvercorruptedHurt_Idle instancia 10000" x="0" y="0" width="314" height="441"/>
+	<SubTexture name="OvercorruptedHurt_Idle instancia 10001" x="0" y="0" width="314" height="441"/>
+	<SubTexture name="OvercorruptedHurt_Idle instancia 10002" x="314" y="0" width="314" height="441"/>
+	<SubTexture name="OvercorruptedHurt_Idle instancia 10003" x="314" y="0" width="314" height="441"/>
+	<SubTexture name="OvercorruptedHurt_Idle instancia 10004" x="628" y="0" width="314" height="441"/>
+	<SubTexture name="OvercorruptedHurt_Idle instancia 10005" x="628" y="0" width="314" height="441"/>
+	<SubTexture name="OvercorruptedHurt_Loop instancia 10000" x="942" y="0" width="317" height="444"/>
+	<SubTexture name="OvercorruptedHurt_Loop instancia 10001" x="942" y="0" width="317" height="444"/>
+	<SubTexture name="OvercorruptedHurt_Loop instancia 10002" x="942" y="0" width="317" height="444"/>
+	<SubTexture name="OvercorruptedHurt_Loop instancia 10003" x="1259" y="0" width="317" height="444"/>
+	<SubTexture name="OvercorruptedHurt_Loop instancia 10004" x="1259" y="0" width="317" height="444"/>
+	<SubTexture name="OvercorruptedHurt_Loop instancia 10005" x="1259" y="0" width="317" height="444"/>
+	<SubTexture name="OvercorruptedHurt_Loop instancia 10006" x="0" y="444" width="317" height="444"/>
+	<SubTexture name="OvercorruptedHurt_Loop instancia 10007" x="0" y="444" width="317" height="444"/>
+	<SubTexture name="OvercorruptedHurt_Loop instancia 10008" x="0" y="444" width="317" height="444"/>
+	<SubTexture name="OvercorruptedHurt_Loop instancia 10009" x="317" y="444" width="317" height="444"/>
+	<SubTexture name="OvercorruptedHurt_Loop instancia 10010" x="317" y="444" width="317" height="444"/>
+	<SubTexture name="OvercorruptedHurt_Loop instancia 10011" x="317" y="444" width="317" height="444"/>
+	<SubTexture name="OvercorruptedMenace_Loop instancia 10000" x="634" y="444" width="320" height="445"/>
+	<SubTexture name="OvercorruptedMenace_Loop instancia 10001" x="634" y="444" width="320" height="445"/>
+	<SubTexture name="OvercorruptedMenace_Loop instancia 10002" x="954" y="444" width="320" height="445"/>
+	<SubTexture name="OvercorruptedMenace_Loop instancia 10003" x="954" y="444" width="320" height="445"/>
+	<SubTexture name="OvercorruptedMenace_Loop instancia 10004" x="0" y="889" width="320" height="445"/>
+	<SubTexture name="OvercorruptedMenace_Loop instancia 10005" x="0" y="889" width="320" height="445"/>
+	<SubTexture name="OvercorruptedMenace_Loop instancia 10006" x="320" y="889" width="320" height="445"/>
+	<SubTexture name="OvercorruptedMenace_Loop instancia 10007" x="320" y="889" width="320" height="445"/>
+	<SubTexture name="OvercorruptedMenace_idle instancia 10000" x="640" y="889" width="314" height="441"/>
+	<SubTexture name="OvercorruptedMenace_idle instancia 10001" x="640" y="889" width="314" height="441"/>
+	<SubTexture name="OvercorruptedMenace_idle instancia 10002" x="954" y="889" width="314" height="441"/>
+	<SubTexture name="OvercorruptedMenace_idle instancia 10003" x="954" y="889" width="314" height="441"/>
+	<SubTexture name="OvercorruptedMenace_idle instancia 10004" x="1268" y="889" width="314" height="441"/>
+	<SubTexture name="OvercorruptedMenace_idle instancia 10005" x="1268" y="889" width="314" height="441"/>
+</TextureAtlas>

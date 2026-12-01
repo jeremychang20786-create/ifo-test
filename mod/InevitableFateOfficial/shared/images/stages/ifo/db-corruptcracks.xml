@@ -1,0 +1,18 @@
+<TextureAtlas imagePath="CorruptCracks.png">
+<SubTexture name="CorruptCracks0000" x="640" y="0" width="640" height="666" frameX="-13" frameY="-32" frameWidth="666" frameHeight="737" />
+<SubTexture name="CorruptCracks0001" x="640" y="0" width="640" height="666" frameX="-13" frameY="-32" frameWidth="666" frameHeight="737" />
+<SubTexture name="CorruptCracks0002" x="0" y="0" width="640" height="666" frameX="-14" frameY="-31" frameWidth="666" frameHeight="737" />
+<SubTexture name="CorruptCracks0003" x="0" y="0" width="640" height="666" frameX="-14" frameY="-31" frameWidth="666" frameHeight="737" />
+<SubTexture name="CorruptCracks0004" x="0" y="666" width="640" height="666" frameX="-13" frameY="-32" frameWidth="666" frameHeight="737" />
+<SubTexture name="CorruptCracks0005" x="0" y="666" width="640" height="666" frameX="-13" frameY="-32" frameWidth="666" frameHeight="737" />
+<SubTexture name="CorruptCracks0006" x="1281" y="0" width="640" height="666" frameX="-13" frameY="-32" frameWidth="666" frameHeight="737" />
+<SubTexture name="CorruptCracks0007" x="1281" y="0" width="640" height="666" frameX="-13" frameY="-32" frameWidth="666" frameHeight="737" />
+<SubTexture name="CorruptCracks0008" x="1279" y="666" width="639" height="654" frameX="-14" frameY="-36" frameWidth="666" frameHeight="737" />
+<SubTexture name="CorruptCracks0009" x="1279" y="666" width="639" height="654" frameX="-14" frameY="-36" frameWidth="666" frameHeight="737" />
+<SubTexture name="CorruptCracks0010" x="640" y="666" width="639" height="654" frameX="-14" frameY="-36" frameWidth="666" frameHeight="737" />
+<SubTexture name="CorruptCracks0011" x="640" y="666" width="639" height="654" frameX="-14" frameY="-36" frameWidth="666" frameHeight="737" />
+<SubTexture name="CorruptCracks0012" x="1921" y="0" width="639" height="654" frameX="-14" frameY="-36" frameWidth="666" frameHeight="737" />
+<SubTexture name="CorruptCracks0013" x="1921" y="0" width="639" height="654" frameX="-14" frameY="-36" frameWidth="666" frameHeight="737" />
+<SubTexture name="CorruptCracks0014" x="1921" y="654" width="638" height="650" frameX="-15" frameY="-40" frameWidth="666" frameHeight="737" />
+<SubTexture name="CorruptCracks0015" x="1921" y="654" width="638" height="650" frameX="-15" frameY="-40" frameWidth="666" frameHeight="737" />
+</TextureAtlas>
