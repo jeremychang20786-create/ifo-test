@@ -35,7 +35,14 @@ jobs:
           git clone --depth 1 --branch v0.8.7 https://github.com/FunkinCrew/Funkin funkin
           cd funkin
           git submodule update --init --depth 1 assets
-          mkdir -p art && echo "art" > art/readme.txt
+          # only the small parts of the big art repo that the build needs (icons + readme)
+          ART_SHA=$(git ls-tree HEAD art | awk '{print $3}')
+          rm -rf art && git init -q art && cd art
+          git remote add origin https://github.com/FunkinCrew/Funkin.art
+          git sparse-checkout init --no-cone
+          printf '/readme.txt\n/icons/\n/*.png\n/*.ico\n' > .git/info/sparse-checkout
+          git fetch -q --depth 1 --filter=blob:none origin $ART_SHA && git checkout -q FETCH_HEAD
+          ls; ls icons | head
 
       - name: Install Haxe
         uses: krdlab/setup-haxe@v1
