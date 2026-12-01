@@ -21,7 +21,7 @@ env:
 
 jobs:
   test:
-    runs-on: ubuntu-22.04
+    runs-on: ubuntu-24.04
     timeout-minutes: 300
     steps:
       - name: Checkout mod
@@ -56,7 +56,7 @@ jobs:
         uses: actions/cache/restore@v4
         with:
           path: funkin/.haxelib
-          key: hmm-v087-${{ hashFiles('funkin/hmm.json') }}
+          key: hmm-v087u24-${{ hashFiles('funkin/hmm.json') }}
 
       - name: Install haxelibs
         working-directory: funkin
@@ -76,7 +76,7 @@ jobs:
         uses: actions/cache/save@v4
         with:
           path: funkin/.haxelib
-          key: hmm-v087-${{ hashFiles('funkin/hmm.json') }}
+          key: hmm-v087u24-${{ hashFiles('funkin/hmm.json') }}
 
       - name: Build hxcpp tools
         working-directory: funkin
@@ -88,7 +88,7 @@ jobs:
         uses: actions/cache/restore@v4
         with:
           path: funkin/.haxelib/lime/git/ndll/Linux64
-          key: lime-ndll-v087-${{ hashFiles('funkin/hmm.json') }}
+          key: lime-ndll-v087b-${{ hashFiles('funkin/hmm.json') }}
 
       - name: Build lime
         if: steps.cache-lime.outputs.cache-hit != 'true'
@@ -98,14 +98,15 @@ jobs:
           git -C .haxelib/lime/git submodule update --init --recursive --depth 1 2>&1 | tail -5 || true
           # print everything live (so a hang shows where it is) and never wait on keyboard input
           timeout 40m haxelib run lime rebuild linux -64 -release -nocolor -v < /dev/null 2>&1 | tee $GITHUB_WORKSPACE/results/lime.log || true
-          ps aux | grep -E "neko|haxelib|g\+\+|gcc|cc1" | head -30 || true
+          ls -la .haxelib/lime/git/ndll/Linux64/
+          test -f .haxelib/lime/git/ndll/Linux64/lime.ndll
 
       - name: Save lime build
         if: steps.cache-lime.outputs.cache-hit != 'true'
         uses: actions/cache/save@v4
         with:
           path: funkin/.haxelib/lime/git/ndll/Linux64
-          key: lime-ndll-v087-${{ hashFiles('funkin/hmm.json') }}
+          key: lime-ndll-v087b-${{ hashFiles('funkin/hmm.json') }}
 
       - name: Check lime
         working-directory: funkin
