@@ -1,0 +1,161 @@
+name: IFO test run
+
+# Builds Friday Night Funkin' V-Slice 0.8.7 for Linux, loads the Inevitable Fate mod,
+# plays every song on botplay and saves the log + screenshots to the "results" branch.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ifo-test
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 240
+    steps:
+      - name: Checkout mod
+        uses: actions/checkout@v4
+        with:
+          path: ifo
+
+      - name: Checkout V-Slice 0.8.7
+        run: |
+          mkdir -p results
+          git clone --depth 1 --branch v0.8.7 https://github.com/FunkinCrew/Funkin funkin
+          cd funkin
+          git submodule update --init --depth 1 assets
+
+      - name: Install Haxe
+        uses: krdlab/setup-haxe@v1
+        with:
+          haxe-version: 4.3.7
+
+      - name: Install system packages
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y g++ libx11-dev libxi-dev libxext-dev libxinerama-dev libxrandr-dev \
+            libgl-dev libgl1-mesa-dev libgl1-mesa-dri libasound2-dev libpulse-dev \
+            libvlc-dev libvlccore-dev vlc-plugin-base xvfb imagemagick
+
+      - name: Restore haxelibs
+        id: cache-hmm
+        uses: actions/cache@v4
+        with:
+          path: funkin/.haxelib
+          key: hmm-v087-${{ hashFiles('funkin/hmm.json') }}
+
+      - name: Install haxelibs
+        working-directory: funkin
+        run: |
+          haxelib --never newrepo || true
+          haxelib --global --never git haxelib https://github.com/FunkinCrew/haxelib.git funkin-patches --skip-dependencies || haxelib --global --never git haxelib https://github.com/FunkinCrew/haxelib.git
+          haxelib --global --never git hmm https://github.com/FunkinCrew/hmm funkin-patches || haxelib --global --never git hmm https://github.com/FunkinCrew/hmm.git
+          if [ "${{ steps.cache-hmm.outputs.cache-hit }}" != "true" ]; then
+            haxelib --global run hmm install -q 2>&1 | tee $GITHUB_WORKSPACE/results/haxelib.log
+          fi
+          haxelib list
+
+      - name: Build hxcpp tools
+        working-directory: funkin
+        run: |
+          pushd .haxelib/hxcpp/git/tools/hxcpp && haxe compile.hxml && popd
+
+      - name: Restore build cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            funkin/.haxelib/lime/git/ndll/Linux64
+            funkin/export/release/linux/obj
+          key: build-v087-${{ github.sha }}
+          restore-keys: build-v087-
+
+      - name: Build lime
+        working-directory: funkin
+        run: |
+          if [ ! -f .haxelib/lime/git/ndll/Linux64/lime.ndll ]; then
+            git -C .haxelib/lime/git submodule update --init --recursive --depth 1 || true
+            haxelib run lime rebuild hxcpp || true
+            haxelib run lime rebuild cpp -64 -release -nocolor 2>&1 | tail -300 > $GITHUB_WORKSPACE/results/lime.log
+          fi
+
+      - name: Make error popups print instead (no one to click them on a server)
+        working-directory: funkin
+        run: |
+          python3 - <<'PY'
+          import re
+          p = 'source/funkin/util/WindowUtil.hx'
+          s = open(p).read()
+          s = re.sub(r'lime\.app\.Application\.current\.window\.alert\(lime\.ui\.MessageBoxType\.(\w+), desc, name\);',
+                     r"trace('[POPUP \1] ' + name + ': ' + desc);", s)
+          open(p, 'w').write(s)
+          print(s.count('[POPUP'))
+          PY
+          touch .env
+
+      - name: Build game
+        working-directory: funkin
+        timeout-minutes: 150
+        run: |
+          haxelib run lime build linux -release -nocolor 2>&1 | tee $GITHUB_WORKSPACE/results/build-full.log | tail -100
+          tail -400 $GITHUB_WORKSPACE/results/build-full.log > $GITHUB_WORKSPACE/results/build.log
+          rm $GITHUB_WORKSPACE/results/build-full.log
+
+      - name: Install the mod
+        run: |
+          BIN=funkin/export/release/linux/bin
+          ls $BIN
+          mkdir -p $BIN/mods
+          cp -r ifo/mod/InevitableFateOfficial ifo/mod/IFOAutoTest $BIN/mods/
+
+      - name: Play every song
+        run: |
+          BIN=$PWD/funkin/export/release/linux/bin
+          OUT=$PWD/results
+          mkdir -p $OUT/shots
+          Xvfb :99 -screen 0 1280x720x24 &
+          sleep 3
+          export DISPLAY=:99 ALSOFT_DRIVERS=null SDL_AUDIODRIVER=dummy
+          cd $BIN
+          ./Funkin > $OUT/game.log 2>&1 &
+          PID=$!
+          START=$(date +%s)
+          while kill -0 $PID 2>/dev/null; do
+            sleep 5
+            T=$(( $(date +%s) - START ))
+            import -window root -resize 640x360 -quality 60 $OUT/shots/$(printf '%05d' $T).jpg 2>/dev/null || true
+            if grep -q 'IFOTEST [0-9]* DONE' $OUT/game.log; then echo "finished"; sleep 3; break; fi
+            if [ $T -gt 3600 ]; then echo "time limit"; break; fi
+          done
+          kill $PID 2>/dev/null || true
+          sleep 2
+          kill -9 $PID 2>/dev/null || true
+          if [ -d logs ]; then cp -r logs $OUT/game-logs || true; fi
+          cd $OUT
+          {
+            echo "== test lines =="; grep -a 'IFOTEST' game.log || true
+            echo; echo "== popups / errors / warnings =="
+            grep -a -n -i -E 'POPUP|error|exception|uncaught|could not|failed|missing|null object|invalid' game.log | grep -v 'IFOTEST' | head -400 || true
+          } > report.txt
+          tail -50 game.log
+
+      - name: Save results to the results branch
+        if: always()
+        run: |
+          mkdir -p results
+          rm -f results/build-full.log
+          cd results
+          git init -q
+          git config user.name "ifo-test-bot"
+          git config user.email "ifo-test-bot@users.noreply.github.com"
+          git checkout -q -b results
+          echo "run ${{ github.run_id }} for ${{ github.sha }} at $(date -u)" > RUN.txt
+          git add -A
+          git commit -q -m "Test results for ${{ github.sha }}"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" results
