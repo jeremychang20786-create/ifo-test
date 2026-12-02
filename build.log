@@ -1,0 +1,94 @@
+[44m[1m INFO [0m Friday Night Funkin' - 0.8.7
+[44m[1m INFO [0m Initializing build...
+[44m[1m INFO [0m Git Branch:     HEAD
+[44m[1m INFO [0m Git Commit:     b221548
+[44m[1m INFO [0m Git Modified?   true
+[44m[1m INFO [0m Display?        false
+[44m[1m INFO [0m Target Platform: Linux
+[44m[1m INFO [0m Target Platform Type: Desktop
+[44m[1m INFO [0m Target Language: C++
+[44m[1m INFO [0m Output directory: export/release
+[44m[1m INFO [0m ----------------------------------------------------------------
+[44m[1m INFO [0m FEATURE FLAGS
+[44m[1m INFO [0m Enabled Flags ✓                Disabled Flags × 
+[44m[1m INFO [0m ----------------------------------------------------------------
+[44m[1m INFO [0m ✓ FEATURE_ANIMATION_EDITOR     | × CENSOR_EXPLETIVES
+[44m[1m INFO [0m ✓ FEATURE_CHART_EDITOR         | × EMBED_ASSETS
+[44m[1m INFO [0m ✓ FEATURE_DEBUG_DISPLAY        | × EXCLUDE_ARMV7
+[44m[1m INFO [0m ✓ FEATURE_DEBUG_MENU           | × FEATURE_COMPRESSED_TEXTURES
+[44m[1m INFO [0m ✓ FEATURE_DISCORD_RPC          | × FEATURE_DEBUG_FILE_LOGGING
+[44m[1m INFO [0m ✓ FEATURE_FILE_DROP            | × FEATURE_DEBUG_FUNCTIONS
+[44m[1m INFO [0m ✓ FEATURE_FUNKVIS              | × FEATURE_GHOST_TAPPING
+[44m[1m INFO [0m ✓ FEATURE_HAXEUI               | × FEATURE_HAPTICS
+[44m[1m INFO [0m ✓ FEATURE_LAG_ADJUSTMENT       | × FEATURE_MOBILE_ADVERTISEMENTS
+[44m[1m INFO [0m ✓ FEATURE_LOG_TRACE            | × FEATURE_MOBILE_AGESIGNALS
+[44m[1m INFO [0m ✓ FEATURE_LOST_FOCUS_VOLUME    | × FEATURE_MOBILE_IAP
+[44m[1m INFO [0m ✓ FEATURE_NAUGHTYNESS          | × FEATURE_MOBILE_IAR
+[44m[1m INFO [0m ✓ FEATURE_NEWGROUNDS           | × FEATURE_MOBILE_WEBVIEW
+[44m[1m INFO [0m ✓ FEATURE_NEWGROUNDS_EVENTS    | × FEATURE_NEWGROUNDS_AUTOLOGIN
+[44m[1m INFO [0m ✓ FEATURE_OPEN_URL             | × FEATURE_NEWGROUNDS_DEBUG
+[44m[1m INFO [0m ✓ FEATURE_PARTIAL_SOUNDS       | × FEATURE_NEWGROUNDS_TESTING_MEDALS
+[44m[1m INFO [0m ✓ FEATURE_POLYMOD_MODS         | × FEATURE_RESULTS_DEBUG
+[44m[1m INFO [0m ✓ FEATURE_SCREENSHOTS          | × FEATURE_TOUCH_CONTROLS
+[44m[1m INFO [0m ✓ FEATURE_STAGE_EDITOR         | × FEATURE_TOUCH_HERE_TO_PLAY
+[44m[1m INFO [0m ✓ FEATURE_VIDEO_PLAYBACK       | × FORCE_BLEND_SHADER
+[44m[1m INFO [0m ✓ FEATURE_VIDEO_SUBTITLES      | × GITHUB_BUILD
+[44m[1m INFO [0m ✓ HARDCODED_CREDITS            | × REDIRECT_ASSETS_FOLDER
+[44m[1m INFO [0m ✓ PRELOAD_ALL                  | × TESTING_ADS
+[44m[1m INFO [0m ✓ UNLOCK_EVERYTHING            | 
+[44m[1m INFO [0m ----------------------------------------------------------------
+[44m[1m INFO [0m Assets folder does not exist (export/release/linux/bin/assets)
+[44m[1m INFO [0m Including assets alongside executable...
+[44m[1m INFO [0m Done including assets.
+[43m[1m WARNING [0m [33m[1mSome libraries differ from the versions defined in hmm.json.[0m
+[43m[1m WARNING [0m [33m[1mTo ensure consistency, it's recommended to stop the build and run `hmm reinstall [library]`.[0m
+[43m[1m WARNING [0m [33m[1mIf you're intentionally using development builds or newer versions, you can ignore this warning.[0m
+
+- FlxPartialSound
+[31m   Current:  b2215482c25c5e98a72ac47b4807018934480d01[0m
+[32m   Expected: 13a0949395250216b9b500ca0731b46841e46085[0m
+
+[1m[44m INFO [0m Generated console registration for: funkin.ui.debug.anim.FlxAnimateTest
+[1m[44m INFO [0m Generated console registration for: funkin.Assets
+[1m[44m INFO [0m Generated console registration for: funkin.Paths
+[1m[44m INFO [0m Generated console registration for: funkin.save.Save
+[41m[1m ENVIRONMENT [0m source/funkin/api/newgrounds/NewgroundsClient.hx:23: characters 3-43
+
+ 23 |   [1m  static final API_NG_APP_ID:Null<String>;[0m
+    |     [91m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+    |  [91mValue for [0m[91m[1mAPI_NG_APP_ID[0m[91m not found in the environment file.[0m
+
+[41m[1m ENVIRONMENT [0m source/funkin/api/newgrounds/NewgroundsClient.hx:25: characters 3-44
+
+ 25 |   [1m  static final API_NG_ENC_KEY:Null<String>;[0m
+    |     [91m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+    |  [91mValue for [0m[91m[1mAPI_NG_ENC_KEY[0m[91m not found in the environment file.[0m
+
+[1m[44m INFO [0m Generated console registration for: funkin.util.plugins.NewgroundsMedalPlugin
+[41m[1m ENVIRONMENT [0m source/funkin/api/discord/DiscordClient.hx:18: characters 3-47
+
+ 18 |   [1m  static final DISCORD_CLIENT_ID:Null<String>;[0m
+    |     [91m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+    |  [91mValue for [0m[91m[1mDISCORD_CLIENT_ID[0m[91m not found in the environment file.[0m
+
+[1m[44m INFO [0m Hardcoding credits data...
+[1m[44m INFO [0m CreditsData(39 entries containing 160 lines)
+[30;44m INFO [0m (unknown position)
+
+   | PolymodScriptClassMacro: Created 432 custom abstract implementations in 0.745595932006835938 sec.
+
+[30;44m INFO [0m (unknown position)
+
+   | PolymodScriptClassMacro: Registered 45 HScriptedClasses, 552 abstract impls, 121 typedefs in 0.1368560791015625 sec.
+
+
+
+
+
+
+
+
+
+
+
+[1m[44m INFO [0m Build took: 17 minutes 54.1 seconds

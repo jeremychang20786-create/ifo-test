@@ -1,0 +1,1163 @@
+[ALSOFT] (EE) Could not query RTKit: No such file or directory (2)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:111: [48;2;255;34;170m[1m PRELOADER [0m Starting custom preloader...
+source/funkin/ui/transition/preload/FunkinPreloader.hx:133: [48;2;255;34;170m[1m PRELOADER [0m Resolution: 1280x720
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m DownloadingAssets (100%, 0.16 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m PreloadingPlayAssets (100%, 0.55 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m PreloadingPlayAssets (0%, 0.57 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m PreloadingPlayAssets (16%, 0.59 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m PreloadingPlayAssets (33%, 0.6 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m PreloadingPlayAssets (50%, 0.62 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m PreloadingPlayAssets (66%, 0.64 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m PreloadingPlayAssets (83%, 0.65 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m InitializingScripts (0%, 0.67 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m CachingGraphics (0%, 0.69 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m CachingGraphics (16%, 0.72 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m CachingGraphics (33%, 0.74 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m CachingGraphics (50%, 0.75 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m CachingGraphics (66%, 0.77 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m CachingGraphics (83%, 0.79 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m CachingGraphics (99%, 0.8 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m CachingAudio (0%, 0.82 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m CachingAudio (16%, 0.85 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m CachingAudio (33%, 0.87 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m CachingAudio (50%, 0.89 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m CachingAudio (66%, 0.9 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m CachingAudio (83%, 0.92 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m CachingAudio (99%, 0.94 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m CachingData (0%, 0.95 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m CachingData (16%, 0.99 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m CachingData (33%, 1 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m CachingData (49%, 1.02 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m CachingData (66%, 1.04 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m CachingData (83%, 1.05 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m CachingData (99%, 1.07 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m ParsingSpritesheets (0%, 1.09 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m ParsingSpritesheets (16%, 1.12 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m ParsingSpritesheets (33%, 1.14 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m ParsingSpritesheets (50%, 1.15 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m ParsingSpritesheets (66%, 1.17 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m ParsingSpritesheets (83%, 1.19 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m ParsingStages (0%, 1.2 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m ParsingStages (16%, 1.24 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m ParsingStages (33%, 1.25 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m ParsingStages (49%, 1.27 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m ParsingStages (66%, 1.29 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m ParsingStages (83%, 1.3 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m ParsingStages (99%, 1.32 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m ParsingCharacters (0%, 1.34 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m ParsingCharacters (16%, 1.37 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m ParsingCharacters (33%, 1.39 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m ParsingCharacters (50%, 1.4 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m ParsingCharacters (66%, 1.42 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m ParsingCharacters (83%, 1.44 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m ParsingCharacters (99%, 1.45 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m ParsingSongs (0%, 1.47 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m ParsingSongs (16%, 1.5 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m ParsingSongs (33%, 1.52 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m ParsingSongs (50%, 1.54 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m ParsingSongs (66%, 1.55 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m ParsingSongs (83%, 1.57 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m ParsingSongs (99%, 1.59 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m Complete (0%, 1.6 sec)
+source/funkin/ui/transition/preload/FunkinPreloader.hx:884: [48;2;255;34;170m[1m PRELOADER [0m Complete (100%, 1.62 sec)
+source/funkin/util/logging/CrashHandler.hx:34: [LOG] Enabling standard uncaught error handler...
+source/funkin/util/logging/CrashHandler.hx:38: [LOG] Enabling C++ critical error handler...
+source/funkin/util/logging/CrashHandler.hx:259: ERROR HANDLER STATUS: true
+source/funkin/util/logging/CrashHandler.hx:262: Define: openfl_enable_handle_error is enabled
+source/funkin/util/logging/CrashHandler.hx:270: Define: openfl_disable_handle_error is disabled
+source/funkin/modding/[1mPolymodHandler.hx[0m:[1m102[0m: Initializing Polymod (using all mods)...
+source/funkin/modding/[1mPolymodHandler.hx[0m:[1m534[0m: Scanning the mods folder...
+source/funkin/modding/[1mPolymodErrorHandler.hx[0m:[1m53[0m: [1m[43m WARNING [0m A mod is missing an icon: Could not find mod icon file: mods/IFOAutoTest/_polymod_icon.png
+source/funkin/modding/[1mPolymodHandler.hx[0m:[1m544[0m: Found 2 mods when scanning.
+source/funkin/modding/[1mPolymodHandler.hx[0m:[1m145[0m: Attempting to load 2 mods...
+source/funkin/modding/[1mPolymodErrorHandler.hx[0m:[1m53[0m: [1m[43m WARNING [0m A mod is missing an icon: Could not find mod icon file: mods/IFOAutoTest/_polymod_icon.png
+polymod/util/[1mDependencyUtil.hx[0m:[1m141[0m: Building topology for mods: [ModMetadata(InevitableFateOfficial:2.0.0),ModMetadata(IFOAutoTest:1.0.0)]
+source/funkin/modding/[1mPolymodErrorHandler.hx[0m:[1m207[0m: [1m[44m INFO [0m Preparing to load mod mods/InevitableFateOfficial
+source/funkin/modding/[1mPolymodErrorHandler.hx[0m:[1m88[0m: [1m[44m INFO [0m Loaded mod - Done loading mod mods/InevitableFateOfficial
+source/funkin/modding/[1mPolymodErrorHandler.hx[0m:[1m207[0m: [1m[44m INFO [0m Preparing to load mod mods/IFOAutoTest
+source/funkin/modding/[1mPolymodErrorHandler.hx[0m:[1m88[0m: [1m[44m INFO [0m Loaded mod - Done loading mod mods/IFOAutoTest
+source/funkin/modding/[1mPolymodErrorHandler.hx[0m:[1m170[0m: [1m[43m WARNING [0m Scripted class FlxG has already been imported.
+source/funkin/modding/[1mPolymodErrorHandler.hx[0m:[1m170[0m: [1m[43m WARNING [0m Scripted class Assets has already been imported.
+source/funkin/modding/[1mPolymodErrorHandler.hx[0m:[1m170[0m: [1m[43m WARNING [0m Scripted class Paths has already been imported.
+source/funkin/modding/[1mPolymodErrorHandler.hx[0m:[1m170[0m: [1m[43m WARNING [0m Scripted class Preferences has already been imported.
+source/funkin/modding/[1mPolymodErrorHandler.hx[0m:[1m170[0m: [1m[43m WARNING [0m Scripted class FlxG has already been imported.
+source/funkin/modding/[1mPolymodErrorHandler.hx[0m:[1m170[0m: [1m[43m WARNING [0m Scripted class Paths has already been imported.
+source/funkin/modding/[1mPolymodErrorHandler.hx[0m:[1m170[0m: [1m[43m WARNING [0m Scripted class FlxTweenUtil has already been imported.
+source/funkin/modding/[1mPolymodHandler.hx[0m:[1m197[0m: Mod loading complete. We loaded 2 / 2 mods.
+source/funkin/modding/[1mPolymodHandler.hx[0m:[1m205[0m:  * Inevitable Fate (Official) v2.0.0 [InevitableFateOfficial]
+source/funkin/modding/[1mPolymodHandler.hx[0m:[1m205[0m:  * IFO Auto Test v1.0.0 [IFOAutoTest]
+source/funkin/save/[1mSave.hx[0m:[1m48[0m: [48;2;0;238;255m[1m SAVE [0m Loading save...
+source/funkin/save/[1mSave.hx[0m:[1m772[0m: [1m[47m SAVE [0m Loading save from slot 1...
+source/funkin/save/[1mSave.hx[0m:[1m798[0m: [1m[47m SAVE [0m Loaded existing save data in slot 1.
+source/funkin/save/migrator/[1mSaveDataMigrator.hx[0m:[1m20[0m: [1m[47m SAVE [0m No version found in save data! Returning blank data.
+source/funkin/save/migrator/[1mSaveDataMigrator.hx[0m:[1m21[0m: { }
+source/funkin/util/[1mWindowUtil.hx[0m:[1m199[0m: Failed to set VSync mode to 0
+source/funkin/api/newgrounds/[1mNewgroundsClient.hx[0m:[1m43[0m: [48;5;208m[1m NEWGROUNDS [0m Initializing client...
+source/funkin/api/discord/[1mDiscordClient.hx[0m:[1m43[0m: [44m[1m DISCORD [0m Initializing event handlers...
+source/funkin/api/discord/[1mDiscordClient.hx[0m:[1m54[0m: [44m[1m DISCORD [0m Initializing connection...
+source/funkin/[1mInitState.hx[0m:[1m288[0m: Parsing game data...
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m43[0m: Instantiating 9 built-in song events...
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m53[0m:  Loaded built-in song event: ZoomCamera
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m53[0m:  Loaded built-in song event: SetTargetBopSpeed
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m53[0m:  Loaded built-in song event: SetHealthIcon
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m53[0m:  Loaded built-in song event: SetCameraBop
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m53[0m:  Loaded built-in song event: ScrollSpeed
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m53[0m:  Loaded built-in song event: PlayAnimation
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m53[0m:  Loaded built-in song event: FocusCamera
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m66[0m: Instantiating 0 scripted song events...
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SONG [0m [1m[44m INFO [0mParsing 26 scripted entries...
+source/funkin/play/song/[1mSong.hx[0m:[1m754[0m: [48;2;0;238;255m[1m SONG [0m Loaded variation: erect
+source/funkin/play/song/[1mSong.hx[0m:[1m754[0m: [48;2;0;238;255m[1m SONG [0m Loaded variation: pico
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SONG [0m Successfully created scripted entry (BopeeboSong = bopeebo)
+source/funkin/play/song/[1mSong.hx[0m:[1m754[0m: [48;2;0;238;255m[1m SONG [0m Loaded variation: pico
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SONG [0m Successfully created scripted entry (GunsSong = guns)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SONG [0m Successfully created scripted entry (WinterHorrorlandSong = winter-horrorland)
+source/funkin/play/song/[1mSong.hx[0m:[1m754[0m: [48;2;0;238;255m[1m SONG [0m Loaded variation: erect
+source/funkin/play/song/[1mSong.hx[0m:[1m754[0m: [48;2;0;238;255m[1m SONG [0m Loaded variation: pico
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SONG [0m Successfully created scripted entry (DadbattleSong = dadbattle)
+source/funkin/play/song/[1mSong.hx[0m:[1m754[0m: [48;2;0;238;255m[1m SONG [0m Loaded variation: erect
+source/funkin/play/song/[1mSong.hx[0m:[1m754[0m: [48;2;0;238;255m[1m SONG [0m Loaded variation: pico
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SONG [0m Successfully created scripted entry (SpookeezSong = spookeez)
+source/funkin/play/song/[1mSong.hx[0m:[1m754[0m: [48;2;0;238;255m[1m SONG [0m Loaded variation: bf
+source/funkin/play/song/[1mSong.hx[0m:[1m754[0m: [48;2;0;238;255m[1m SONG [0m Loaded variation: erect
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SONG [0m Successfully created scripted entry (DarnellSong = darnell)
+source/funkin/play/song/[1mSong.hx[0m:[1m754[0m: [48;2;0;238;255m[1m SONG [0m Loaded variation: erect
+source/funkin/play/song/[1mSong.hx[0m:[1m754[0m: [48;2;0;238;255m[1m SONG [0m Loaded variation: pico
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SONG [0m Successfully created scripted entry (RosesPicoMixSong = roses, pico)
+source/funkin/play/song/[1mSong.hx[0m:[1m754[0m: [48;2;0;238;255m[1m SONG [0m Loaded variation: erect
+source/funkin/play/song/[1mSong.hx[0m:[1m754[0m: [48;2;0;238;255m[1m SONG [0m Loaded variation: pico
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SONG [0m Successfully created scripted entry (UghSong = ugh)
+source/funkin/play/song/[1mSong.hx[0m:[1m754[0m: [48;2;0;238;255m[1m SONG [0m Loaded variation: erect
+source/funkin/play/song/[1mSong.hx[0m:[1m754[0m: [48;2;0;238;255m[1m SONG [0m Loaded variation: pico
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SONG [0m Successfully created scripted entry (SenpaiPicoMixSong = senpai, pico)
+source/funkin/play/song/[1mSong.hx[0m:[1m754[0m: [48;2;0;238;255m[1m SONG [0m Loaded variation: erect
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SONG [0m Successfully created scripted entry (ThornsSong = thorns)
+source/funkin/play/song/[1mSong.hx[0m:[1m754[0m: [48;2;0;238;255m[1m SONG [0m Loaded variation: pico
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SONG [0m Successfully created scripted entry (StressPicoMixSong = stress, pico)
+source/funkin/play/song/[1mSong.hx[0m:[1m754[0m: [48;2;0;238;255m[1m SONG [0m Loaded variation: erect
+source/funkin/play/song/[1mSong.hx[0m:[1m754[0m: [48;2;0;238;255m[1m SONG [0m Loaded variation: pico
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SONG [0m Successfully created scripted entry (EggnogErectSong = eggnog, erect)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SONG [0m Successfully created scripted entry (SpaghettiSong = spaghetti)
+source/funkin/play/song/[1mSong.hx[0m:[1m754[0m: [48;2;0;238;255m[1m SONG [0m Loaded variation: erect
+source/funkin/play/song/[1mSong.hx[0m:[1m754[0m: [48;2;0;238;255m[1m SONG [0m Loaded variation: pico
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SONG [0m Successfully created scripted entry (FreshSong = fresh)
+source/funkin/play/song/[1mSong.hx[0m:[1m754[0m: [48;2;0;238;255m[1m SONG [0m Loaded variation: pico
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SONG [0m Successfully created scripted entry (StressSong = stress)
+source/funkin/play/song/[1mSong.hx[0m:[1m754[0m: [48;2;0;238;255m[1m SONG [0m Loaded variation: erect
+source/funkin/play/song/[1mSong.hx[0m:[1m754[0m: [48;2;0;238;255m[1m SONG [0m Loaded variation: pico
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SONG [0m Successfully created scripted entry (SenpaiSong = senpai)
+source/funkin/play/song/[1mSong.hx[0m:[1m754[0m: [48;2;0;238;255m[1m SONG [0m Loaded variation: erect
+source/funkin/play/song/[1mSong.hx[0m:[1m754[0m: [48;2;0;238;255m[1m SONG [0m Loaded variation: pico
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SONG [0m Successfully created scripted entry (RosesSong = roses)
+source/funkin/play/song/[1mSong.hx[0m:[1m754[0m: [48;2;0;238;255m[1m SONG [0m Loaded variation: erect
+source/funkin/play/song/[1mSong.hx[0m:[1m754[0m: [48;2;0;238;255m[1m SONG [0m Loaded variation: pico
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SONG [0m Successfully created scripted entry (CocoaSong = cocoa)
+source/funkin/play/song/[1mSong.hx[0m:[1m754[0m: [48;2;0;238;255m[1m SONG [0m Loaded variation: erect
+source/funkin/play/song/[1mSong.hx[0m:[1m754[0m: [48;2;0;238;255m[1m SONG [0m Loaded variation: pico
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SONG [0m Successfully created scripted entry (SouthSong = south)
+source/funkin/play/song/[1mSong.hx[0m:[1m754[0m: [48;2;0;238;255m[1m SONG [0m Loaded variation: bf
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SONG [0m Successfully created scripted entry (LitUpSong = lit-up)
+source/funkin/play/song/[1mSong.hx[0m:[1m754[0m: [48;2;0;238;255m[1m SONG [0m Loaded variation: erect
+source/funkin/play/song/[1mSong.hx[0m:[1m754[0m: [48;2;0;238;255m[1m SONG [0m Loaded variation: pico
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SONG [0m Successfully created scripted entry (BlammedSong = blammed)
+source/funkin/play/song/[1mSong.hx[0m:[1m754[0m: [48;2;0;238;255m[1m SONG [0m Loaded variation: erect
+source/funkin/play/song/[1mSong.hx[0m:[1m754[0m: [48;2;0;238;255m[1m SONG [0m Loaded variation: pico
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SONG [0m Successfully created scripted entry (EggnogSong = eggnog)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SONG [0m Successfully created scripted entry (TwoHOTSong = 2hot)
+source/funkin/play/song/[1mSong.hx[0m:[1m754[0m: [48;2;0;238;255m[1m SONG [0m Loaded variation: erect
+source/funkin/play/song/[1mSong.hx[0m:[1m754[0m: [48;2;0;238;255m[1m SONG [0m Loaded variation: pico
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SONG [0m Successfully created scripted entry (PicoSong = pico)
+source/funkin/play/song/[1mSong.hx[0m:[1m754[0m: [48;2;0;238;255m[1m SONG [0m Loaded variation: erect
+source/funkin/play/song/[1mSong.hx[0m:[1m754[0m: [48;2;0;238;255m[1m SONG [0m Loaded variation: pico
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SONG [0m Successfully created scripted entry (PhillyNiceSong = philly-nice)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SONG [0m Successfully created scripted entry (BlazinSong = blazin)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SONG [0m Parsing 13 unscripted entries...
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SONG [0m Loaded entry data: Song(ifo-deadly-ballistic)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SONG [0m Loaded entry data: Song(ifo-detonation)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SONG [0m Loaded entry data: Song(ifo-deadly-blast)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SONG [0m Loaded entry data: Song(ifo-cycles-end)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SONG [0m Loaded entry data: Song(ifo-abnormal)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SONG [0m Loaded entry data: Song(ifo-endless-cycle)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SONG [0m Loaded entry data: Song(ifo-overcorrupted)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SONG [0m Loaded entry data: Song(ifo-detonation-but-yippeee)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SONG [0m Loaded entry data: Song(monster)
+source/funkin/play/song/[1mSong.hx[0m:[1m754[0m: [48;2;0;238;255m[1m SONG [0m Loaded variation: erect
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SONG [0m Loaded entry data: Song(satin-panties)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SONG [0m Loaded entry data: Song(tutorial)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SONG [0m Loaded entry data: Song(milf)
+source/funkin/play/song/[1mSong.hx[0m:[1m754[0m: [48;2;0;238;255m[1m SONG [0m Loaded variation: erect
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SONG [0m Loaded entry data: Song(high)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m LEVEL [0m [1m[44m INFO [0mParsing 2 scripted entries...
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m LEVEL [0m Successfully created scripted entry (Weekend1Level = weekend1)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m LEVEL [0m Successfully created scripted entry (SserafimLevel = sserafim)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m LEVEL [0m [1m[44m INFO [0mParsing 11 unscripted entries...
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m LEVEL [0m Loaded entry data: Level(ifo-retry)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m LEVEL [0m Loaded entry data: Level(ifo-whitty)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m LEVEL [0m Loaded entry data: Level(ifo-extra)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m LEVEL [0m Loaded entry data: Level(week6)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m LEVEL [0m Loaded entry data: Level(week1)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m LEVEL [0m Loaded entry data: Level(week7)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m LEVEL [0m Loaded entry data: Level(week2)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m LEVEL [0m Loaded entry data: Level(week3)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m LEVEL [0m Loaded entry data: Level(week4)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m LEVEL [0m Loaded entry data: Level(tutorial)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m LEVEL [0m Loaded entry data: Level(week5)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m NOTESTYLE [0m [1m[44m INFO [0mParsing 0 scripted entries...
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m NOTESTYLE [0m [1m[44m INFO [0mParsing 6 unscripted entries...
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m NOTESTYLE [0m Loaded entry data: NoteStyle(ifo-hurt)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m NOTESTYLE [0m Loaded entry data: NoteStyle(ifo-old)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m NOTESTYLE [0m Loaded entry data: NoteStyle(ifo)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m NOTESTYLE [0m Loaded entry data: NoteStyle(ifo-balls)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m NOTESTYLE [0m Loaded entry data: NoteStyle(funkin)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m NOTESTYLE [0m Loaded entry data: NoteStyle(pixel)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m PLAYER [0m [1m[44m INFO [0mParsing 1 scripted entries...
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m PLAYER [0m Successfully created scripted entry (PicoPlayableCharacter = pico)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m PLAYER [0m [1m[44m INFO [0mParsing 1 unscripted entries...
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m PLAYER [0m Loaded entry data: PlayableCharacter(bf)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m PLAYER [0m Loaded 2 playable characters with 13 associations.
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m CONVERSATION [0m [1m[44m INFO [0mParsing 1 scripted entries...
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m CONVERSATION [0m Successfully created scripted entry (SenpaiPicoConversation = senpai-pico)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m CONVERSATION [0m [1m[44m INFO [0mParsing 9 unscripted entries...
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m CONVERSATION [0m Loaded entry data: (x: 0 | y: 0 | w: 0 | h: 0 | visible: true | velocity: (x: 0 | y: 0))
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m CONVERSATION [0m Loaded entry data: (x: 0 | y: 0 | w: 0 | h: 0 | visible: true | velocity: (x: 0 | y: 0))
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m CONVERSATION [0m Loaded entry data: (x: 0 | y: 0 | w: 0 | h: 0 | visible: true | velocity: (x: 0 | y: 0))
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m CONVERSATION [0m Loaded entry data: (x: 0 | y: 0 | w: 0 | h: 0 | visible: true | velocity: (x: 0 | y: 0))
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m CONVERSATION [0m Loaded entry data: (x: 0 | y: 0 | w: 0 | h: 0 | visible: true | velocity: (x: 0 | y: 0))
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m CONVERSATION [0m Loaded entry data: (x: 0 | y: 0 | w: 0 | h: 0 | visible: true | velocity: (x: 0 | y: 0))
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m CONVERSATION [0m Loaded entry data: (x: 0 | y: 0 | w: 0 | h: 0 | visible: true | velocity: (x: 0 | y: 0))
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m CONVERSATION [0m Loaded entry data: (x: 0 | y: 0 | w: 0 | h: 0 | visible: true | velocity: (x: 0 | y: 0))
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m CONVERSATION [0m Loaded entry data: (x: 0 | y: 0 | w: 0 | h: 0 | visible: true | velocity: (x: 0 | y: 0))
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m DIALOGUEBOX [0m [1m[44m INFO [0mParsing 2 scripted entries...
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m DIALOGUEBOX [0m Successfully created scripted entry (RosesDialogueBox = roses)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m DIALOGUEBOX [0m Successfully created scripted entry (ThornsDialogueBox = thorns)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m DIALOGUEBOX [0m [1m[44m INFO [0mParsing 5 unscripted entries...
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m DIALOGUEBOX [0m Loaded entry data: (x: 0 | y: 0 | w: 0 | h: 0 | visible: true | velocity: (x: 0 | y: 0))
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m DIALOGUEBOX [0m Loaded entry data: (x: 0 | y: 0 | w: 0 | h: 0 | visible: true | velocity: (x: 0 | y: 0))
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m DIALOGUEBOX [0m Loaded entry data: (x: 0 | y: 0 | w: 0 | h: 0 | visible: true | velocity: (x: 0 | y: 0))
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m DIALOGUEBOX [0m Loaded entry data: (x: 0 | y: 0 | w: 0 | h: 0 | visible: true | velocity: (x: 0 | y: 0))
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m DIALOGUEBOX [0m Loaded entry data: (x: 0 | y: 0 | w: 0 | h: 0 | visible: true | velocity: (x: 0 | y: 0))
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SPEAKER [0m [1m[44m INFO [0mParsing 0 scripted entries...
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SPEAKER [0m [1m[44m INFO [0mParsing 13 unscripted entries...
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SPEAKER [0m Loaded entry data: (x: 0 | y: 0 | w: 0 | h: 0 | visible: true | velocity: (x: 0 | y: 0))
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SPEAKER [0m Loaded entry data: (x: 0 | y: 0 | w: 0 | h: 0 | visible: true | velocity: (x: 0 | y: 0))
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SPEAKER [0m Loaded entry data: (x: 0 | y: 0 | w: 0 | h: 0 | visible: true | velocity: (x: 0 | y: 0))
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SPEAKER [0m Loaded entry data: (x: 0 | y: 0 | w: 0 | h: 0 | visible: true | velocity: (x: 0 | y: 0))
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SPEAKER [0m Loaded entry data: (x: 0 | y: 0 | w: 0 | h: 0 | visible: true | velocity: (x: 0 | y: 0))
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SPEAKER [0m Loaded entry data: (x: 0 | y: 0 | w: 0 | h: 0 | visible: true | velocity: (x: 0 | y: 0))
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SPEAKER [0m Loaded entry data: (x: 0 | y: 0 | w: 0 | h: 0 | visible: true | velocity: (x: 0 | y: 0))
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SPEAKER [0m Loaded entry data: (x: 0 | y: 0 | w: 0 | h: 0 | visible: true | velocity: (x: 0 | y: 0))
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SPEAKER [0m Loaded entry data: (x: 0 | y: 0 | w: 0 | h: 0 | visible: true | velocity: (x: 0 | y: 0))
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SPEAKER [0m Loaded entry data: (x: 0 | y: 0 | w: 0 | h: 0 | visible: true | velocity: (x: 0 | y: 0))
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SPEAKER [0m Loaded entry data: (x: 0 | y: 0 | w: 0 | h: 0 | visible: true | velocity: (x: 0 | y: 0))
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SPEAKER [0m Loaded entry data: (x: 0 | y: 0 | w: 0 | h: 0 | visible: true | velocity: (x: 0 | y: 0))
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m SPEAKER [0m Loaded entry data: (x: 0 | y: 0 | w: 0 | h: 0 | visible: true | velocity: (x: 0 | y: 0))
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m FREEPLAYSTYLE [0m [1m[44m INFO [0mParsing 0 scripted entries...
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m FREEPLAYSTYLE [0m [1m[44m INFO [0mParsing 2 unscripted entries...
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m FREEPLAYSTYLE [0m Loaded entry data: Style(pico)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m FREEPLAYSTYLE [0m Loaded entry data: Style(bf)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m ALBUM [0m [1m[44m INFO [0mParsing 0 scripted entries...
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m ALBUM [0m [1m[44m INFO [0mParsing 7 unscripted entries...
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m ALBUM [0m Loaded entry data: Album(volume3)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m ALBUM [0m Loaded entry data: Album(expansion2)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m ALBUM [0m Loaded entry data: Album(spaghetti)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m ALBUM [0m Loaded entry data: Album(volume4)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m ALBUM [0m Loaded entry data: Album(volume1)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m ALBUM [0m Loaded entry data: Album(volume2)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m ALBUM [0m Loaded entry data: Album(expansion1)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m STAGE [0m [1m[44m INFO [0mParsing 18 scripted entries...
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m STAGE [0m Successfully created scripted entry (SchoolStage = school)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m STAGE [0m Successfully created scripted entry (MallXmasErectStage = mallXmasErect)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m STAGE [0m Successfully created scripted entry (SpookyMansionErectStage = spookyMansionErect)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m STAGE [0m Successfully created scripted entry (SpookyMansionStage = spookyMansion)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m STAGE [0m Successfully created scripted entry (TankmanBattlefieldErectStage = tankmanBattlefieldErect)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m STAGE [0m Successfully created scripted entry (SserafimStage = sserafim)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m STAGE [0m Successfully created scripted entry (SchoolErectStage = schoolErect)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m STAGE [0m Successfully created scripted entry (LimoRideErectStage = limoRideErect)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m STAGE [0m Successfully created scripted entry (PhillyStreetsErectStage = phillyStreetsErect)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m STAGE [0m Successfully created scripted entry (PhillyTrainStage = phillyTrain)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m STAGE [0m Successfully created scripted entry (TankmanBattlefieldStage = tankmanBattlefield)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m STAGE [0m Successfully created scripted entry (PhillyBlazinStage = phillyBlazin)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m STAGE [0m Successfully created scripted entry (SchoolEvilStage = schoolEvil)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m STAGE [0m Successfully created scripted entry (SchoolEvilErectStage = schoolEvilErect)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m STAGE [0m Successfully created scripted entry (LimoRideStage = limoRide)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m STAGE [0m Successfully created scripted entry (PhillyTrainErectStage = phillyTrainErect)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m STAGE [0m Successfully created scripted entry (PhillyStreetsStage = phillyStreets)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m STAGE [0m Successfully created scripted entry (MainStageErectStage = mainStageErect)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m STAGE [0m [1m[44m INFO [0mParsing 11 unscripted entries...
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m STAGE [0m Loaded entry data: (x: 0 | y: 0 | w: 0 | h: 0 | visible: true | velocity: (x: 0 | y: 0))
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m STAGE [0m Loaded entry data: (x: 0 | y: 0 | w: 0 | h: 0 | visible: true | velocity: (x: 0 | y: 0))
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m STAGE [0m Loaded entry data: (x: 0 | y: 0 | w: 0 | h: 0 | visible: true | velocity: (x: 0 | y: 0))
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m STAGE [0m Loaded entry data: (x: 0 | y: 0 | w: 0 | h: 0 | visible: true | velocity: (x: 0 | y: 0))
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m STAGE [0m Loaded entry data: (x: 0 | y: 0 | w: 0 | h: 0 | visible: true | velocity: (x: 0 | y: 0))
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m STAGE [0m Loaded entry data: (x: 0 | y: 0 | w: 0 | h: 0 | visible: true | velocity: (x: 0 | y: 0))
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m STAGE [0m Loaded entry data: (x: 0 | y: 0 | w: 0 | h: 0 | visible: true | velocity: (x: 0 | y: 0))
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m STAGE [0m Loaded entry data: (x: 0 | y: 0 | w: 0 | h: 0 | visible: true | velocity: (x: 0 | y: 0))
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m STAGE [0m Loaded entry data: (x: 0 | y: 0 | w: 0 | h: 0 | visible: true | velocity: (x: 0 | y: 0))
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m STAGE [0m Loaded entry data: (x: 0 | y: 0 | w: 0 | h: 0 | visible: true | velocity: (x: 0 | y: 0))
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m STAGE [0m Loaded entry data: (x: 0 | y: 0 | w: 0 | h: 0 | visible: true | velocity: (x: 0 | y: 0))
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m STICKER [0m [1m[44m INFO [0mParsing 0 scripted entries...
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m STICKER [0m [1m[44m INFO [0mParsing 5 unscripted entries...
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m STICKER [0m Loaded entry data: StickerPack(standard-pico)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m STICKER [0m Loaded entry data: StickerPack(default)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m STICKER [0m Loaded entry data: StickerPack(bonus-tutorial)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m STICKER [0m Loaded entry data: StickerPack(bonus-weekend1)
+source/funkin/data/[1mBaseRegistry.hx[0m:[1m226[0m: [48;2;0;238;255m[1m STICKER [0m Loaded entry data: StickerPack(standard-bf)
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m [1m[44m INFO [0mParsing all entries...
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Fetching data for 84 characters...
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "ifo-dwhitty-o-detonation"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "ifo-egfm-floating-g-abnormal"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "ifo-ocwhitty4-o-overcorrupted"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "ifo-egf-g-abnormal"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "ifo-cbf-glow-p-abnormal"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "ifo-cbf-p-detonationold"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "ifo-cbfold-p-deadlyballistic"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "ifo-cbf-p-cyclesend"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "ifo-cbf-db-p-deadlyblast"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "ifo-deadlyshit-o-deadlyballistic"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "ifo-nmwhitty-o-deadlyblast"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "ifo-ocwhitty2-o-overcorrupted"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "ifo-cbf-p-abnormal"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "ifo-cbf-p-endlesscycle"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "ifo-no-gf-g-deadlyblast"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "ifo-cawhitty2-o-abnormal"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "ifo-egfm-g-abnormal"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "ifo-no-gf-g-detonationold"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "ifo-dbwhitty-o-deadlyblast"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "ifo-no-gf-g-endlesscycle"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "ifo-awhitty-o-abnormal"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "ifo-whitty-o-endlesscycle"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "ifo-cbf-dark-p-deadlyblast"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "ifo-cewhitty-o-cyclesend"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "ifo-cbf-pinkglow2-p-endlesscycle"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "ifo-ocwhitty-o-overcorrupted"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "ifo-egf-shit-g-detonation"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "ifo-cawhitty-o-abnormal"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "ifo-ocwhitty3-o-overcorrupted"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "ifo-egf-g-cyclesend"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "ifo-cyippeee-o-detonationold"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "ifo-blastwhitty-o-deadlyblast"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "ifo-cbf-pinkglow2-p-overcorrupted"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "ifo-cbf-p-detonation"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "ifo-cbf-abnormal-p-abnormal"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "ifo-no-gf-g-deadlyballistic"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "ifo-no-gf-g-overcorrupted"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "ifo-ocwhitty-o-endlesscycle"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "bf-dark"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "sserafim-sakura"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "spirit"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "gf-dark"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "gf-tankmen"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "senpai"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "pico-speaker"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "darnell-blazin"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "pico-pixel"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "gf-pixel"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "gf"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "darnell"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "parents-christmas"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "otis-speaker"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "bf"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "nene-christmas"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "sserafim-yunjin"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "bf-pixel"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "bf-christmas"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "gf-christmas"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "pico"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "monster"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "spooky-dark"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "sserafim-chaewon"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "nene"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "sserafim-eunchae"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "spooky"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "bf-car"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "pico-playable"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "tankman"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "pico-dark"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "bf-holding-gf"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "sserafim-kazuha"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "gf-car"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "monster-christmas"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "dad"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "pico-holding-nene"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "nene-pixel"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "mom-car"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "pico-blazin"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "nene-tankmen"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "sserafim-gf"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "pico-christmas"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "senpai-angry"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "nene-dark"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character "tankman-bloody"
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Instantiating 3 (Sparrow) scripted characters...
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character Pico (Pixel) (scripted: PicoPixelCharacter)
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character Nene (Pixel) (scripted: NenePixelCharacter)
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character Spooky Kids (Dark) (scripted: SpookyDarkCharacter)
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Instantiating 1 (Packer) scripted characters...
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character Spirit (scripted: SpiritCharacter)
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Instantiating 3 (Multi-Sparrow) scripted characters...
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character Boyfriend (Pixel) (scripted: BFPixelCharacter)
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character Boyfriend (Christmas) (scripted: BoyfriendChristmasCharacter)
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character Boyfriend (Holding GF) (scripted: BFHoldingGFCharacter)
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Instantiating 18 (Animate Atlas) scripted characters...
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character Nene (scripted: funkin.play.character.NeneBaseCharacter)
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character Nene (Tankman Stickup) (scripted: NeneTankmenCharacter)
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character Mommy and Daddy (Festive) (scripted: ParentsChristmasCharacter)
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character Kim Chaewon (scripted: SserafimChaewonCharacter)
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character Girlfriend (Dark) (scripted: GirlfriendDarkCharacter)
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character Pico (Blazin') (scripted: PicoBlazinCharacter)
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character Nene (Dark) (scripted: NeneDarkCharacter)
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character Kazuha (scripted: SserafimKazuhaCharacter)
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character Nene (Christmas) (scripted: NeneChristmasCharacter)
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character Hong Eunchae (scripted: SserafimEunchaeCharacter)
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character Otis (Speaker Shooter) (scripted: OtisSpeakerCharacter)
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character Monster (scripted: MonsterCharacter)
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character Pico (Speaker Shooter) (scripted: PicoSpeakerCharacter)
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character Darnell (Blazin') (scripted: DarnellBlazinCharacter)
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character Huh Yunjin (scripted: SserafimYunjinCharacter)
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character Darnell (scripted: DarnellCharacter)
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character Girlfriend (scripted: GirlfriendCharacter)
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character Girlfriend (SSERAFIM) (scripted: SserafimGirlfriendCharacter)
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Instantiating 9 (Multi-Animate Atlas) scripted characters...
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character Pico (Dark) (scripted: PicoDarkCharacter)
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character Pico (Playable) (scripted: funkin.play.character.PicoPlayerBaseCharacter)
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character Boyfriend (Dark) (scripted: BoyfriendDarkCharacter)
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character Pico (Christmas) (scripted: PicoChristmasCharacter)
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character Sakura (scripted: SserafimSakuraCharacter)
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character Tankman (scripted: TankmanCharacter)
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character Tankman (Bloody) (scripted: TankmanBloodyCharacter)
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character Pico (Holding Nene) (scripted: PicoHoldingNeneCharacter)
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m Loaded character Boyfriend (scripted: BoyfriendCharacter)
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m669[0m: [48;2;0;238;255m[1m CHARACTER [0m [1m[44m INFO [0mSuccessfully loaded 84 stages.
+source/funkin/play/notes/notekind/[1mNoteKindManager.hx[0m:[1m66[0m: Instantiating 4 built-in note kinds...
+source/funkin/play/notes/notekind/[1mNoteKindManager.hx[0m:[1m77[0m:  Loaded built-in note kind: non_scoreable
+source/funkin/play/notes/notekind/[1mNoteKindManager.hx[0m:[1m77[0m:  Loaded built-in note kind: noanim
+source/funkin/play/notes/notekind/[1mNoteKindManager.hx[0m:[1m95[0m: Instantiating 38 scripted note kind(s)...
+source/funkin/play/notes/notekind/[1mNoteKindManager.hx[0m:[1m101[0m:  Initialized scripted note kind: weekend-1-punchlowdodged
+source/funkin/play/notes/notekind/[1mNoteKindManager.hx[0m:[1m101[0m:  Initialized scripted note kind: weekend-1-firegun
+source/funkin/play/notes/notekind/[1mNoteKindManager.hx[0m:[1m101[0m:  Initialized scripted note kind: weekend-1-kickcan
+source/funkin/play/notes/notekind/[1mNoteKindManager.hx[0m:[1m101[0m:  Initialized scripted note kind: ifo-hurt
+source/funkin/play/notes/notekind/[1mNoteKindManager.hx[0m:[1m101[0m:  Initialized scripted note kind: weekend-1-lightcan
+source/funkin/play/notes/notekind/[1mNoteKindManager.hx[0m:[1m101[0m:  Initialized scripted note kind: weekend-1-tauntforce
+source/funkin/play/notes/notekind/[1mNoteKindManager.hx[0m:[1m101[0m:  Initialized scripted note kind: weekend-1-taunt
+source/funkin/play/notes/notekind/[1mNoteKindManager.hx[0m:[1m101[0m:  Initialized scripted note kind: weekend-1-blockspin
+source/funkin/play/notes/notekind/[1mNoteKindManager.hx[0m:[1m101[0m:  Initialized scripted note kind: weekend-1-punchhigh
+source/funkin/play/notes/notekind/[1mNoteKindManager.hx[0m:[1m101[0m:  Initialized scripted note kind: weekend-1-hitspin
+source/funkin/play/notes/notekind/[1mNoteKindManager.hx[0m:[1m101[0m:  Initialized scripted note kind: weekend-1-picouppercut
+source/funkin/play/notes/notekind/[1mNoteKindManager.hx[0m:[1m101[0m:  Initialized scripted note kind: weekend-1-punchlowspin
+source/funkin/play/notes/notekind/[1mNoteKindManager.hx[0m:[1m101[0m:  Initialized scripted note kind: weekend-1-dodgespin
+source/funkin/play/notes/notekind/[1mNoteKindManager.hx[0m:[1m101[0m:  Initialized scripted note kind: mom
+source/funkin/play/notes/notekind/[1mNoteKindManager.hx[0m:[1m101[0m:  Initialized scripted note kind: weekend-1-picouppercutprep
+source/funkin/play/notes/notekind/[1mNoteKindManager.hx[0m:[1m101[0m:  Initialized scripted note kind: hehPrettyGood
+source/funkin/play/notes/notekind/[1mNoteKindManager.hx[0m:[1m101[0m:  Initialized scripted note kind: weekend-1-cockgun
+source/funkin/play/notes/notekind/[1mNoteKindManager.hx[0m:[1m101[0m:  Initialized scripted note kind: weekend-1-kneecan
+source/funkin/play/notes/notekind/[1mNoteKindManager.hx[0m:[1m101[0m:  Initialized scripted note kind: weekend-1-darnelluppercut
+source/funkin/play/notes/notekind/[1mNoteKindManager.hx[0m:[1m101[0m:  Initialized scripted note kind: weekend-1-dodgelow
+source/funkin/play/notes/notekind/[1mNoteKindManager.hx[0m:[1m101[0m:  Initialized scripted note kind: weekend-1-blockhigh
+source/funkin/play/notes/notekind/[1mNoteKindManager.hx[0m:[1m101[0m:  Initialized scripted note kind: weekend-1-hitlow
+source/funkin/play/notes/notekind/[1mNoteKindManager.hx[0m:[1m101[0m:  Initialized scripted note kind: weekend-1-hithigh
+source/funkin/play/notes/notekind/[1mNoteKindManager.hx[0m:[1m101[0m:  Initialized scripted note kind: weekend-1-punchlow
+source/funkin/play/notes/notekind/[1mNoteKindManager.hx[0m:[1m101[0m:  Initialized scripted note kind: weekend-1-darnelluppercutprep
+source/funkin/play/notes/notekind/[1mNoteKindManager.hx[0m:[1m101[0m:  Initialized scripted note kind: weekend-1-dodgehigh
+source/funkin/play/notes/notekind/[1mNoteKindManager.hx[0m:[1m101[0m:  Initialized scripted note kind: ugh
+source/funkin/play/notes/notekind/[1mNoteKindManager.hx[0m:[1m101[0m:  Initialized scripted note kind: weekend-1-idle
+source/funkin/play/notes/notekind/[1mNoteKindManager.hx[0m:[1m101[0m:  Initialized scripted note kind: weekend-1-reversefakeout
+source/funkin/play/notes/notekind/[1mNoteKindManager.hx[0m:[1m101[0m:  Initialized scripted note kind: ifo-losing
+source/funkin/play/notes/notekind/[1mNoteKindManager.hx[0m:[1m101[0m:  Initialized scripted note kind: weekend-1-punchhighblocked
+source/funkin/play/notes/notekind/[1mNoteKindManager.hx[0m:[1m101[0m:  Initialized scripted note kind: weekend-1-punchhighdodged
+source/funkin/play/notes/notekind/[1mNoteKindManager.hx[0m:[1m101[0m:  Initialized scripted note kind: weekend-1-punchlowblocked
+source/funkin/play/notes/notekind/[1mNoteKindManager.hx[0m:[1m101[0m:  Initialized scripted note kind: ifo-balls
+source/funkin/play/notes/notekind/[1mNoteKindManager.hx[0m:[1m101[0m:  Initialized scripted note kind: censor
+source/funkin/play/notes/notekind/[1mNoteKindManager.hx[0m:[1m101[0m:  Initialized scripted note kind: weekend-1-punchhighspin
+source/funkin/play/notes/notekind/[1mNoteKindManager.hx[0m:[1m101[0m:  Initialized scripted note kind: weekend-1-blocklow
+source/funkin/play/notes/notekind/[1mNoteKindManager.hx[0m:[1m101[0m:  Initialized scripted note kind: weekend-1-fakeout
+source/funkin/modding/module/[1mModuleHandler.hx[0m:[1m29[0m: [1m[47m MODULEHANDLER [0m Loading module cache...
+source/funkin/modding/module/[1mModuleHandler.hx[0m:[1m32[0m:  Instantiating 2 modules...
+source/funkin/modding/module/[1mModuleHandler.hx[0m:[1m38[0m:    Loaded module: IFOAutoTest
+source/funkin/modding/module/[1mModuleHandler.hx[0m:[1m38[0m:    Loaded module: IFODirector
+source/funkin/modding/module/[1mModuleHandler.hx[0m:[1m50[0m: [1m[47m MODULEHANDLER [0m Module cache loaded.
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/images/ui/popup/ifo/num5.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/images/ui/popup/ifo/num3.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/images/ui/popup/ifo/num4.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/images/ui/popup/ifo/sick.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/images/ui/popup/ifo/num6.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/images/ui/popup/ifo/num9.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/images/ui/popup/ifo/bad.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/images/ui/popup/ifo/num7.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/images/ui/popup/ifo/num1.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/images/ui/popup/ifo/num2.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/images/ui/popup/ifo/num0.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/images/ui/popup/ifo/good.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/images/ui/popup/ifo/shit.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/images/ui/popup/ifo/num8.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic assets/images/ui/popup/funkin/num3.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic assets/images/ui/popup/funkin/num7.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic assets/images/ui/popup/pixel/num1.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic assets/images/ui/popup/funkin/good.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic assets/images/ui/popup/funkin/sick.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic assets/images/ui/popup/funkin/shit.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic assets/images/ui/popup/pixel/num5.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic assets/images/ui/popup/pixel/num9.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic flixel/images/ui/button.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic assets/images/ui/popup/funkin/num0.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic assets/images/ui/popup/funkin/num4.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic assets/images/ui/popup/funkin/num8.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic assets/images/ui/popup/pixel/num2.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic assets/images/ui/popup/pixel/num6.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic assets/images/ui/popup/funkin/bad.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic assets/images/ui/popup/pixel/bad.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic assets/images/ui/popup/pixel/combo.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic assets/images/ui/popup/funkin/combo.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic assets/images/ui/popup/funkin/num1.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic assets/images/ui/popup/funkin/num5.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic assets/images/ui/popup/funkin/num9.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic assets/images/storymenu/ui/arrows.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic assets/images/ui/popup/pixel/num3.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic assets/images/ui/popup/pixel/num7.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic assets/images/ui/popup/pixel/good.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic assets/images/ui/popup/pixel/sick.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic assets/images/ui/popup/pixel/shit.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic assets/images/ui/popup/funkin/num2.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic assets/images/ui/popup/funkin/num6.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic assets/images/ui/popup/pixel/num0.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic assets/images/ui/popup/pixel/num4.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic assets/images/ui/popup/pixel/num8.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic assets/images/storymenu/ui/lock.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic assets/images/ui/medal/spritemap1.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/ui/ifo/fx-crack3.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/ui/ifo/fx-gftake.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/ui/ifo/fx-vintage.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/ui/ifo/hb-opp.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/ui/ifo/instr-detonation2.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/ui/ifo/pressureMeterPilled.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/ui/ifo/deadlyend.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/ui/ifo/instr-detonation1.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/ui/ifo/pressure_assets.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/ui/ifo/pressureBar.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/ui/ifo/fx-thunder.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/ui/ifo/fx-borde.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/ui/ifo/fx-red.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/ui/ifo/fx-tint.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/ui/ifo/fx-whitelo.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/ui/ifo/fx-crack2.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/ui/ifo/fx-pain.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/ui/ifo/fx-corrupt.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/ui/ifo/fx-vred.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/ui/ifo/pressureMeter.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/ui/ifo/fx-vwhite.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/ui/ifo/fx-static.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/ui/ifo/fx-experiment.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/ui/ifo/fx-white.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/ui/ifo/hb-bg.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/ui/ifo/hb-player.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/ui/ifo/fx-crack5.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/ui/ifo/fx-crack4.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/ui/ifo/fx-thefunnyeffect.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/ui/ifo/black.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/ui/ifo/white.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/ui/ifo/instr-deadly-blast.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/ui/ifo/fx-crack1.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/ui/countdown/ifo/ready.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/ui/countdown/ifo/set.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/ui/countdown/ifo/go.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/ui/countdown/funkin/go.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/ui/countdown/funkin/ready.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/ui/countdown/pixel/set.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/ui/countdown/pixel/ready.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/ui/countdown/funkin/set.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/ui/countdown/pixel/go.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/healthBar.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic assets/images/menuDesat.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/notes.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/noteSplashes.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/noteStrumline.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic shared:assets/shared/images/NOTE_hold_assets.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic assets/images/fonts/bold.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic assets/images/fonts/default.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached graphic assets/images/fonts/freeplay-clear.png
+source/funkin/[1mPlayerSettings.hx[0m:[1m103[0m: Loading player settings for id: 1
+source/funkin/[1mPlayerSettings.hx[0m:[1m128[0m: Loading default keyboard control scheme
+source/[1mMain.hx[0m:[1m207[0m: hxcpp_debug_server is disabled! This build does not support debugging.
+source/[1mMain.hx[0m:[1m162[0m: [48;5;208m[1m HXVLC [0m LibVLC instance initialized!
+source/funkin/[1mConductor.hx[0m:[1m899[0m: [1m[48;2;121;37;199m CONDUCTOR [0m Done mapping single time change to 102 BPM
+source/funkin/ui/title/[1mTitleState.hx[0m:[1m190[0m: Opening Attract state in 37.5 seconds...
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796188988 START ifo-endless-cycle limit=210
+source/funkin/play/song/[1mSong.hx[0m:[1m754[0m: [48;2;0;238;255m[1m SONG [0m Cached 1 chart data files for song "ifo-endless-cycle"
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached asset shared:assets/shared/images/notes/ifo/notes.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached asset shared:assets/shared/images/notes/ifo/hold.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached asset shared:assets/shared/images/notes/ifo-splash/noteSplashes.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached asset shared:assets/shared/images/holdCoverPurple.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached asset shared:assets/shared/images/holdCoverRed.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached asset shared:assets/shared/images/holdCoverGreen.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached asset shared:assets/shared/images/holdCoverBlue.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached asset assets/images/ui/popup/ifo/sick.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached asset assets/images/ui/popup/ifo/good.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached asset assets/images/ui/popup/ifo/bad.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached asset assets/images/ui/popup/ifo/shit.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached asset assets/images/ui/popup/ifo/num0.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached asset assets/images/ui/popup/ifo/num1.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached asset assets/images/ui/popup/ifo/num2.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached asset assets/images/ui/popup/ifo/num3.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached asset assets/images/ui/popup/ifo/num4.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached asset assets/images/ui/popup/ifo/num5.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached asset assets/images/ui/popup/ifo/num6.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached asset assets/images/ui/popup/ifo/num7.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached asset assets/images/ui/popup/ifo/num8.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached asset assets/images/ui/popup/ifo/num9.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m101[0m: [1m[48;5;177m CLEARING CACHE [0m Disposing all cached textures, assets and sounds...
+source/funkin/play/song/[1mSong.hx[0m:[1m875[0m: [48;2;0;238;255m[1m SONG [0m Caching vocal track "songs:assets/songs/ifo-endless-cycle/Voices-ifvocals.ogg" for song "ifo-endless-cycle"
+source/funkin/[1mConductor.hx[0m:[1m899[0m: [1m[48;2;121;37;199m CONDUCTOR [0m Resetting BPM to default
+source/funkin/[1mConductor.hx[0m:[1m899[0m: [1m[48;2;121;37;199m CONDUCTOR [0m Done mapping single time change to 130 BPM
+source/funkin/play/[1mPlayState.hx[0m:[1m880[0m: Attempting to start at -2307.69230769231
+source/funkin/play/[1mPlayState.hx[0m:[1m881[0m: startTimestamp 0
+source/funkin/play/stage/[1mStage.hx[0m:[1m943[0m: [41m[1m STAGE [0m Building stage "ifo-endlesscycle" for display...
+source/funkin/play/stage/[1mStage.hx[0m:[1m943[0m: [41m[1m STAGE [0m Placing prop back (stages/ifo/endlesscycle-ec-bg)
+source/funkin/play/stage/[1mStage.hx[0m:[1m943[0m: [41m[1m STAGE [0m Placing prop floor (stages/ifo/endlesscycle-ec-floor)
+source/funkin/play/stage/[1mStage.hx[0m:[1m943[0m: [41m[1m STAGE [0m Placing prop ocback (stages/ifo/endlesscycle-evilback)
+source/funkin/play/stage/[1mStage.hx[0m:[1m943[0m: [41m[1m STAGE [0m Placing prop ocfloor (stages/ifo/endlesscycle-ground)
+source/funkin/play/stage/[1mStage.hx[0m:[1m943[0m: [41m[1m STAGE [0m Placing prop darkness (stages/ifo/black)
+source/funkin/play/stage/[1mStage.hx[0m:[1m943[0m: [41m[1m STAGE [0m Placing prop fogL (stages/ifo/endlesscycle-fog)
+source/funkin/play/stage/[1mStage.hx[0m:[1m943[0m: [41m[1m STAGE [0m Placing prop fogR (stages/ifo/endlesscycle-fog)
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m289[0m: Successfully instantiated character (stable): ifo-no-gf-g-endlesscycle
+source/funkin/play/character/[1mSparrowCharacter.hx[0m:[1m37[0m: Loading assets for Sparrow character "ifo-no-gf-g-endlesscycle", -7745552
+source/funkin/play/character/[1mSparrowCharacter.hx[0m:[1m64[0m: [1m[47m SPARROWCHAR [0m Loading 10 animations for ifo-no-gf-g-endlesscycle
+source/funkin/play/character/[1mSparrowCharacter.hx[0m:[1m81[0m: [1m[47m SPARROWCHAR [0m Successfully loaded 10 animations for ifo-no-gf-g-endlesscycle
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m289[0m: Successfully instantiated character (stable): ifo-whitty-o-endlesscycle
+source/funkin/play/character/[1mSparrowCharacter.hx[0m:[1m37[0m: Loading assets for Sparrow character "ifo-whitty-o-endlesscycle", -7745552
+source/funkin/play/character/[1mSparrowCharacter.hx[0m:[1m64[0m: [1m[47m SPARROWCHAR [0m Loading 5 animations for ifo-whitty-o-endlesscycle
+source/funkin/play/character/[1mSparrowCharacter.hx[0m:[1m81[0m: [1m[47m SPARROWCHAR [0m Successfully loaded 5 animations for ifo-whitty-o-endlesscycle
+source/funkin/play/components/[1mHealthIcon.hx[0m:[1m436[0m: Loading health icon for character: ifo-ecwhitty (legacy: true)
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m289[0m: Successfully instantiated character (stable): ifo-cbf-p-endlesscycle
+source/funkin/play/character/[1mMultiSparrowCharacter.hx[0m:[1m180[0m: [44m[1m MULTIATLASCHAR [0m Loading assets for Multi-Sparrow character "ifo-cbf-p-endlesscycle"
+source/funkin/play/character/[1mMultiSparrowCharacter.hx[0m:[1m180[0m: [44m[1m MULTIATLASCHAR [0m Creating multi-sparrow atlas: characters/ifo/cbf-b004f0
+source/funkin/play/character/[1mMultiSparrowCharacter.hx[0m:[1m180[0m: [44m[1m MULTIATLASCHAR [0m Concatenating multi-sparrow atlas: characters/ifo/bf-dead-440
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached asset shared:assets/shared/images/characters/ifo/bf-dead-440.png
+source/funkin/play/character/[1mMultiSparrowCharacter.hx[0m:[1m180[0m: [44m[1m MULTIATLASCHAR [0m [MULTISPARROWCHAR] Loading 13 animations for ifo-cbf-p-endlesscycle
+source/funkin/play/character/[1mMultiSparrowCharacter.hx[0m:[1m180[0m: [44m[1m MULTIATLASCHAR [0m [MULTISPARROWCHAR] Successfully loaded 13 animations for ifo-cbf-p-endlesscycle
+source/funkin/play/components/[1mHealthIcon.hx[0m:[1m436[0m: Loading health icon for character: ifo-cbf (legacy: true)
+source/funkin/play/components/[1mHealthIcon.hx[0m:[1m436[0m: Loading health icon for character: ifo-cbf (legacy: true)
+source/funkin/play/components/[1mHealthIcon.hx[0m:[1m436[0m: Loading health icon for character: ifo-ecwhitty (legacy: true)
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m289[0m: Successfully instantiated character (stable): ifo-cbf-pinkglow2-p-endlesscycle
+source/funkin/play/character/[1mMultiSparrowCharacter.hx[0m:[1m180[0m: [44m[1m MULTIATLASCHAR [0m Loading assets for Multi-Sparrow character "ifo-cbf-pinkglow2-p-endlesscycle"
+source/funkin/play/character/[1mMultiSparrowCharacter.hx[0m:[1m180[0m: [44m[1m MULTIATLASCHAR [0m Creating multi-sparrow atlas: characters/ifo/cbf-pinkglownormal-ebc84e
+source/funkin/play/character/[1mMultiSparrowCharacter.hx[0m:[1m180[0m: [44m[1m MULTIATLASCHAR [0m Concatenating multi-sparrow atlas: characters/ifo/bf-dead-440
+source/funkin/play/character/[1mMultiSparrowCharacter.hx[0m:[1m180[0m: [44m[1m MULTIATLASCHAR [0m [MULTISPARROWCHAR] Loading 12 animations for ifo-cbf-pinkglow2-p-endlesscycle
+source/funkin/play/character/[1mMultiSparrowCharacter.hx[0m:[1m180[0m: [44m[1m MULTIATLASCHAR [0m [MULTISPARROWCHAR] Successfully loaded 12 animations for ifo-cbf-pinkglow2-p-endlesscycle
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m289[0m: Successfully instantiated character (stable): ifo-ocwhitty-o-endlesscycle
+source/funkin/play/character/[1mSparrowCharacter.hx[0m:[1m37[0m: Loading assets for Sparrow character "ifo-ocwhitty-o-endlesscycle", -7745552
+source/funkin/play/character/[1mSparrowCharacter.hx[0m:[1m64[0m: [1m[47m SPARROWCHAR [0m Loading 5 animations for ifo-ocwhitty-o-endlesscycle
+source/funkin/play/character/[1mSparrowCharacter.hx[0m:[1m81[0m: [1m[47m SPARROWCHAR [0m Successfully loaded 5 animations for ifo-ocwhitty-o-endlesscycle
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796188990 PLAYSTATE ifo-endless-cycle
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796188990 VIDEO ifo-endless-cycle
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796188990 POS ifo-endless-cycle -2307ms
+source/funkin/play/cutscene/[1mVideoCutscene.hx[0m:[1m317[0m: ALERT: Finish video cutscene called!
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m289[0m: Successfully instantiated character (stable): ifo-cbf-pinkglow2-p-endlesscycle
+source/funkin/play/character/[1mMultiSparrowCharacter.hx[0m:[1m180[0m: [44m[1m MULTIATLASCHAR [0m Loading assets for Multi-Sparrow character "ifo-cbf-pinkglow2-p-endlesscycle"
+source/funkin/play/character/[1mMultiSparrowCharacter.hx[0m:[1m180[0m: [44m[1m MULTIATLASCHAR [0m Creating multi-sparrow atlas: characters/ifo/cbf-pinkglownormal-ebc84e
+source/funkin/play/character/[1mMultiSparrowCharacter.hx[0m:[1m180[0m: [44m[1m MULTIATLASCHAR [0m Concatenating multi-sparrow atlas: characters/ifo/bf-dead-440
+source/funkin/play/character/[1mMultiSparrowCharacter.hx[0m:[1m180[0m: [44m[1m MULTIATLASCHAR [0m [MULTISPARROWCHAR] Loading 12 animations for ifo-cbf-pinkglow2-p-endlesscycle
+source/funkin/play/character/[1mMultiSparrowCharacter.hx[0m:[1m180[0m: [44m[1m MULTIATLASCHAR [0m [MULTISPARROWCHAR] Successfully loaded 12 animations for ifo-cbf-pinkglow2-p-endlesscycle
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m289[0m: Successfully instantiated character (stable): ifo-ocwhitty-o-endlesscycle
+source/funkin/play/character/[1mSparrowCharacter.hx[0m:[1m37[0m: Loading assets for Sparrow character "ifo-ocwhitty-o-endlesscycle", -7745552
+source/funkin/play/character/[1mSparrowCharacter.hx[0m:[1m64[0m: [1m[47m SPARROWCHAR [0m Loading 5 animations for ifo-ocwhitty-o-endlesscycle
+source/funkin/play/character/[1mSparrowCharacter.hx[0m:[1m81[0m: [1m[47m SPARROWCHAR [0m Successfully loaded 5 animations for ifo-ocwhitty-o-endlesscycle
+source/funkin/play/cutscene/dialogue/[1mDialogueBox.hx[0m:[1m130[0m: [1m[47m DIALOGUE BOX [0m Loading spritesheet dialogue/ifo/dark_box for ifo-dark
+source/funkin/play/cutscene/dialogue/[1mDialogueBox.hx[0m:[1m234[0m: [1m[47m DIALOGUE BOX [0m Loading 4 animations for ifo-dark
+source/funkin/play/cutscene/dialogue/[1mDialogueBox.hx[0m:[1m251[0m: [1m[47m DIALOGUE BOX [0m Successfully loaded 4 animations for ifo-dark
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796188992 DIALOGUE ifo-endless-cycle
+source/funkin/play/cutscene/dialogue/[1mSpeaker.hx[0m:[1m124[0m: [1m[47m SPEAKER [0m Loading spritesheet dialogue/ifo/endlesscyclewhitty-dialogue for ifo-endlesscyclewhitty
+source/funkin/play/cutscene/dialogue/[1mSpeaker.hx[0m:[1m170[0m: [1m[47m SPEAKER [0m Loading 3 animations for ifo-endlesscyclewhitty
+source/funkin/play/cutscene/dialogue/[1mSpeaker.hx[0m:[1m187[0m: [1m[47m SPEAKER [0m Successfully loaded 3 animations for ifo-endlesscyclewhitty
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796188995 SKIP-DIALOGUE ifo-endless-cycle
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796188995 DIALOGUE ifo-endless-cycle
+source/funkin/play/[1mPlayState.hx[0m:[1m1150[0m: started song at 10.8094953076923
+source/funkin/audio/[1mSoundGroup.hx[0m:[1m280[0m: Setting audio pitch to 1
+source/funkin/play/[1mPlayState.hx[0m:[1m2733[0m: Resyncing vocals to 10.8094953076923
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796189000 POS ifo-endless-cycle 2134ms
+source/funkin/play/[1mPlayState.hx[0m:[1m1185[0m: [1m[43m WARNING [0m Normal Conductor Update!! are you lagging?
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796189010 POS ifo-endless-cycle 12144ms
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796189020 POS ifo-endless-cycle 22159ms
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1185[0m: [1m[43m WARNING [0m Normal Conductor Update!! are you lagging?
+source/funkin/play/[1mPlayState.hx[0m:[1m1185[0m: [1m[43m WARNING [0m Normal Conductor Update!! are you lagging?
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796189030 POS ifo-endless-cycle 32169ms
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1185[0m: [1m[43m WARNING [0m Normal Conductor Update!! are you lagging?
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796189040 POS ifo-endless-cycle 42164ms
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1185[0m: [1m[43m WARNING [0m Normal Conductor Update!! are you lagging?
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796189050 POS ifo-endless-cycle 52181ms
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796189060 POS ifo-endless-cycle 62195ms
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796189070 POS ifo-endless-cycle 72196ms
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 2 event(s) to activate.
+source/funkin/play/components/[1mHealthIcon.hx[0m:[1m436[0m: Loading health icon for character: ifo-ocwhitty (legacy: true)
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Change Character
+source/funkin/play/components/[1mHealthIcon.hx[0m:[1m436[0m: Loading health icon for character: ifo-cbf (legacy: true)
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Change Character
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796189080 POS ifo-endless-cycle 82207ms
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796189090 POS ifo-endless-cycle 92222ms
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796189100 POS ifo-endless-cycle 102222ms
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/save/[1mSave.hx[0m:[1m496[0m: [48;2;0;238;255m[1m SAVE [0m[1m[43m WARNING [0mCould not find song data for ifo-endless-cycle normal null
+source/funkin/api/newgrounds/[1mLeaderboards.hx[0m:[1m126[0m: [48;5;208m[1m NEWGROUNDS [0mSubmitting score for song "ifo-endless-cycle" (normal)...
+source/funkin/api/newgrounds/[1mLeaderboards.hx[0m:[1m45[0m: [48;5;208m[1m NEWGROUNDS [0m Unknown leaderboard, skipping score submission...
+source/funkin/play/[1mPlayState.hx[0m:[1m3789[0m: WENT TO RESULTS SCREEN!
+source/funkin/play/[1mResultState.hx[0m:[1m205[0m: Got playable character: Boyfriend
+source/funkin/play/[1mResultState.hx[0m:[1m583[0m: Clear percent target: 0, round: 0
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796189110 POS ifo-endless-cycle 105235ms
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796189120 POS ifo-endless-cycle 105235ms
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796189130 POS ifo-endless-cycle 105235ms
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796189140 POS ifo-endless-cycle 105235ms
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796189150 POS ifo-endless-cycle 105235ms
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796189160 POS ifo-endless-cycle 105235ms
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796189170 POS ifo-endless-cycle 105235ms
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796189180 POS ifo-endless-cycle 105235ms
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796189190 POS ifo-endless-cycle 105235ms
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796189200 TIMEOUT ifo-endless-cycle
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796189200 START ifo-overcorrupted limit=260
+source/funkin/play/song/[1mSong.hx[0m:[1m754[0m: [48;2;0;238;255m[1m SONG [0m Cached 1 chart data files for song "ifo-overcorrupted"
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached asset shared:assets/shared/images/notes/ifo/notes.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached asset shared:assets/shared/images/notes/ifo/hold.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached asset shared:assets/shared/images/notes/ifo-splash/noteSplashes.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached asset shared:assets/shared/images/holdCoverPurple.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached asset shared:assets/shared/images/holdCoverRed.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached asset shared:assets/shared/images/holdCoverGreen.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached asset shared:assets/shared/images/holdCoverBlue.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached asset assets/images/ui/popup/ifo/sick.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached asset assets/images/ui/popup/ifo/good.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached asset assets/images/ui/popup/ifo/bad.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached asset assets/images/ui/popup/ifo/shit.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached asset assets/images/ui/popup/ifo/num0.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached asset assets/images/ui/popup/ifo/num1.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached asset assets/images/ui/popup/ifo/num2.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached asset assets/images/ui/popup/ifo/num3.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached asset assets/images/ui/popup/ifo/num4.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached asset assets/images/ui/popup/ifo/num5.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached asset assets/images/ui/popup/ifo/num6.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached asset assets/images/ui/popup/ifo/num7.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached asset assets/images/ui/popup/ifo/num8.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached asset assets/images/ui/popup/ifo/num9.png
+source/funkin/[1mFunkinMemory.hx[0m:[1m101[0m: [1m[48;5;177m CLEARING CACHE [0m Disposing all cached textures, assets and sounds...
+source/funkin/play/song/[1mSong.hx[0m:[1m875[0m: [48;2;0;238;255m[1m SONG [0m Caching vocal track "songs:assets/songs/ifo-overcorrupted/Voices-ifvocals.ogg" for song "ifo-overcorrupted"
+source/funkin/[1mConductor.hx[0m:[1m899[0m: [1m[48;2;121;37;199m CONDUCTOR [0m Resetting BPM to default
+source/funkin/[1mConductor.hx[0m:[1m899[0m: [1m[48;2;121;37;199m CONDUCTOR [0m Done mapping single time change to 180 BPM
+source/funkin/play/[1mPlayState.hx[0m:[1m880[0m: Attempting to start at -1666.66666666667
+source/funkin/play/[1mPlayState.hx[0m:[1m881[0m: startTimestamp 0
+source/funkin/play/stage/[1mStage.hx[0m:[1m943[0m: [41m[1m STAGE [0m Building stage "ifo-overcorrupted" for display...
+source/funkin/play/stage/[1mStage.hx[0m:[1m943[0m: [41m[1m STAGE [0m Placing prop back (stages/ifo/endlesscycle-evilback)
+source/funkin/play/stage/[1mStage.hx[0m:[1m943[0m: [41m[1m STAGE [0m Placing prop floor (stages/ifo/endlesscycle-ground)
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m289[0m: Successfully instantiated character (stable): ifo-no-gf-g-overcorrupted
+source/funkin/play/character/[1mSparrowCharacter.hx[0m:[1m37[0m: Loading assets for Sparrow character "ifo-no-gf-g-overcorrupted", -7745552
+source/funkin/play/character/[1mSparrowCharacter.hx[0m:[1m64[0m: [1m[47m SPARROWCHAR [0m Loading 10 animations for ifo-no-gf-g-overcorrupted
+source/funkin/play/character/[1mSparrowCharacter.hx[0m:[1m81[0m: [1m[47m SPARROWCHAR [0m Successfully loaded 10 animations for ifo-no-gf-g-overcorrupted
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m289[0m: Successfully instantiated character (stable): ifo-ocwhitty-o-overcorrupted
+source/funkin/play/character/[1mSparrowCharacter.hx[0m:[1m37[0m: Loading assets for Sparrow character "ifo-ocwhitty-o-overcorrupted", -7745552
+source/funkin/play/character/[1mSparrowCharacter.hx[0m:[1m64[0m: [1m[47m SPARROWCHAR [0m Loading 5 animations for ifo-ocwhitty-o-overcorrupted
+source/funkin/play/character/[1mSparrowCharacter.hx[0m:[1m81[0m: [1m[47m SPARROWCHAR [0m Successfully loaded 5 animations for ifo-ocwhitty-o-overcorrupted
+source/funkin/play/components/[1mHealthIcon.hx[0m:[1m436[0m: Loading health icon for character: ifo-ocwhitty (legacy: true)
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m289[0m: Successfully instantiated character (stable): ifo-cbf-pinkglow2-p-overcorrupted
+source/funkin/play/character/[1mMultiSparrowCharacter.hx[0m:[1m180[0m: [44m[1m MULTIATLASCHAR [0m Loading assets for Multi-Sparrow character "ifo-cbf-pinkglow2-p-overcorrupted"
+source/funkin/play/character/[1mMultiSparrowCharacter.hx[0m:[1m180[0m: [44m[1m MULTIATLASCHAR [0m Creating multi-sparrow atlas: characters/ifo/cbf-pinkglownormal-ebc84e
+source/funkin/play/character/[1mMultiSparrowCharacter.hx[0m:[1m180[0m: [44m[1m MULTIATLASCHAR [0m Concatenating multi-sparrow atlas: characters/ifo/bf-dead-440
+source/funkin/[1mFunkinMemory.hx[0m:[1m500[0m: [1m[48;5;177m MEMORY [0m Cached asset shared:assets/shared/images/characters/ifo/bf-dead-440.png
+source/funkin/play/character/[1mMultiSparrowCharacter.hx[0m:[1m180[0m: [44m[1m MULTIATLASCHAR [0m [MULTISPARROWCHAR] Loading 12 animations for ifo-cbf-pinkglow2-p-overcorrupted
+source/funkin/play/character/[1mMultiSparrowCharacter.hx[0m:[1m180[0m: [44m[1m MULTIATLASCHAR [0m [MULTISPARROWCHAR] Successfully loaded 12 animations for ifo-cbf-pinkglow2-p-overcorrupted
+source/funkin/play/components/[1mHealthIcon.hx[0m:[1m436[0m: Loading health icon for character: ifo-cbf (legacy: true)
+source/funkin/play/components/[1mHealthIcon.hx[0m:[1m436[0m: Loading health icon for character: ifo-cbf (legacy: true)
+source/funkin/play/components/[1mHealthIcon.hx[0m:[1m436[0m: Loading health icon for character: ifo-ocwhitty (legacy: true)
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m289[0m: Successfully instantiated character (stable): ifo-ocwhitty2-o-overcorrupted
+source/funkin/play/character/[1mSparrowCharacter.hx[0m:[1m37[0m: Loading assets for Sparrow character "ifo-ocwhitty2-o-overcorrupted", -7745552
+source/funkin/play/character/[1mSparrowCharacter.hx[0m:[1m64[0m: [1m[47m SPARROWCHAR [0m Loading 5 animations for ifo-ocwhitty2-o-overcorrupted
+source/funkin/play/character/[1mSparrowCharacter.hx[0m:[1m81[0m: [1m[47m SPARROWCHAR [0m Successfully loaded 5 animations for ifo-ocwhitty2-o-overcorrupted
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m289[0m: Successfully instantiated character (stable): ifo-ocwhitty3-o-overcorrupted
+source/funkin/play/character/[1mSparrowCharacter.hx[0m:[1m37[0m: Loading assets for Sparrow character "ifo-ocwhitty3-o-overcorrupted", -7745552
+source/funkin/play/character/[1mSparrowCharacter.hx[0m:[1m64[0m: [1m[47m SPARROWCHAR [0m Loading 5 animations for ifo-ocwhitty3-o-overcorrupted
+source/funkin/play/character/[1mSparrowCharacter.hx[0m:[1m81[0m: [1m[47m SPARROWCHAR [0m Successfully loaded 5 animations for ifo-ocwhitty3-o-overcorrupted
+source/funkin/data/character/[1mCharacterData.hx[0m:[1m289[0m: Successfully instantiated character (stable): ifo-ocwhitty4-o-overcorrupted
+source/funkin/play/character/[1mSparrowCharacter.hx[0m:[1m37[0m: Loading assets for Sparrow character "ifo-ocwhitty4-o-overcorrupted", -7745552
+source/funkin/play/character/[1mSparrowCharacter.hx[0m:[1m64[0m: [1m[47m SPARROWCHAR [0m Loading 5 animations for ifo-ocwhitty4-o-overcorrupted
+source/funkin/play/character/[1mSparrowCharacter.hx[0m:[1m81[0m: [1m[47m SPARROWCHAR [0m Successfully loaded 5 animations for ifo-ocwhitty4-o-overcorrupted
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796189201 PLAYSTATE ifo-overcorrupted
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796189201 POS ifo-overcorrupted -1666ms
+source/funkin/play/[1mPlayState.hx[0m:[1m1150[0m: started song at 11.5402693333341
+source/funkin/audio/[1mSoundGroup.hx[0m:[1m280[0m: Setting audio pitch to 1
+source/funkin/play/[1mPlayState.hx[0m:[1m2733[0m: Resyncing vocals to 11.5402693333341
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 3 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Add Camera Zoom
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Add Camera Zoom
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 2 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Add Camera Zoom
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Add Camera Zoom
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 2 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Add Camera Zoom
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Add Camera Zoom
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 2 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Add Camera Zoom
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Add Camera Zoom
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796189211 POS ifo-overcorrupted 8433ms
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796189221 POS ifo-overcorrupted 18442ms
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796189231 POS ifo-overcorrupted 28443ms
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796189241 POS ifo-overcorrupted 38452ms
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796189251 POS ifo-overcorrupted 48463ms
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796189261 POS ifo-overcorrupted 58473ms
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796189271 POS ifo-overcorrupted 68482ms
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 2 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Change Character
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796189281 POS ifo-overcorrupted 78486ms
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796189291 POS ifo-overcorrupted 88501ms
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796189301 POS ifo-overcorrupted 98513ms
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 2 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Change Character
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796189311 POS ifo-overcorrupted 108522ms
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 2 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Change Character
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796189321 POS ifo-overcorrupted 118536ms
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796189331 POS ifo-overcorrupted 128552ms
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796189341 POS ifo-overcorrupted 138552ms
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796189351 POS ifo-overcorrupted 148561ms
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/play/[1mPlayState.hx[0m:[1m1482[0m: Found 1 event(s) to activate.
+source/funkin/data/event/[1mSongEventRegistry.hx[0m:[1m123[0m: WARNING: No event handler for event with kind: IFO Camera
+source/funkin/save/[1mSave.hx[0m:[1m496[0m: [48;2;0;238;255m[1m SAVE [0m[1m[43m WARNING [0mCould not find song data for ifo-overcorrupted normal null
+source/funkin/api/newgrounds/[1mLeaderboards.hx[0m:[1m126[0m: [48;5;208m[1m NEWGROUNDS [0mSubmitting score for song "ifo-overcorrupted" (normal)...
+source/funkin/api/newgrounds/[1mLeaderboards.hx[0m:[1m45[0m: [48;5;208m[1m NEWGROUNDS [0m Unknown leaderboard, skipping score submission...
+source/funkin/play/[1mPlayState.hx[0m:[1m3789[0m: WENT TO RESULTS SCREEN!
+source/funkin/play/[1mResultState.hx[0m:[1m205[0m: Got playable character: Boyfriend
+source/funkin/play/[1mResultState.hx[0m:[1m583[0m: Clear percent target: 0, round: 0
+hscriptClass(assets/scripts/modules/[1mIFOAutoTest.hxc)[0m:[1m42[0m: IFOTEST 1796189361 POS ifo-overcorrupted 153403ms
