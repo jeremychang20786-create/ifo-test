@@ -106,7 +106,7 @@ class IFODirector extends Module
     preload.set("ifo-endless-cycle", ["ifo-cbf-p-endlesscycle", "ifo-cbf-pinkglow2-p-endlesscycle", "ifo-no-gf-g-endlesscycle", "ifo-ocwhitty-o-endlesscycle", "ifo-whitty-o-endlesscycle"]);
     songs.set("ifo-overcorrupted", {drain: 0.005, shift: 40, shake: false, skip: false, video: "", dialogue: "ifo-ifo-overcorrupted", dialogueDelay: 0.0, endVideo: "", hitHealth: 0.0, pressure: false, fire: false, stage: "OverCorrupted", lockCam: false, customBar: true, fx: [[-10000, "vid", "smokevin", 0.8, 1, 9, 4], [-10000, "dark", 1, 0], [400, "dark", 0, 1.4], [2667, "bop", 2], [3500, "zoom", 0.84, 0.6], [8000, "bop", 4], [24000, "bop", 2], [29333, "bop", 4], [37750, "snd", "OvercorruptedHurt", 1], [37750, "vid", "wave", 0.25, 1, 12, 5], [37750, "mood", 1, 0, 0], [58500, "vidoff", "wave"], [58500, "snd", "OvercorruptedUncorrupt", 1], [58500, "mood", 0, 0, 0], [58500, "vid", "zoom", 0.55, 1, 0, 6], [64000, "ov", "vred", 0.8, 0.2], [65000, "ov", "vred", 0, 0.8], [69500, "vidoff", "zoom"], [77333, "dark", 0.45, 1], [96000, "dark", 0.9, 2.5], [101000, "dark", 0, 0.25], [104000, "bop", 2], [107000, "ov", "vred", 0.8, 0.3], [108500, "ov", "vred", 0.25, 1], [115000, "ov", "vred", 0.9, 0.3], [117333, "vid", "zoom", 0.55, 1, 0, 6], [117333, "ov", "vred", 0.6, 0.6], [133333, "bop", 4], [133333, "bop", 1], [141333, "bop", 4], [145250, "dark", 1, 1.0], [145250, "vidoff", "zoom"]], camX: -19.0, camY: -6.0});
     preload.set("ifo-overcorrupted", ["ifo-cbf-pinkglow2-p-overcorrupted", "ifo-no-gf-g-overcorrupted", "ifo-ocwhitty-o-overcorrupted", "ifo-ocwhitty2-o-overcorrupted", "ifo-ocwhitty3-o-overcorrupted", "ifo-ocwhitty4-o-overcorrupted"]);
-    songs.set("ifo-deadly-blast", {drain: 0.012, shift: 40, shake: true, skip: false, video: "ifo-deadlyblast", dialogue: "ifo-ifo-deadly-blast", dialogueDelay: 0.0, endVideo: "ifo-dbaftermath", hitHealth: 0.0, pressure: false, fire: false, stage: "DeadlyBlast", lockCam: false, customBar: true, fx: [[-10000, "hide", "bg,glow,fire,corrupt", 0], [-10000, "hide", "wallD", 1], [-10000, "cam", 0.428, 843, 354, 0], [-10000, "hudbar", 0, 0], [-10000, "mood", 1, 0.85, 1.2], [7750, "vid", "sparks", 0.9, 1, 0, 6], [7750, "uncam"], [7750, "mood", 0, 0, 0], [7750, "outline", 1], [8727, "bop", 2], [15545, "uncam"], [15545, "hide", "wallD", 0], [15545, "hide", "wallN", 1], [15545, "hide", "glow,fire", 1], [15545, "hide", "bg", 0.4], [15545, "hide", "corrupt", 1], [15545, "outline", 0], [15545, "mood", 0, 0, 0], [15545, "flash", 0.4], [16900, "ov", "borde", 0.85, 0.2], [17600, "ov", "borde", 0.3, 1.2], [17800, "hudbar", 1, 0.5], [34909, "bop", 4], [35500, "ov", "borde", 0, 0.3], [35500, "ov", "thunder", 0.6, 0.2], [35500, "vidoff", "sparks"], [35500, "mood", 1, 0.3, 0.9], [52250, "ov", "vwhite", 1, 1.75], [52600, "ov", "thunder", 0, 0.2], [56000, "vid", "stop", 1, 0, 9, 1901], [58909, "bop", 2], [60750, "ov", "static", 0.7, 0], [60750, "ov", "borde", 0.3, 0.5], [60750, "vid", "sparks", 0.9, 1, 0, 6], [60750, "vidoff", "stop"], [60750, "ov", "vwhite", 0, 0], [60750, "mood", 0, 0, 0], [60750, "flash", 0.6], [61250, "ov", "static", 0, 0.2], [71600, "ov", "crack3", 1, 0], [75600, "ov", "crack5", 1, 0], [75600, "ov", "crack3", 0, 0], [80600, "ov", "crack5", 0, 0.4], [94600, "ov", "crack4", 1, 0], [96000, "bop", 4], [97600, "ov", "crack5", 1, 0], [97600, "ov", "crack4", 0, 0], [100600, "ov", "crack5", 0, 0.4], [102750, "ov", "borde", 0, 0.3], [102750, "vidoff", "sparks"], [102750, "cam", 0.8, 750, 206, 0], [102750, "hide", "bg,glow,fire,corrupt,wallN", 0], [102750, "hide", "wallD", 1], [102750, "mood", 1, 0.85, 1.2], [115250, "dark", 1, 0], [118750, "uncam"], [118750, "dark", 0, 0], [118750, "mood", 0, 0, 0], [118750, "outline", 1], [121500, "ov", "borde", 0.35, 0.5], [121500, "uncam"], [121500, "hide", "wallD", 0], [121500, "hide", "glow,fire,corrupt,wallN", 1], [121500, "hide", "bg", 0.4], [121500, "outline", 0], [121500, "flash", 0.5], [122000, "vid", "fire", 0.85, 1, 0, 6], [122182, "bop", 2], [137750, "snd", "DBExplosion", 1], [137750, "flash", 2.5], [139636, "bop", 4]], camX: -451.0, camY: 2.0});
+    songs.set("ifo-deadly-blast", {drain: 0.012, shift: 40, shake: true, skip: false, video: "ifo-deadlyblast", dialogue: "ifo-ifo-deadly-blast", dialogueDelay: 0.0, endVideo: "ifo-dbaftermath", hitHealth: 0.0, pressure: false, fire: false, stage: "DeadlyBlast", lockCam: false, customBar: true, fx: [[-10000, "hide", "bg,glow,fire,corrupt", 0], [-10000, "hide", "wallD", 1], [-10000, "cam", 0.428, 843, 354, 0], [-10000, "hudbar", 0, 0], [-10000, "mood", 1, 0.35, 0], [-10000, "outline", 2], [7750, "vid", "sparks", 0.9, 1, 0, 6], [7750, "uncam"], [7750, "mood", 0, 0, 0], [7750, "outline", 1], [8727, "bop", 2], [15545, "uncam"], [15545, "hide", "wallD", 0], [15545, "hide", "wallN", 1], [15545, "hide", "glow,fire", 1], [15545, "hide", "bg", 0.4], [15545, "hide", "corrupt", 1], [15545, "outline", 0], [15545, "mood", 0, 0, 0], [15545, "dark", 0.45, 0], [17000, "dark", 1, 0], [17500, "ov", "borde", 0.85, 0.15], [17500, "dark", 0, 0], [17500, "flash", 0.6], [17800, "hudbar", 1, 0.5], [17900, "ov", "borde", 0.12, 1.2], [34909, "bop", 4], [35500, "ov", "borde", 0, 0.3], [35500, "ov", "thunder", 0.6, 0.2], [35500, "vidoff", "sparks"], [35500, "mood", 1, 0.3, 0], [52250, "ov", "vwhite", 1, 1.75], [52600, "ov", "thunder", 0, 0.2], [56000, "vid", "stop", 1, 0, 9, 1901], [58909, "bop", 2], [60750, "ov", "static", 0.7, 0], [60750, "ov", "borde", 0.12, 0.5], [60750, "vid", "sparks", 0.9, 1, 0, 6], [60750, "vidoff", "stop"], [60750, "ov", "vwhite", 0, 0], [60750, "mood", 0, 0, 0], [60750, "flash", 0.6], [61250, "ov", "static", 0, 0.2], [71600, "ov", "crack3", 1, 0], [75600, "ov", "crack5", 1, 0], [75600, "ov", "crack3", 0, 0], [80600, "ov", "crack5", 0, 0.4], [94600, "ov", "crack4", 1, 0], [96000, "bop", 4], [96500, "ov", "borde", 0, 0.2], [96500, "vidoff", "sparks"], [96500, "hide", "bg,glow,fire,corrupt,wallN", 0], [96500, "hide", "wallD", 1], [96500, "mood", 1, 0.35, 0], [97600, "ov", "crack5", 1, 0], [97600, "ov", "crack4", 0, 0], [102750, "cam", 0.8, 750, 206, 0], [102750, "ov", "crack5", 0, 0.3], [102750, "mood", 1, 0.35, 0], [102750, "outline", 2], [115250, "dark", 1, 0], [118750, "uncam"], [118750, "dark", 0, 0], [118750, "mood", 0, 0, 0], [118750, "outline", 1], [121500, "ov", "borde", 0.15, 0.5], [121500, "uncam"], [121500, "hide", "wallD", 0], [121500, "hide", "glow,fire,corrupt,wallN", 1], [121500, "hide", "bg", 0.4], [121500, "outline", 0], [121500, "flash", 0.5], [122000, "vid", "fire", 0.85, 1, 0, 6], [122182, "bop", 2], [137750, "snd", "DBExplosion", 1], [137750, "flash", 2.5], [137750, "hide", "bg,glow,fire,corrupt,wallN,wallD", 0], [137750, "vidoff", "fire"], [137750, "ov", "borde", 0, 0], [137750, "bgcol", 1], [137750, "outline", 3], [137750, "ov", "crack5", 1, 0], [139636, "bop", 4], [143750, "ov", "crack5", 0, 0], [143750, "ov", "vwhite", 1, 0], [143750, "vid", "stop", 1, 0, 9, 1901]], camX: -451.0, camY: 2.0});
     preload.set("ifo-deadly-blast", ["ifo-blastwhitty-o-deadlyblast", "ifo-cbf-db-p-deadlyblast", "ifo-dbwhitty-o-deadlyblast", "ifo-no-gf-g-deadlyblast"]);
     songs.set("ifo-cycles-end", {drain: 0, shift: 40, shake: false, skip: false, video: "ifo-cycles-end-cutscene", dialogue: "", dialogueDelay: 0.0, endVideo: "", hitHealth: 0.0, pressure: false, fire: false, stage: "CyclesEnd", lockCam: false, customBar: true, fx: [[-10000, "vid", "snow", 0.7, 1, 0, 5], [-10000, "vid", "scope", 0.5, 1, 0, 6], [-10000, "cam", 0.69, 885, 380, 0], [-10000, "strums", 0, 0], [-10000, "hudbar", 0, 0], [-10000, "ov", "tint", 0.15, 0], [11200, "uncam"], [11200, "strums", 1, 0.3], [11200, "hudbar", 1, 0.3], [121500, "dark", 1, 1.0]], camX: 250.0, camY: 38.0});
     preload.set("ifo-cycles-end", ["ifo-cbf-p-cyclesend", "ifo-cewhitty-o-cyclesend", "ifo-egf-g-cyclesend"]);
@@ -311,7 +311,7 @@ class IFODirector extends Module
     images = newMap(); appear = null; bgImage = null; whiteBg = null; blamBlack = null; blamLights = newMap();
     blamThis = 0; blamColor = 0; pAttack = null; eff = null; midVideo = null; fire = null; pBar = null; pMeter = null; pFull = null;
     hbBg = null; hbOpp = null; hbPl = null;
-    fxVids = null; fx = null; fxIdx = 0; fxOv = null; fxText = null; fxDark = null; mood = null; moodFilter = null; outlineOn = false; barObj = null; strObj = null; strDone = true; barShown = true; skipBg = null; skipTxt = null; skipShown = false;
+    fxVids = null; fx = null; fxIdx = 0; fxOv = null; fxText = null; fxDark = null; mood = null; moodFilter = null; outlineOn = false; rateTxt = null; comboTxt = null; comboN = 0; barObj = null; strObj = null; strDone = true; barShown = true; skipBg = null; skipTxt = null; skipShown = false;
   }
 
   function cleanup()
@@ -570,6 +570,8 @@ class IFODirector extends Module
     super.onSongRetry(event);
     if (!isOurSong()) return;
     resetVisuals();
+    comboN = 0;
+    if (rateTxt != null) { rateTxt.text = ''; comboTxt.text = ''; }
   }
 
   // A retry in V-Slice keeps the state, so undo everything the events changed (Psych reloaded the whole song)
@@ -675,6 +677,7 @@ class IFODirector extends Module
     updateSkipButton();
     fixDialogueFont();
     updateCamera();
+    if (ps().comboPopUps != null) ps().comboPopUps.visible = false;
 
     fxUpdate();
 
@@ -785,6 +788,8 @@ class IFODirector extends Module
       return;
     }
 
+    if (player && !event.eventCanceled) showRating(event.judgement, event.isComboBreak);
+
     if (player)
     {
       if (cfg.hitHealth > 0 && event.healthChange > 0) event.healthChange = event.healthChange * (cfg.hitHealth / 0.023);
@@ -841,6 +846,7 @@ class IFODirector extends Module
     if (!isOurSong() || event.note == null) return;
     var kind = event.note.kind;
     if (!event.note.noteData.getMustHitNote()) return;
+    if (kind != 'ifo-hurt') showRating('miss', true);
     if (kind == 'ifo-hurt')
     {
       // you're supposed to let these go by
@@ -1212,7 +1218,42 @@ class IFODirector extends Module
   var outlineSrc:String = null;
   var outlineOn:Bool = false;
 
-  function setOutline(on:Bool)
+  // Inevitable Fate HUD: purple combo count bottom-left and rating word bottom-right instead of pop-ups
+  var rateTxt:FlxText = null;
+  var comboTxt:FlxText = null;
+  var comboN:Int = 0;
+
+  function showRating(j:String, brk:Bool)
+  {
+    if (ps() == null || ps().camHUD == null) return;
+    if (rateTxt == null || !rateTxt.exists)
+    {
+      rateTxt = new FlxText(0, 0, 400, '', 44);
+      comboTxt = new FlxText(0, 0, 400, '', 44);
+      for (t in [rateTxt, comboTxt])
+      {
+        t.setFormat(Paths.font('vcr.ttf'), 44, 0xFF9D2FD0, 'left');
+        t.cameras = [ps().camHUD];
+        t.scrollFactor.set(0, 0);
+        t.zIndex = 1000;
+        addToState(t);
+      }
+      rateTxt.alignment = 'right';
+    }
+    var down:Bool = Preferences.downscroll;
+    comboTxt.x = FlxG.width * 0.05;
+    rateTxt.x = FlxG.width * 0.95 - 400;
+    comboTxt.y = rateTxt.y = down ? FlxG.height * 0.16 : FlxG.height * 0.88;
+    if (brk || j == null || j == 'miss') comboN = 0;
+    else comboN++;
+    var c = Std.string(comboN);
+    while (c.length < 3) c = '0' + c;
+    comboTxt.text = c;
+    rateTxt.text = (j == null ? '' : j.toUpperCase());
+    rateTxt.alpha = comboTxt.alpha = 1;
+  }
+
+  function setOutline(on:Bool, ?mode:Int = 1)
   {
     outlineOn = on;
     if (on && outlineSrc == null) outlineSrc = Assets.getText(Paths.frag('ifo-outline'));
@@ -1223,10 +1264,15 @@ class IFODirector extends Module
       if (on && outlineSrc != null)
       {
         var sh = new FlxRuntimeShader(outlineSrc);
-        if (r == 'o') sh.setFloatArray('uColor', [1.0, 0.82, 0.15]);
+        // mode 1: dark body, yellow (Whitty) / blue (BF) outline, fire keeps glowing
+        // mode 2: black body, soft white outline, white eyes (grey intro)
+        // mode 3: plain black silhouette (white-out ending)
+        if (mode == 2) sh.setFloatArray('uColor', [0.85, 0.85, 0.85]);
+        else if (r == 'o') sh.setFloatArray('uColor', [1.0, 0.82, 0.15]);
         else sh.setFloatArray('uColor', [0.3, 0.85, 1.0]);
-        sh.setFloat('uDim', 0.1);
-        sh.setFloat('uEdge', r == 'o' ? 1.0 : 0.5);
+        sh.setFloat('uDim', mode == 1 ? 0.1 : 0.0);
+        sh.setFloat('uEdge', mode == 3 ? 0.0 : (mode == 2 ? 0.8 : (r == 'o' ? 1.0 : 0.5)));
+        sh.setFloat('uGlow', mode == 3 ? 0.0 : (mode == 2 ? 2.0 : 1.0));
         // keep the outline about the same thickness on screen whatever size the sheet was packed at
         sh.setFloat('uPx', Math.max(1.0, Math.min(4.0, 2.0 / Math.max(0.2, Math.abs(ch.scale.x)))));
         ch.shader = sh;
@@ -1381,6 +1427,7 @@ class IFODirector extends Module
     if (!isOurSong()) return;
     // the game-over screen should not keep the song's filters and overlays
     if (outlineOn) setOutline(false);
+    if (FlxG.camera != null) FlxG.camera.bgColor = 0xFF000000;
     if (moodFilter != null) setMood(0, 0, 0);
     if (fxOv != null) for (k in fxOv.keys()) { var s = fxOv.get(k); FlxTween.cancelTweensOf(s); s.alpha = 0; }
     if (fxDark != null) { FlxTween.cancelTweensOf(fxDark); fxDark.alpha = 0; }
@@ -1470,6 +1517,7 @@ class IFODirector extends Module
     if (barObj != null) { FlxTween.cancelTweensOf(barObj); barObj.v = 1.0; }
     if (strObj != null) { FlxTween.cancelTweensOf(strObj); strObj.v = 1.0; strDone = false; }
     if (outlineOn) setOutline(false);
+    if (FlxG.camera != null) FlxG.camera.bgColor = 0xFF000000;
   }
 
   function propsAlpha(names:String, a:Float)
@@ -1527,7 +1575,7 @@ class IFODirector extends Module
           if (e[3] > 0) FlxTween.tween(ps(), {currentCameraZoom: e[2]}, e[3]);
           else ps().currentCameraZoom = e[2];
         case 'outline':
-          setOutline(e[2] == 1);
+          setOutline(e[2] > 0, Std.int(e[2]));
         case 'strums':
           if (strObj == null) strObj = {v: 1.0};
           FlxTween.cancelTweensOf(strObj);
@@ -1540,6 +1588,8 @@ class IFODirector extends Module
           FlxTween.cancelTweensOf(barObj);
           if (e[3] > 0) FlxTween.tween(barObj, {v: e[2]}, e[3]);
           else barObj.v = e[2];
+        case 'bgcol':
+          FlxG.camera.bgColor = e[2] == 1 ? 0xFFFFFFFF : 0xFF000000;
         case 'bop':
           ps().cameraZoomRate = e[2];
         case 'uncam':
