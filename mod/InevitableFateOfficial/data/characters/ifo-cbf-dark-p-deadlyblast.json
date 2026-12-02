@@ -1,0 +1,187 @@
+{
+  "version": "1.0.0",
+  "name": "CBF_Dark",
+  "renderType": "multisparrow",
+  "assetPath": "characters/ifo/cbf-dark-ebc84e",
+  "scale": 1.0735714285714286,
+  "isPixel": false,
+  "flipX": true,
+  "singTime": 4.4,
+  "danceEvery": 2,
+  "offsets": [
+    612.229,
+    421.013
+  ],
+  "cameraOffsets": [
+    421.77,
+    256.49
+  ],
+  "startingAnimation": "idle",
+  "healthIcon": {
+    "id": "ifo-cbf",
+    "isPixel": false,
+    "scale": 1.0,
+    "flipX": false,
+    "offsets": [
+      0,
+      0
+    ]
+  },
+  "death": {
+    "cameraOffsets": [
+      0,
+      0
+    ],
+    "cameraZoom": 1.0,
+    "preTransitionDelay": 0.0
+  },
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "BF idle dance",
+      "offsets": [
+        -4.657351962741184,
+        -0.9314703925482368
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "BF NOTE LEFT0",
+      "offsets": [
+        0.0,
+        -2.7944111776447103
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "BF NOTE DOWN0",
+      "offsets": [
+        -14.90352628077179,
+        -29.80705256154358
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singUP",
+      "prefix": "BF NOTE UP0",
+      "offsets": [
+        -36.327345309381236,
+        27.944111776447105
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "BF NOTE RIGHT0",
+      "offsets": [
+        -43.77910844976713,
+        3.7258815701929473
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singLEFTmiss",
+      "prefix": "BF NOTE LEFT MISS",
+      "offsets": [
+        -6.520292747837658,
+        -5.5888223552894205
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singDOWNmiss",
+      "prefix": "BF NOTE DOWN MISS",
+      "offsets": [
+        -14.90352628077179,
+        -52.162341982701264
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singUPmiss",
+      "prefix": "BF NOTE UP MISS",
+      "offsets": [
+        -35.395874916833,
+        23.28675981370592
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singRIGHTmiss",
+      "prefix": "BF NOTE RIGHT MISS",
+      "offsets": [
+        -41.91616766467066,
+        -7.451763140385895
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "firstDeath",
+      "prefix": "BF dies",
+      "offsets": [
+        -99.93714903526278,
+        -439.58993878908836
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false,
+      "assetPath": "characters/ifo/bf-dead-440"
+    },
+    {
+      "name": "deathLoop",
+      "prefix": "BF Dead Loop",
+      "offsets": [
+        -99.93714903526278,
+        -436.8305644710578
+      ],
+      "looped": true,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false,
+      "assetPath": "characters/ifo/bf-dead-440"
+    },
+    {
+      "name": "deathConfirm",
+      "prefix": "BF Dead confirm",
+      "offsets": [
+        -77.98722275449099,
+        -422.7377644710578
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false,
+      "assetPath": "characters/ifo/bf-dead-440"
+    }
+  ]
+}
