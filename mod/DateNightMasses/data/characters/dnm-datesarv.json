@@ -1,0 +1,148 @@
+{
+  "version": "1.0.0",
+  "name": "dateSarv",
+  "renderType": "sparrow",
+  "assetPath": "characters/dnm/datesarv-03f488",
+  "scale": 2.0,
+  "isPixel": false,
+  "flipX": false,
+  "singTime": 6.1,
+  "danceEvery": 2,
+  "offsets": [
+    54.833,
+    320.833
+  ],
+  "cameraOffsets": [
+    0,
+    0
+  ],
+  "startingAnimation": "idle",
+  "healthIcon": {
+    "id": "dnm-sarv",
+    "isPixel": false,
+    "scale": 1.0,
+    "flipX": false,
+    "offsets": [
+      0,
+      0
+    ]
+  },
+  "death": {
+    "cameraOffsets": [
+      110.17,
+      630.17
+    ],
+    "cameraZoom": 1.0,
+    "preTransitionDelay": 0.0
+  },
+  "animations": [
+    {
+      "name": "singLEFT",
+      "prefix": "Left0",
+      "offsets": [
+        2.0,
+        -1.0
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "Down0",
+      "offsets": [
+        1.0,
+        -23.0
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singUP",
+      "prefix": "Up0",
+      "offsets": [
+        -5.0,
+        11.0
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "Right0",
+      "offsets": [
+        6.0,
+        9.0
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "idle",
+      "prefix": "Idle0",
+      "offsets": [
+        0.0,
+        0.0
+      ],
+      "looped": false,
+      "frameRate": 12,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singDOWN-hold",
+      "prefix": "Down0",
+      "offsets": [
+        1.0,
+        -23.0
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singLEFT-hold",
+      "prefix": "Left0",
+      "offsets": [
+        2.0,
+        -1.0
+      ],
+      "looped": true,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singRIGHT-hold",
+      "prefix": "Right0",
+      "offsets": [
+        6.0,
+        9.0
+      ],
+      "looped": true,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singUP-hold",
+      "prefix": "Up0",
+      "offsets": [
+        -5.0,
+        11.0
+      ],
+      "looped": true,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    }
+  ]
+}

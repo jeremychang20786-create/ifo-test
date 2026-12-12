@@ -1,0 +1,13 @@
+{
+  "title": "Date-Night Masses",
+  "description": "Date-Night Masses (Sarvente and Ruv's date week, plus the Membersimp and #KikyoTerritory weeks and the extras), ported from Psych Engine to V-Slice.",
+  "contributors": [
+    {
+      "name": "Beyond Mid-Fight Masses Team",
+      "role": "Original mod"
+    }
+  ],
+  "api_version": "0.8.7",
+  "mod_version": "1.0.0",
+  "license": "Apache-2.0"
+}

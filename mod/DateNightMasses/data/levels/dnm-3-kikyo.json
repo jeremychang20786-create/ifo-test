@@ -1,0 +1,12 @@
+{
+  "version": "1.0.1",
+  "name": "#kikyoterritory",
+  "titleAsset": "storymenu/titles/dnm-3-kikyo",
+  "background": "storymenu/dnm/dominance",
+  "visible": true,
+  "songs": [
+    "dnm-dominance",
+    "dnm-vibe-check"
+  ],
+  "props": []
+}

@@ -1,0 +1,192 @@
+<TextureAtlas imagePath="stickybm_assets.png">
+	
+	
+	<SubTexture name="stickybm idle0000" x="0" y="452" width="330" height="429" frameX="0" frameY="-5" frameWidth="330" frameHeight="433" />
+	<SubTexture name="stickybm idle0001" x="0" y="452" width="330" height="429" frameX="0" frameY="-5" frameWidth="330" frameHeight="433" />
+	<SubTexture name="stickybm idle0002" x="0" y="452" width="330" height="429" frameX="0" frameY="-5" frameWidth="330" frameHeight="433" />
+	<SubTexture name="stickybm idle0003" x="0" y="452" width="330" height="429" frameX="0" frameY="-5" frameWidth="330" frameHeight="433" />
+	<SubTexture name="stickybm idle0004" x="0" y="452" width="330" height="429" frameX="0" frameY="-5" frameWidth="330" frameHeight="433" />
+	<SubTexture name="stickybm idle0005" x="0" y="452" width="330" height="429" frameX="0" frameY="-5" frameWidth="330" frameHeight="433" />
+	<SubTexture name="stickybm idle0006" x="0" y="452" width="330" height="429" frameX="0" frameY="-5" frameWidth="330" frameHeight="433" />
+	<SubTexture name="stickybm idle0007" x="0" y="452" width="330" height="429" frameX="0" frameY="-5" frameWidth="330" frameHeight="433" />
+	<SubTexture name="stickybm idle0008" x="1173" y="0" width="323" height="433" frameX="0" frameY="0" frameWidth="330" frameHeight="433" />
+	<SubTexture name="stickybm idle0009" x="1173" y="0" width="323" height="433" frameX="0" frameY="0" frameWidth="330" frameHeight="433" />
+	<SubTexture name="stickybm idle0010" x="1173" y="0" width="323" height="433" frameX="0" frameY="0" frameWidth="330" frameHeight="433" />
+	<SubTexture name="stickybm idle0011" x="1173" y="0" width="323" height="433" frameX="0" frameY="0" frameWidth="330" frameHeight="433" />
+	<SubTexture name="stickybm idle0012" x="1173" y="0" width="323" height="433" frameX="0" frameY="0" frameWidth="330" frameHeight="433" />
+	<SubTexture name="stickybm idle0013" x="1173" y="0" width="323" height="433" frameX="0" frameY="0" frameWidth="330" frameHeight="433" />
+	<SubTexture name="stickybm sing down0000" x="532" y="1183" width="666" height="277" frameX="0" frameY="-41" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0001" x="0" y="1183" width="531" height="283" frameX="-67" frameY="-35" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0002" x="306" y="882" width="457" height="298" frameX="-104" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0003" x="332" y="452" width="352" height="318" frameX="-157" frameY="0" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0004" x="685" y="452" width="276" height="305" frameX="-195" frameY="-13" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0005" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0006" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0007" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0008" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0009" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0010" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0011" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0012" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0013" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0014" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0015" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0016" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0017" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0018" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0019" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0020" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0021" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0022" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0023" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0024" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0025" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0026" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0027" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0028" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0029" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0030" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0031" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0032" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0033" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0034" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0035" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0036" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0037" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0038" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0039" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0040" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0041" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0042" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0043" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0044" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0045" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0046" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0047" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0048" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0049" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0050" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0051" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0052" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0053" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0054" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0055" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0056" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0057" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0058" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0059" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0060" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0061" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0062" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0063" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0064" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0065" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0066" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0067" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0068" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0069" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0070" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0071" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0072" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0073" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0074" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0075" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0076" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0077" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0078" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0079" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0080" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0081" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0082" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0083" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0084" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0085" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0086" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0087" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0088" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0089" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0090" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0091" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0092" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0093" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0094" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0095" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0096" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0097" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0098" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0099" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0100" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0101" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0102" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0103" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0104" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0105" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0106" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0107" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0108" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0109" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0110" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0111" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0112" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0113" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0114" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0115" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0116" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0117" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0118" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0119" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0120" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0121" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0122" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0123" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0124" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0125" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0126" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0127" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0128" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0129" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0130" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0131" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0132" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0133" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0134" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0135" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0136" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0137" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0138" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0139" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0140" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0141" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0142" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing down0143" x="764" y="882" width="235" height="297" frameX="-215" frameY="-20" frameWidth="666" frameHeight="318" />
+	<SubTexture name="stickybm sing left0000" x="537" y="0" width="314" height="437" frameX="0" frameY="0" frameWidth="319" frameHeight="437" />
+	<SubTexture name="stickybm sing left0001" x="537" y="0" width="314" height="437" frameX="0" frameY="0" frameWidth="319" frameHeight="437" />
+	<SubTexture name="stickybm sing left0002" x="852" y="0" width="319" height="437" />
+	<SubTexture name="stickybm sing left0003" x="852" y="0" width="319" height="437" />
+	<SubTexture name="stickybm sing left0004" x="852" y="0" width="319" height="437" />
+	<SubTexture name="stickybm sing left0005" x="852" y="0" width="319" height="437" />
+	<SubTexture name="stickybm sing left0006" x="852" y="0" width="319" height="437" />
+	<SubTexture name="stickybm sing left0007" x="852" y="0" width="319" height="437" />
+	<SubTexture name="stickybm sing left0008" x="852" y="0" width="319" height="437" />
+	<SubTexture name="stickybm sing left0009" x="852" y="0" width="319" height="437" />
+	<SubTexture name="stickybm sing right0000" x="963" y="452" width="310" height="299" frameX="-1" frameY="0" frameWidth="311" frameHeight="299" />
+	<SubTexture name="stickybm sing right0001" x="963" y="452" width="310" height="299" frameX="-1" frameY="0" frameWidth="311" frameHeight="299" />
+	<SubTexture name="stickybm sing right0002" x="0" y="882" width="305" height="299" frameX="0" frameY="0" frameWidth="311" frameHeight="299" />
+	<SubTexture name="stickybm sing right0003" x="0" y="882" width="305" height="299" frameX="0" frameY="0" frameWidth="311" frameHeight="299" />
+	<SubTexture name="stickybm sing right0004" x="0" y="882" width="305" height="299" frameX="0" frameY="0" frameWidth="311" frameHeight="299" />
+	<SubTexture name="stickybm sing right0005" x="0" y="882" width="305" height="299" frameX="0" frameY="0" frameWidth="311" frameHeight="299" />
+	<SubTexture name="stickybm sing right0006" x="0" y="882" width="305" height="299" frameX="0" frameY="0" frameWidth="311" frameHeight="299" />
+	<SubTexture name="stickybm sing right0007" x="0" y="882" width="305" height="299" frameX="0" frameY="0" frameWidth="311" frameHeight="299" />
+	<SubTexture name="stickybm sing right0008" x="0" y="882" width="305" height="299" frameX="0" frameY="0" frameWidth="311" frameHeight="299" />
+	<SubTexture name="stickybm sing right0009" x="0" y="882" width="305" height="299" frameX="0" frameY="0" frameWidth="311" frameHeight="299" />
+	<SubTexture name="stickybm sing up0000" x="0" y="0" width="265" height="451" frameX="0" frameY="0" frameWidth="270" frameHeight="451" />
+	<SubTexture name="stickybm sing up0001" x="0" y="0" width="265" height="451" frameX="0" frameY="0" frameWidth="270" frameHeight="451" />
+	<SubTexture name="stickybm sing up0002" x="267" y="0" width="268" height="447" frameX="-2" frameY="-2" frameWidth="270" frameHeight="451" />
+	<SubTexture name="stickybm sing up0003" x="267" y="0" width="268" height="447" frameX="-2" frameY="-2" frameWidth="270" frameHeight="451" />
+	<SubTexture name="stickybm sing up0004" x="267" y="0" width="268" height="447" frameX="-2" frameY="-2" frameWidth="270" frameHeight="451" />
+	<SubTexture name="stickybm sing up0005" x="267" y="0" width="268" height="447" frameX="-2" frameY="-2" frameWidth="270" frameHeight="451" />
+	<SubTexture name="stickybm sing up0006" x="267" y="0" width="268" height="447" frameX="-2" frameY="-2" frameWidth="270" frameHeight="451" />
+	<SubTexture name="stickybm sing up0007" x="267" y="0" width="268" height="447" frameX="-2" frameY="-2" frameWidth="270" frameHeight="451" />
+	<SubTexture name="stickybm sing up0008" x="267" y="0" width="268" height="447" frameX="-2" frameY="-2" frameWidth="270" frameHeight="451" />
+	<SubTexture name="stickybm sing up0009" x="267" y="0" width="268" height="447" frameX="-2" frameY="-2" frameWidth="270" frameHeight="451" />
+</TextureAtlas>

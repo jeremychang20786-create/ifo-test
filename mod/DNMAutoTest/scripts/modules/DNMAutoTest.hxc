@@ -1,0 +1,145 @@
+import flixel.FlxG;
+import funkin.modding.module.Module;
+import funkin.play.PlayState;
+import funkin.play.PlayStatePlaylist;
+import funkin.data.song.SongRegistry;
+import funkin.data.story.level.LevelRegistry;
+import funkin.ui.transition.LoadingState;
+import funkin.play.cutscene.VideoCutscene;
+import Std;
+import Type;
+import Date;
+import funkin.Conductor;
+
+// Test driver for GitHub Actions: plays every Date-Night Masses song on botplay (freeplay), then the three
+// story weeks (videos, dialogue, Archvente ending), printing "DNMAUTO ..." lines for the workflow.
+class DNMAutoTest extends Module
+{
+  // [kind, id, difficulty, time limit in seconds]
+  var runs:Array<Dynamic> = [
+    ['song', 'dnm-matins', 'hard', 170], ['song', 'dnm-serafim', 'hard', 235], ['song', 'dnm-harmony', 'hard', 275],
+    ['song', 'dnm-coolmatins', 'hard', 170], ['song', 'dnm-archvente', 'hard', 140], ['song', 'dnm-dominance', 'hard', 170],
+    ['song', 'dnm-vibe-check', 'hard', 140], ['song', 'dnm-clandestine-ditty', 'hard', 220], ['song', 'dnm-together', 'hard', 190],
+    ['song', 'dnm-rosebass', 'normal', 290],
+    ['week', 'dnm-1-date', 'hard', 900], ['week', 'dnm-2-membership', 'hard', 420], ['week', 'dnm-3-kikyo', 'hard', 420]
+  ];
+  var idx:Int = 0;
+  var cur:Dynamic = null;
+  var runStart:Float = -1;
+  var idleSince:Float = -1;
+  var launching:Bool = false;
+  var launchAt:Float = -1;
+  var vidSince:Float = -1;
+  var done:Bool = false;
+  var lastBeat:Float = 0;
+  var lastPs:Dynamic = null;
+  var inRun:Bool = false;
+
+  public function new()
+  {
+    super('DNMAutoTest', 1);
+  }
+
+  function now():Float { return Date.now().getTime() / 1000.0; }
+
+  function log(msg:String) { trace('DNMAUTO ' + Std.int(now()) + ' ' + msg); }
+
+  function launchNext()
+  {
+    if (idx >= runs.length)
+    {
+      if (!done) log('DONE');
+      done = true;
+      return;
+    }
+    cur = runs[idx];
+    idx++;
+    var diff:String = cur[2];
+    var songId:String = cur[1];
+    if (cur[0] == 'week')
+    {
+      var level = LevelRegistry.instance.fetchEntry(cur[1]);
+      if (level == null) { log('MISSING-LEVEL ' + cur[1]); return; }
+      PlayStatePlaylist.playlistSongIds = level.getSongs();
+      PlayStatePlaylist.isStoryMode = true;
+      PlayStatePlaylist.campaignScore = 0;
+      songId = PlayStatePlaylist.playlistSongIds.shift();
+      PlayStatePlaylist.campaignId = level.id;
+      PlayStatePlaylist.campaignTitle = level.getTitle();
+      PlayStatePlaylist.campaignDifficulty = diff;
+    }
+    else PlayStatePlaylist.isStoryMode = false;
+    var song = SongRegistry.instance.fetchEntry(songId);
+    if (song == null) { log('MISSING ' + songId); return; }
+    log('START ' + cur[0] + ' ' + cur[1] + ' first=' + songId + ' limit=' + cur[3]);
+    launching = true;
+    launchAt = now();
+    inRun = true;
+    runStart = now();
+    LoadingState.loadPlayState({targetSong: song, targetDifficulty: diff, targetVariation: 'default', botPlayMode: true, practiceMode: true}, true);
+  }
+
+  public override function onUpdate(event)
+  {
+    super.onUpdate(event);
+    if (done) return;
+    var t = now();
+    var inPlay = Std.isOfType(FlxG.state, PlayState);
+    if (inPlay)
+    {
+      var ps = PlayState.instance;
+      launching = false;
+      idleSince = -1;
+      if (ps != null && ps != lastPs)
+      {
+        lastPs = ps;
+        log('PLAYSTATE ' + (ps.currentSong != null ? ps.currentSong.id : '?') + ' story=' + PlayStatePlaylist.isStoryMode + ' width=' + FlxG.width + 'x' + FlxG.height);
+        // story mode drops botplay after the first song: keep the run hands-free
+        try { ps.isBotPlayMode = true; ps.isPracticeMode = true; ps.playerStrumline.isPlayer = false; } catch (e:Dynamic) { log('BOT-FAIL ' + e); }
+      }
+      if (ps != null)
+      {
+        if (VideoCutscene.isPlaying())
+        {
+          if (vidSince < 0) { vidSince = t; log('VIDEO-PLAYING'); }
+          else if (t - vidSince > 20) { log('VIDEO-STUCK'); VideoCutscene.finishVideo(0.1); vidSince = -1; }
+        }
+        else vidSince = -1;
+        if (t - lastBeat > 10)
+        {
+          lastBeat = t;
+          log('POS ' + (ps.currentSong != null ? ps.currentSong.id : '?') + ' ' + Std.int(Conductor.instance.songPosition) + 'ms cutscene=' + ps.isInCutscene);
+        }
+      }
+      if (runStart > 0 && t - runStart > cur[3])
+      {
+        log('TIMEOUT ' + cur[1]);
+        runStart = -1;
+        inRun = false;
+        launchNext();
+      }
+      return;
+    }
+    if (inRun && !launching)
+    {
+      // a week moves from song to song through LoadingState: give it time before calling the run over
+      if (idleSince < 0) idleSince = t;
+      if (t - idleSince > 8)
+      {
+        log('END ' + cur[0] + ' ' + cur[1] + ' after ' + Std.int(t - runStart) + 's (now in ' + Type.getClassName(Type.getClass(FlxG.state)) + ')');
+        inRun = false;
+        runStart = -1;
+        idleSince = -1;
+        launchNext();
+      }
+      return;
+    }
+    if (launching)
+    {
+      if (t - launchAt > 60) { log('LOAD-STUCK ' + cur[1]); launching = false; inRun = false; }
+      return;
+    }
+    if (idleSince < 0) idleSince = t;
+    if (t - idleSince > 5) { idleSince = -1; launchNext(); }
+  }
+}

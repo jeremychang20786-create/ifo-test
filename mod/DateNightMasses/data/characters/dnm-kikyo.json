@@ -1,0 +1,191 @@
+{
+  "version": "1.0.0",
+  "name": "kikyo",
+  "renderType": "sparrow",
+  "assetPath": "characters/dnm/kikyo-assets-c6e429",
+  "scale": 0.8,
+  "isPixel": false,
+  "flipX": false,
+  "singTime": 6.1,
+  "danceEvery": 2,
+  "offsets": [
+    95.444,
+    366.5
+  ],
+  "cameraOffsets": [
+    0,
+    0
+  ],
+  "startingAnimation": "idle",
+  "healthIcon": {
+    "id": "dnm-kikyo",
+    "isPixel": false,
+    "scale": 1.0,
+    "flipX": false,
+    "offsets": [
+      0,
+      0
+    ]
+  },
+  "death": {
+    "cameraOffsets": [
+      79.06,
+      315.0
+    ],
+    "cameraZoom": 1.0,
+    "preTransitionDelay": 0.0
+  },
+  "animations": [
+    {
+      "name": "singLEFT",
+      "prefix": "Kikyo LEFT0",
+      "offsets": [
+        0.0,
+        -25.0
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "Kikyo DOWN0",
+      "offsets": [
+        -40.0,
+        -200.0
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singUP",
+      "prefix": "Kikyo UP0",
+      "offsets": [
+        -26.0,
+        -10.0
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "Kikyo RIGHT0",
+      "offsets": [
+        0.0,
+        -110.0
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "idle",
+      "prefix": "Kikyo IDLE0",
+      "offsets": [
+        0.0,
+        0.0
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singLEFT-hold",
+      "prefix": "Kikyo LEFT0",
+      "offsets": [
+        0.0,
+        -25.0
+      ],
+      "looped": true,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false,
+      "frameIndices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "name": "singRIGHT-hold",
+      "prefix": "Kikyo RIGHT0",
+      "offsets": [
+        0.0,
+        -110.0
+      ],
+      "looped": true,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false,
+      "frameIndices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "name": "singUP-hold",
+      "prefix": "Kikyo UP0",
+      "offsets": [
+        -26.0,
+        -10.0
+      ],
+      "looped": true,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false,
+      "frameIndices": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "name": "singDOWN-hold",
+      "prefix": "Kikyo DOWN0",
+      "offsets": [
+        -40.0,
+        -200.0
+      ],
+      "looped": true,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false,
+      "frameIndices": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    }
+  ]
+}

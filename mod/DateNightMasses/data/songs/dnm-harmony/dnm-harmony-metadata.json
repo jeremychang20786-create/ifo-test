@@ -1,0 +1,57 @@
+{
+  "version": "2.2.4",
+  "songName": "Harmony",
+  "artist": "Date-Night Masses team",
+  "charter": "Date-Night Masses team",
+  "looped": false,
+  "divisions": 96,
+  "generatedBy": "Date-Night Masses V-Slice port",
+  "timeFormat": "ms",
+  "timeChanges": [
+    {
+      "t": 0,
+      "b": 0,
+      "bpm": 120,
+      "n": 4,
+      "d": 4,
+      "bt": [
+        4,
+        4,
+        4,
+        4
+      ]
+    }
+  ],
+  "offsets": {
+    "instrumental": 0,
+    "altInstrumentals": {},
+    "vocals": {}
+  },
+  "playData": {
+    "previewStart": 0,
+    "previewEnd": 15000,
+    "songVariations": [],
+    "difficulties": [
+      "easy",
+      "normal",
+      "hard"
+    ],
+    "characters": {
+      "player": "dnm-dateruv",
+      "girlfriend": "",
+      "opponent": "dnm-datesarv",
+      "instrumental": "",
+      "playerVocals": [
+        "dnmvocals"
+      ],
+      "opponentVocals": []
+    },
+    "stage": "dnm-harmony",
+    "noteStyle": "dnm-flower",
+    "ratings": {
+      "easy": 0,
+      "normal": 0,
+      "hard": 0
+    }
+  }
+}

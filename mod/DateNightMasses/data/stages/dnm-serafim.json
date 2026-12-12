@@ -1,0 +1,105 @@
+{
+  "version": "1.0.1",
+  "name": "Date-Night Masses: serafim",
+  "cameraZoom": 0.313,
+  "props": [
+    {
+      "name": "bg",
+      "assetPath": "stages/dnm/stages-greenhouse-bg",
+      "position": [
+        -1380.0,
+        -1150.0
+      ],
+      "scale": [
+        1.00341796875,
+        1.00341796875
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 10,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "flipX": false
+    },
+    {
+      "name": "zardy",
+      "assetPath": "stages/dnm/stages-greenhouse-zardyplushie",
+      "position": [
+        -887.5,
+        125.5
+      ],
+      "scale": [
+        0.5,
+        0.5
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 11,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "flipX": false
+    },
+    {
+      "name": "bushes",
+      "assetPath": "stages/dnm/stages-greenhouse-bushes",
+      "position": [
+        -1380.0,
+        379.0
+      ],
+      "scale": [
+        1.00341796875,
+        1.00341796875
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 352,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "flipX": false
+    }
+  ],
+  "characters": {
+    "bf": {
+      "zIndex": 300,
+      "position": [
+        1120,
+        35
+      ],
+      "cameraOffsets": [
+        0,
+        0
+      ]
+    },
+    "dad": {
+      "zIndex": 200,
+      "position": [
+        -50,
+        10
+      ],
+      "cameraOffsets": [
+        0,
+        0
+      ]
+    },
+    "gf": {
+      "zIndex": 100,
+      "position": [
+        400,
+        130
+      ],
+      "cameraOffsets": [
+        0,
+        0
+      ]
+    }
+  }
+}

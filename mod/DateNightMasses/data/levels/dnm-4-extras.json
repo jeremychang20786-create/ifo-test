@@ -1,0 +1,13 @@
+{
+  "version": "1.0.1",
+  "name": "PICO",
+  "titleAsset": "storymenu/titles/dnm-4-extras",
+  "background": "storymenu/dnm/date",
+  "visible": false,
+  "songs": [
+    "dnm-clandestine-ditty",
+    "dnm-together",
+    "dnm-rosebass"
+  ],
+  "props": []
+}

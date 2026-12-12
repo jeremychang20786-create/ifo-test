@@ -1,0 +1,130 @@
+<TextureAtlas imagePath="coolruv.png">
+	
+	
+	<SubTexture name="down0000" x="1183" y="2955" width="389" height="599" frameX="-6" frameY="-5" frameWidth="395" frameHeight="604" />
+	<SubTexture name="down0001" x="1183" y="2955" width="389" height="599" frameX="-6" frameY="-5" frameWidth="395" frameHeight="604" />
+	<SubTexture name="down0002" x="792" y="2955" width="389" height="601" frameX="-6" frameY="-3" frameWidth="395" frameHeight="604" />
+	<SubTexture name="down0003" x="792" y="2955" width="389" height="601" frameX="-6" frameY="-3" frameWidth="395" frameHeight="604" />
+	<SubTexture name="down0004" x="2828" y="2249" width="394" height="604" frameX="-2" frameY="-1" frameWidth="395" frameHeight="604" />
+	<SubTexture name="down0005" x="2828" y="2249" width="394" height="604" frameX="-2" frameY="-1" frameWidth="395" frameHeight="604" />
+	<SubTexture name="down0006" x="3224" y="2249" width="395" height="604" frameX="0" frameY="0" frameWidth="395" frameHeight="604" />
+	<SubTexture name="down0007" x="3224" y="2249" width="395" height="604" frameX="0" frameY="0" frameWidth="395" frameHeight="604" />
+	<SubTexture name="down0008" x="3621" y="2249" width="395" height="604" frameX="-1" frameY="0" frameWidth="395" frameHeight="604" />
+	<SubTexture name="down0009" x="3621" y="2249" width="395" height="604" frameX="-1" frameY="0" frameWidth="395" frameHeight="604" />
+	<SubTexture name="down0010" x="0" y="2955" width="395" height="603" frameX="-1" frameY="-1" frameWidth="395" frameHeight="604" />
+	<SubTexture name="down0011" x="0" y="2955" width="395" height="603" frameX="-1" frameY="-1" frameWidth="395" frameHeight="604" />
+	<SubTexture name="down0012" x="396" y="2955" width="394" height="603" frameX="-2" frameY="-1" frameWidth="395" frameHeight="604" />
+	<SubTexture name="down0013" x="396" y="2955" width="394" height="603" frameX="-2" frameY="-1" frameWidth="395" frameHeight="604" />
+	<SubTexture name="downMiss0000" x="1183" y="2955" width="389" height="599" frameX="-2" frameY="0" frameWidth="395" frameHeight="604" />
+	<SubTexture name="downMiss0001" x="1970" y="2955" width="394" height="589" frameX="0" frameY="-12" frameWidth="394" frameHeight="601" />
+	<SubTexture name="downMiss0002" x="1970" y="2955" width="394" height="589" frameX="0" frameY="-12" frameWidth="394" frameHeight="601" />
+	<SubTexture name="downMiss0003" x="1574" y="2955" width="394" height="593" frameX="0" frameY="-8" frameWidth="394" frameHeight="601" />
+	<SubTexture name="downMiss0004" x="1574" y="2955" width="394" height="593" frameX="0" frameY="-8" frameWidth="394" frameHeight="601" />
+	<SubTexture name="downMiss0005" x="1574" y="2955" width="394" height="593" frameX="0" frameY="-8" frameWidth="394" frameHeight="601" />
+	<SubTexture name="downMiss0006" x="1574" y="2955" width="394" height="593" frameX="0" frameY="-8" frameWidth="394" frameHeight="601" />
+	<SubTexture name="downMiss0007" x="1574" y="2955" width="394" height="593" frameX="0" frameY="-8" frameWidth="394" frameHeight="601" />
+	<SubTexture name="downMiss0008" x="1574" y="2955" width="394" height="593" frameX="0" frameY="-8" frameWidth="394" frameHeight="601" />
+	<SubTexture name="downMiss0009" x="1574" y="2955" width="394" height="593" frameX="0" frameY="-8" frameWidth="394" frameHeight="601" />
+	<SubTexture name="downMiss0010" x="1574" y="2955" width="394" height="593" frameX="0" frameY="-8" frameWidth="394" frameHeight="601" />
+	<SubTexture name="downMiss0011" x="1574" y="2955" width="394" height="593" frameX="0" frameY="-8" frameWidth="394" frameHeight="601" />
+	<SubTexture name="downMiss0012" x="1574" y="2955" width="394" height="593" frameX="0" frameY="-8" frameWidth="394" frameHeight="601" />
+	<SubTexture name="downMiss0013" x="1574" y="2955" width="394" height="593" frameX="0" frameY="-8" frameWidth="394" frameHeight="601" />
+	<SubTexture name="idle0000" x="2055" y="785" width="290" height="743" frameX="0" frameY="-4" frameWidth="293" frameHeight="748" />
+	<SubTexture name="idle0001" x="2055" y="785" width="290" height="743" frameX="0" frameY="-4" frameWidth="293" frameHeight="748" />
+	<SubTexture name="idle0002" x="1176" y="785" width="289" height="746" frameX="0" frameY="-2" frameWidth="293" frameHeight="748" />
+	<SubTexture name="idle0003" x="1176" y="785" width="289" height="746" frameX="0" frameY="-2" frameWidth="293" frameHeight="748" />
+	<SubTexture name="idle0004" x="294" y="785" width="291" height="748" frameX="0" frameY="0" frameWidth="293" frameHeight="748" />
+	<SubTexture name="idle0005" x="294" y="785" width="291" height="748" frameX="0" frameY="0" frameWidth="293" frameHeight="748" />
+	<SubTexture name="idle0006" x="0" y="785" width="292" height="748" frameX="0" frameY="0" frameWidth="293" frameHeight="748" />
+	<SubTexture name="idle0007" x="0" y="785" width="292" height="748" frameX="0" frameY="0" frameWidth="293" frameHeight="748" />
+	<SubTexture name="idle0008" x="587" y="785" width="292" height="747" frameX="0" frameY="-1" frameWidth="293" frameHeight="748" />
+	<SubTexture name="idle0009" x="587" y="785" width="292" height="747" frameX="0" frameY="-1" frameWidth="293" frameHeight="748" />
+	<SubTexture name="idle0010" x="881" y="785" width="293" height="747" frameX="0" frameY="-1" frameWidth="293" frameHeight="748" />
+	<SubTexture name="idle0011" x="881" y="785" width="293" height="747" frameX="0" frameY="-1" frameWidth="293" frameHeight="748" />
+	<SubTexture name="idle0012" x="1467" y="785" width="293" height="746" frameX="0" frameY="-2" frameWidth="293" frameHeight="748" />
+	<SubTexture name="idle0013" x="1761" y="785" width="292" height="744" frameX="0" frameY="-3" frameWidth="293" frameHeight="748" />
+	<SubTexture name="left0000" x="2297" y="2249" width="529" height="696" frameX="0" frameY="-10" frameWidth="530" frameHeight="707" />
+	<SubTexture name="left0001" x="2297" y="2249" width="529" height="696" frameX="0" frameY="-10" frameWidth="530" frameHeight="707" />
+	<SubTexture name="left0002" x="1767" y="2249" width="529" height="698" frameX="0" frameY="-9" frameWidth="530" frameHeight="707" />
+	<SubTexture name="left0003" x="1767" y="2249" width="529" height="698" frameX="0" frameY="-9" frameWidth="530" frameHeight="707" />
+	<SubTexture name="left0004" x="1236" y="2249" width="529" height="703" frameX="0" frameY="-3" frameWidth="530" frameHeight="707" />
+	<SubTexture name="left0005" x="1236" y="2249" width="529" height="703" frameX="0" frameY="-3" frameWidth="530" frameHeight="707" />
+	<SubTexture name="left0006" x="2677" y="1535" width="529" height="705" frameX="0" frameY="-2" frameWidth="530" frameHeight="707" />
+	<SubTexture name="left0007" x="2677" y="1535" width="529" height="705" frameX="0" frameY="-2" frameWidth="530" frameHeight="707" />
+	<SubTexture name="left0008" x="2146" y="1535" width="529" height="706" frameX="-1" frameY="-1" frameWidth="530" frameHeight="707" />
+	<SubTexture name="left0009" x="2146" y="1535" width="529" height="706" frameX="-1" frameY="-1" frameWidth="530" frameHeight="707" />
+	<SubTexture name="left0010" x="1085" y="1535" width="529" height="707" frameX="-1" frameY="0" frameWidth="530" frameHeight="707" />
+	<SubTexture name="left0011" x="1085" y="1535" width="529" height="707" frameX="-1" frameY="0" frameWidth="530" frameHeight="707" />
+	<SubTexture name="left0012" x="1616" y="1535" width="529" height="707" frameX="-1" frameY="0" frameWidth="530" frameHeight="707" />
+	<SubTexture name="left0013" x="1616" y="1535" width="529" height="707" frameX="-1" frameY="0" frameWidth="530" frameHeight="707" />
+	<SubTexture name="leftMiss0000" x="2297" y="2249" width="529" height="696" frameX="-1" frameY="-6" frameWidth="530" frameHeight="707" />
+	<SubTexture name="leftMiss0001" x="3208" y="1535" width="530" height="704" />
+	<SubTexture name="leftMiss0002" x="3208" y="1535" width="530" height="704" />
+	<SubTexture name="leftMiss0003" x="0" y="2249" width="530" height="704" />
+	<SubTexture name="leftMiss0004" x="0" y="2249" width="530" height="704" />
+	<SubTexture name="leftMiss0005" x="0" y="2249" width="530" height="704" />
+	<SubTexture name="leftMiss0006" x="0" y="2249" width="530" height="704" />
+	<SubTexture name="leftMiss0007" x="0" y="2249" width="530" height="704" />
+	<SubTexture name="leftMiss0008" x="0" y="2249" width="530" height="704" />
+	<SubTexture name="leftMiss0009" x="0" y="2249" width="530" height="704" />
+	<SubTexture name="leftMiss0010" x="0" y="2249" width="530" height="704" />
+	<SubTexture name="leftMiss0011" x="0" y="2249" width="530" height="704" />
+	<SubTexture name="leftMiss0012" x="0" y="2249" width="530" height="704" />
+	<SubTexture name="leftMiss0013" x="0" y="2249" width="530" height="704" />
+	<SubTexture name="right0000" x="532" y="2249" width="349" height="704" frameX="-16" frameY="-10" frameWidth="365" frameHeight="715" />
+	<SubTexture name="right0001" x="532" y="2249" width="349" height="704" frameX="-16" frameY="-10" frameWidth="365" frameHeight="715" />
+	<SubTexture name="right0002" x="883" y="2249" width="351" height="704" frameX="-14" frameY="-10" frameWidth="365" frameHeight="715" />
+	<SubTexture name="right0003" x="883" y="2249" width="351" height="704" frameX="-14" frameY="-10" frameWidth="365" frameHeight="715" />
+	<SubTexture name="right0004" x="724" y="1535" width="359" height="710" frameX="-5" frameY="-4" frameWidth="365" frameHeight="715" />
+	<SubTexture name="right0005" x="724" y="1535" width="359" height="710" frameX="-5" frameY="-4" frameWidth="365" frameHeight="715" />
+	<SubTexture name="right0006" x="3443" y="785" width="363" height="713" frameX="-2" frameY="-2" frameWidth="365" frameHeight="715" />
+	<SubTexture name="right0007" x="3443" y="785" width="363" height="713" frameX="-2" frameY="-2" frameWidth="365" frameHeight="715" />
+	<SubTexture name="right0008" x="3078" y="785" width="363" height="714" frameX="-1" frameY="-1" frameWidth="365" frameHeight="715" />
+	<SubTexture name="right0009" x="3078" y="785" width="363" height="714" frameX="-1" frameY="-1" frameWidth="365" frameHeight="715" />
+	<SubTexture name="right0010" x="2347" y="785" width="363" height="715" frameX="-1" frameY="0" frameWidth="365" frameHeight="715" />
+	<SubTexture name="right0011" x="2347" y="785" width="363" height="715" frameX="-1" frameY="0" frameWidth="365" frameHeight="715" />
+	<SubTexture name="right0012" x="2712" y="785" width="364" height="715" frameX="0" frameY="0" frameWidth="365" frameHeight="715" />
+	<SubTexture name="right0013" x="2712" y="785" width="364" height="715" frameX="0" frameY="0" frameWidth="365" frameHeight="715" />
+	<SubTexture name="rightMiss0000" x="532" y="2249" width="349" height="704" frameX="-12" frameY="-5" frameWidth="365" frameHeight="715" />
+	<SubTexture name="rightMiss0001" x="0" y="1535" width="359" height="712" frameX="-3" frameY="0" frameWidth="362" frameHeight="712" />
+	<SubTexture name="rightMiss0002" x="0" y="1535" width="359" height="712" frameX="-3" frameY="0" frameWidth="362" frameHeight="712" />
+	<SubTexture name="rightMiss0003" x="361" y="1535" width="362" height="712" />
+	<SubTexture name="rightMiss0004" x="361" y="1535" width="362" height="712" />
+	<SubTexture name="rightMiss0005" x="361" y="1535" width="362" height="712" />
+	<SubTexture name="rightMiss0006" x="361" y="1535" width="362" height="712" />
+	<SubTexture name="rightMiss0007" x="361" y="1535" width="362" height="712" />
+	<SubTexture name="rightMiss0008" x="361" y="1535" width="362" height="712" />
+	<SubTexture name="rightMiss0009" x="361" y="1535" width="362" height="712" />
+	<SubTexture name="rightMiss0010" x="361" y="1535" width="362" height="712" />
+	<SubTexture name="rightMiss0011" x="361" y="1535" width="362" height="712" />
+	<SubTexture name="rightMiss0012" x="361" y="1535" width="362" height="712" />
+	<SubTexture name="rightMiss0013" x="361" y="1535" width="362" height="712" />
+	<SubTexture name="up0000" x="811" y="0" width="409" height="782" frameX="-2" frameY="-1" frameWidth="411" frameHeight="783" />
+	<SubTexture name="up0001" x="811" y="0" width="409" height="782" frameX="-2" frameY="-1" frameWidth="411" frameHeight="783" />
+	<SubTexture name="up0002" x="2856" y="0" width="411" height="781" frameX="0" frameY="-3" frameWidth="411" frameHeight="783" />
+	<SubTexture name="up0003" x="2856" y="0" width="411" height="781" frameX="0" frameY="-3" frameWidth="411" frameHeight="783" />
+	<SubTexture name="up0004" x="2040" y="0" width="407" height="781" frameX="-4" frameY="-2" frameWidth="411" frameHeight="783" />
+	<SubTexture name="up0005" x="2040" y="0" width="407" height="781" frameX="-4" frameY="-2" frameWidth="411" frameHeight="783" />
+	<SubTexture name="up0006" x="2448" y="0" width="406" height="781" frameX="-5" frameY="-2" frameWidth="411" frameHeight="783" />
+	<SubTexture name="up0007" x="2448" y="0" width="406" height="781" frameX="-5" frameY="-2" frameWidth="411" frameHeight="783" />
+	<SubTexture name="up0008" x="1222" y="0" width="405" height="782" frameX="-6" frameY="-1" frameWidth="411" frameHeight="783" />
+	<SubTexture name="up0009" x="1222" y="0" width="405" height="782" frameX="-6" frameY="-1" frameWidth="411" frameHeight="783" />
+	<SubTexture name="up0010" x="0" y="0" width="404" height="783" frameX="-7" frameY="0" frameWidth="411" frameHeight="783" />
+	<SubTexture name="up0011" x="0" y="0" width="404" height="783" frameX="-7" frameY="0" frameWidth="411" frameHeight="783" />
+	<SubTexture name="up0012" x="406" y="0" width="403" height="783" frameX="-8" frameY="0" frameWidth="411" frameHeight="783" />
+	<SubTexture name="up0013" x="406" y="0" width="403" height="783" frameX="-8" frameY="0" frameWidth="411" frameHeight="783" />
+	<SubTexture name="upMiss0000" x="1629" y="0" width="409" height="782" frameX="0" frameY="-5" frameWidth="409" frameHeight="787" />
+	<SubTexture name="upMiss0001" x="3269" y="0" width="405" height="755" frameX="-3" frameY="0" frameWidth="409" frameHeight="787" />
+	<SubTexture name="upMiss0002" x="3269" y="0" width="405" height="755" frameX="-3" frameY="0" frameWidth="409" frameHeight="787" />
+	<SubTexture name="upMiss0003" x="3675" y="0" width="405" height="749" frameX="-3" frameY="-5" frameWidth="409" frameHeight="787" />
+	<SubTexture name="upMiss0004" x="3675" y="0" width="405" height="749" frameX="-3" frameY="-5" frameWidth="409" frameHeight="787" />
+	<SubTexture name="upMiss0005" x="3675" y="0" width="405" height="749" frameX="-3" frameY="-5" frameWidth="409" frameHeight="787" />
+	<SubTexture name="upMiss0006" x="3675" y="0" width="405" height="749" frameX="-3" frameY="-5" frameWidth="409" frameHeight="787" />
+	<SubTexture name="upMiss0007" x="3675" y="0" width="405" height="749" frameX="-3" frameY="-5" frameWidth="409" frameHeight="787" />
+	<SubTexture name="upMiss0008" x="3675" y="0" width="405" height="749" frameX="-3" frameY="-5" frameWidth="409" frameHeight="787" />
+	<SubTexture name="upMiss0009" x="3675" y="0" width="405" height="749" frameX="-3" frameY="-5" frameWidth="409" frameHeight="787" />
+	<SubTexture name="upMiss0010" x="3675" y="0" width="405" height="749" frameX="-3" frameY="-5" frameWidth="409" frameHeight="787" />
+	<SubTexture name="upMiss0011" x="3675" y="0" width="405" height="749" frameX="-3" frameY="-5" frameWidth="409" frameHeight="787" />
+	<SubTexture name="upMiss0012" x="3675" y="0" width="405" height="749" frameX="-3" frameY="-5" frameWidth="409" frameHeight="787" />
+	<SubTexture name="upMiss0013" x="3675" y="0" width="405" height="749" frameX="-3" frameY="-5" frameWidth="409" frameHeight="787" />
+</TextureAtlas>

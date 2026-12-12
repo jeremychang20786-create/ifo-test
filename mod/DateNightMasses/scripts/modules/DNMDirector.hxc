@@ -1,0 +1,781 @@
+import flixel.FlxG;
+import flixel.FlxSprite;
+import flixel.FlxCamera;
+import flixel.text.FlxText;
+import flixel.addons.text.FlxTypeText;
+import flixel.tweens.FlxTween;
+import flixel.tweens.FlxEase;
+import funkin.Conductor;
+import funkin.Paths;
+import funkin.Highscore;
+import funkin.modding.module.Module;
+import funkin.play.PlayState;
+import funkin.play.PlayStatePlaylist;
+import funkin.play.GameOverSubState;
+import funkin.play.cutscene.VideoCutscene;
+import funkin.play.cutscene.CutsceneType;
+import Std;
+import StringTools;
+import Math;
+import Reflect;
+import openfl.utils.Assets;
+import funkin.modding.module.ModuleHandler;
+
+/**
+ * Date-Night Masses - the parts the Psych Engine build (DNM.exe) had in PlayState.hx, DialogueBox.hx and the song scripts:
+ *  - the camera: DNM never follows the singers, it stays on one spot per song (gf's midpoint, moved by the song's script.lua).
+ *    On screens wider than 16:9 the view zooms in just enough that the background art still fills the screen.
+ *  - the stages' random extras (who sits on the church benches, the pog chair / rataver cameo)
+ *  - Story Mode: the voice-acted dialogue before and after Matins, Serafim and Harmony, the prologue / week cutscenes,
+ *    the credits after Harmony and the Archvente ending picture
+ *  - each song's game over sound, Harmony's ending (the arrows and icons form a heart)
+ */
+class DNMDirector extends Module
+{
+  var VIEWS:Array<Dynamic> = null;
+  var DIALOGUE:Array<Dynamic> = null;
+  var view:Dynamic = null;
+  var on:Bool = false;
+  var sid:String = '';
+  var song:String = '';
+  var lastPs:Dynamic = null;
+  var introStep:Int = 0;
+  var outroDone:Bool = false;
+  var endVideo:Bool = false;
+
+  // dialogue
+  var dlg:Dynamic = null;
+  var dcam:FlxCamera = null;
+  var dObjs:Array<Dynamic> = null;
+  var dBlack:FlxSprite = null;
+  var dBack:FlxSprite = null;
+  var dDim:FlxSprite = null;
+  var dLeft:FlxSprite = null;
+  var dRight:FlxSprite = null;
+  var dBox:FlxSprite = null;
+  var dText:FlxTypeText = null;
+  var dSkip:FlxText = null;
+  var dLines:Array<Dynamic> = null;
+  var dIdx:Int = 0;
+  var dMusic:Dynamic = null;
+  var dVoice:Dynamic = null;
+  var dEnding:Bool = false;
+  var dDone:Dynamic = null;
+  var dWait:Float = 0;
+  var dFade:Float = -1;
+  var dFadeAll:Bool = false;
+  var dFadeTick:Float = 0;
+  var dStarted:Bool = false;
+  var dGuard:Float = 0;
+  // set when the DNMAutoTest helper mod is loaded (GitHub test runs): dialogue and the ending advance by themselves
+  var autoTest:Int = -1;
+  var autoT:Float = 0;
+
+  // archvente ending picture
+  var endPic:FlxSprite = null;
+  var endCam:FlxCamera = null;
+  var endWait:Float = 0;
+
+  // harmony ending
+  var hp:Int = 0;
+  var colX:Array<Float> = null;
+  var holdX:Array<Float> = null;
+  var baseSX:Array<Float> = null;
+  var baseSY:Array<Float> = null;
+  var formation:Bool = false;
+
+  public function new()
+  {
+    super('DNMDirector', 5);
+  }
+
+  function ps() { return PlayState.instance; }
+
+  function isAuto():Bool
+  {
+    if (autoTest < 0)
+    {
+      autoTest = 0;
+      try { if (ModuleHandler.getModule('DNMAutoTest') != null) autoTest = 1; } catch (e:Dynamic) {}
+    }
+    return autoTest == 1;
+  }
+
+  function tlog(msg:String)
+  {
+    if (isAuto()) trace('DNMTEST ' + msg);
+  }
+  function st() { return ps() != null ? ps().currentStage : null; }
+  function OFF():Float { return (FlxG.width - 1280) / 2; }
+  function OFFY():Float { return (FlxG.height - 720) / 2; }
+
+  function initData()
+  {
+    VIEWS = [
+      ['dnm-matins', 'matins', 0.8, 751.5, 454.0, 'bg', '-dnm-ruv-dies-1', [['cameo', [['pogchair', 1], ['rataver', 4]]]]],
+      ['dnm-serafim', 'serafim', 0.313, 681.5, 184.0, 'bg', '-dnm-ruv-dies-2', []],
+      ['dnm-harmony', 'harmony', 0.635, 451.5, 384, 'bg', '-dnm-ruv-dies-3', []],
+      ['dnm-coolmatins', 'coolmatins', 0.8, 751.5, 454.0, 'bg', '-dnm-sticky-dies', [['cameo', [['pogchair', 1], ['rataver', 4]]]]],
+      ['dnm-archvente', 'archvente', 0.4, 751.5, 454.0, '', '-dnm-sticky-dies', []],
+      ['dnm-dominance', 'dominance', 0.8, 751.5, 454.0, 'bg', '-dnm-sticky-dies', [['cameo', [['pogchair', 1], ['rataver', 4]]]]],
+      ['dnm-vibe-check', 'vibe-check', 0.4, 751.5, -6.0, '', '-dnm-sticky-dies', []],
+      ['dnm-clandestine-ditty', 'clandestine-ditty', 0.61, 596.5, 254.0, 'bg', '-dnm-ruv-dies-4', [['backLeft', [['backLeft1', 1], ['backLeft2', 1], ['backLeft3', 1]]], ['backRight', [['backRight1', 1], ['backRight2', 1], ['backRight3', 1]]], ['middleLeft', [['middleLeft1', 1], ['middleLeft2', 1], ['middleLeft3', 1]]], ['middleRight', [['middleRight1', 1], ['middleRight2', 1], ['middleRight3', 1]]], ['frontLeft', [['frontLeft1', 1], ['frontLeft2', 1], ['frontLeft3', 1]]], ['frontRight', [['frontRight1', 1], ['frontRight2', 1], ['frontRight3', 1], ['frontRight4', 1]]]]],
+      ['dnm-together', 'together', 0.61, 596.5, 254.0, 'bg', '-dnm-ruv-dies-4', [['backLeft', [['backLeft1', 1], ['backLeft2', 1], ['backLeft3', 1]]], ['backRight', [['backRight1', 1], ['backRight2', 1], ['backRight3', 1]]], ['middleLeft', [['middleLeft1', 1], ['middleLeft2', 1], ['middleLeft3', 1]]], ['middleRight', [['middleRight1', 1], ['middleRight2', 1], ['middleRight3', 1]]], ['frontLeft', [['frontLeft1', 1], ['frontLeft2', 1], ['frontLeft3', 1]]], ['frontRight', [['frontRight1', 1], ['frontRight2', 1], ['frontRight3', 1], ['frontRight4', 1]]]]],
+      ['dnm-rosebass', 'rosebass', 0.61, 596.5, 254.0, 'bg', '-dnm-ruv-dies-4', [['backLeft', [['backLeft1', 1], ['backLeft2', 1], ['backLeft3', 1]]], ['backRight', [['backRight1', 1], ['backRight2', 1], ['backRight3', 1]]], ['middleLeft', [['middleLeft1', 1], ['middleLeft2', 1], ['middleLeft3', 1]]], ['middleRight', [['middleRight1', 1], ['middleRight2', 1], ['middleRight3', 1]]], ['frontLeft', [['frontLeft1', 1], ['frontLeft2', 1], ['frontLeft3', 1]]], ['frontRight', [['frontRight1', 1], ['frontRight2', 1], ['frontRight3', 1], ['frontRight4', 1]]]]]
+    ];
+    DIALOGUE = [
+      ['matins:in', 'backdrop1', 0.8, 'morning', [['ruvNeutral', "So you have nothing you're doing tonight?", 'ruvvoice1'], ['sarvCheerful', "Nope!", 'sarvvoice1'], ['sarvCheerful', "Not a thing!", 'sarvvoice2'], ['sarvCheerful', "Why, what were your plans for the day?", 'sarvvoice3'], ['ruvNerv', "Well, I thought we could maybe spend time together tonight.", 'ruvvoice2'], ['ruvNerv', "Just the two of us.", 'ruvvoice3'], ['ruvNerv', "It's been a while.", 'ruvvoice4'], ['sarvConfused', "...", 'sarvvoice4'], ['ruvNerv', "We don't have to.", 'ruvvoice5'], ['ruvNerv', "I just thought we could maybe spend the evening together in the garden.", 'ruvvoice6'], ['ruvNerv', "Have dinner out there, like a picnic.", 'ruvvoice7']]],
+      ['matins:out', 'backdrop2', 0.9, 'morning', [['sarvCheerful', "Okay, you convinced me !", 'sarvvoice5'], ['sarvCheerful', "We can spend the day together.", 'sarvvoice6'], ['ruvNeutral', "Sounds good.", 'ruvvoice8'], ['ruvNeutral', "Want to start in the garden?", 'ruvvoice9'], ['sarvCheerful', "Sounds like a plan!", 'sarvvoice7']]],
+      ['serafim:in', 'backdrop3', 0.8, 'work', [['sarvCheerful', "This was a great idea!", 'sarvvoice8'], ['sarvCheerful', "I've been meaning to re-pot these peonies for weeks!", 'sarvvoice9'], ['ruvNeutral', "Well i know you like being out here.", 'ruvvoice10'], ['ruvNeutral', "It's the best way to spend time with you.", 'ruvvoice11'], ['sarvDelighted', "Well, i'm glad we did this. I really am.", 'sarvvoice10'], ['sarvDelighted', "All i ever wanted was to spend time with you", 'sarvvoice11']]],
+      ['serafim:out', 'backdrop4', 0.8, 'work', [['sarvDelighted', "That was so fun.", 'sarvvoice12'], ['sarvDelighted', "I'm really excited for dinner with you tonight!", 'sarvvoice13'], ['ruvContent', "All i want is to show you a good time, it's my job to make sure you're happy.", 'ruvvoice12']]],
+      ['harmony:in', 'backdrop5', 0.8, 'evening', [['ruvDateNerv', "Hey sarv?", 'ruvvoice13'], ['sarvDateConfused', "hmm? What is it?", 'sarvvoice14'], ['ruvDateNeutral', "I-I wanted to say something to you...", 'ruvvoice14'], ['ruvDateNeutral', "I...", 'ruvvoice15'], ['ruvDateNerv', "...Really like spending time with you.", 'ruvvoice16'], ['sarvDateCheerful', "Well, I really like you.", 'sarvvoice15']]],
+      ['harmony:out', 'backdrop6', 0.8, 'evening', [['ruvDateNerv', "I don't know why i didn't say anything earlier.", 'ruvvoice17'], ['sarvDateConfused', "You silly man!", 'sarvvoice16'], ['sarvDateConfused', "I was waiting for years for you to pluck up the courage to tell me how you felt.", 'sarvvoice17'], ['ruvDateNeutral', "Well I feel stupid.", 'ruvisstupidconfirmed']]]
+    ];
+  }
+
+  // ------------------------------------------------------------------ setup
+  public override function onCountdownStart(event)
+  {
+    super.onCountdownStart(event);
+    if (ps() == null || ps().currentSong == null) return;
+    sid = ps().currentSong.id;
+    on = StringTools.startsWith(sid, 'dnm-');
+    if (!on) return;
+    if (VIEWS == null) initData();
+    view = null;
+    for (v in VIEWS) if (v[0] == sid) view = v;
+    if (view == null) { on = false; return; }
+    song = view[1];
+    if (ps() != lastPs)
+    {
+      lastPs = ps();
+      introStep = 0;
+      outroDone = false;
+      endVideo = false;
+      hp = 0;
+      formation = false;
+      colX = null;
+      pickExtras();
+    }
+    fitView();
+    try
+    {
+      GameOverSubState.blueBallSuffix = view[6];
+      GameOverSubState.musicSuffix = '-dnm';
+    }
+    catch (e:Dynamic) { trace('DNMDirector gameover: ' + e); }
+
+    if (!PlayStatePlaylist.isStoryMode) return;
+    // Story Mode, once per song (not on retry): week cutscene, then the dialogue, then the countdown
+    if (introStep == 0)
+    {
+      introStep = 1;
+      var vid:String = '';
+      if (song == 'matins') vid = 'dnm-prologue';
+      else if (song == 'coolmatins') vid = 'dnm-coolmatins-cutscene';
+      else if (song == 'dominance') vid = 'dnm-dominance-cutscene';
+      else if (song == 'vibe-check') vid = 'dnm-vibe-check-cutscene';
+      if (vid != '' && playVideo(vid, false)) { event.cancel(); return; }
+    }
+    if (introStep == 1)
+    {
+      introStep = 2;
+      if (findDialogue(song + ':in') != null)
+      {
+        event.cancel();
+        startDialogue(song + ':in', function() { ps().startCountdown(); });
+        return;
+      }
+    }
+  }
+
+  function playVideo(name:String, ending:Bool):Bool
+  {
+    try
+    {
+      var path = Paths.videos(name);
+      if (!Assets.exists(path)) return false;
+      VideoCutscene.play(path, ending ? CutsceneType.ENDING : CutsceneType.STARTING);
+      tlog('VIDEO ' + name);
+      return true;
+    }
+    catch (e:Dynamic) { trace('DNMDirector video: ' + e); }
+    return false;
+  }
+
+  // the church benches get random people, the kitchen chair is a pog chair one time in five
+  function pickExtras()
+  {
+    try
+    {
+      var groups:Array<Dynamic> = view[7];
+      for (g in groups)
+      {
+        var opts:Array<Dynamic> = g[1];
+        var total:Int = 0;
+        for (o in opts) total += o[1];
+        var r:Int = FlxG.random.int(0, total - 1);
+        var pick:String = opts[0][0];
+        for (o in opts) { if (r < o[1]) { pick = o[0]; break; } r -= o[1]; }
+        for (o in opts)
+        {
+          var p = st().getNamedProp(o[0]);
+          if (p != null) p.visible = o[0] == pick;
+        }
+      }
+    }
+    catch (e:Dynamic) { trace('DNMDirector extras: ' + e); }
+  }
+
+  // DNM's fixed camera spot and zoom; on a wide phone the zoom goes up just enough for the background to fill the screen
+  // (the background scrolls at 0.9, so the camera spot is kept where the art still covers the edges)
+  function fitView()
+  {
+    try
+    {
+      var d:Dynamic = Reflect.field(st(), '_data');
+      var z:Float = view[2];
+      var cx:Float = view[3];
+      var cy:Float = view[4];
+      var bg = view[5] != '' ? st().getNamedProp(view[5]) : null;
+      if (bg != null)
+      {
+        var W:Float = FlxG.width;
+        var H:Float = FlxG.height;
+        var sf:Float = bg.scrollFactor.x;
+        var L:Float = bg.x;
+        var R:Float = bg.x + bg.width;
+        var T:Float = bg.y;
+        var B:Float = bg.y + bg.height;
+        z = Math.max(z, Math.max(W / (R - L) * 1.002, H / (B - T) * 1.002));
+        var u:Float = (cx - W / 2) * sf + W / 2;
+        u = Math.min(Math.max(u, L + W / (2 * z)), R - W / (2 * z));
+        cx = (u - W / 2) / sf + W / 2;
+        var v:Float = (cy - H / 2) * sf + H / 2;
+        v = Math.min(Math.max(v, T + H / (2 * z)), B - H / (2 * z));
+        cy = (v - H / 2) / sf + H / 2;
+      }
+      if (d != null) Reflect.setField(d, 'cameraZoom', z);
+      ps().resetCameraZoom();
+      ps().cameraFollowPoint.setPosition(cx, cy);
+      ps().resetCamera(false, true, true);
+      tlog('VIEW ' + sid + ' width=' + FlxG.width + ' zoom=' + z + ' cam=' + cx + ',' + cy);
+    }
+    catch (e:Dynamic) { trace('DNMDirector fitView: ' + e); }
+  }
+
+  public override function onSongEvent(event)
+  {
+    super.onSongEvent(event);
+    if (!on || view == null) return;
+    try
+    {
+      if (event.eventData.eventKind == 'FocusCamera')
+      {
+        event.cancel();
+        fitView();
+      }
+    }
+    catch (e:Dynamic) {}
+  }
+
+  public override function onGameOver(event)
+  {
+    super.onGameOver(event);
+    if (!on || view == null) return;
+    try
+    {
+      GameOverSubState.blueBallSuffix = view[6];
+      GameOverSubState.musicSuffix = '-dnm';
+    }
+    catch (e:Dynamic) {}
+    formation = false;
+  }
+
+  public override function onSongRetry(event)
+  {
+    super.onSongRetry(event);
+    if (!on) return;
+    hp = 0;
+    formation = false;
+    colX = null;
+    restoreHarmony();
+  }
+
+  // ------------------------------------------------------------------ song end
+  public override function onSongEnd(event)
+  {
+    super.onSongEnd(event);
+    if (!on || view == null || !PlayStatePlaylist.isStoryMode) return;
+    if (endVideo) return;
+    if (!outroDone)
+    {
+      outroDone = true;
+      if (findDialogue(song + ':out') != null)
+      {
+        event.cancel();
+        ps().isInCutscene = true;
+        startDialogue(song + ':out', function() { afterOutro(); });
+        return;
+      }
+      if (song == 'archvente')
+      {
+        event.cancel();
+        showEnding();
+        return;
+      }
+    }
+  }
+
+  function afterOutro()
+  {
+    // Harmony is the end of the date: the credits roll, then back to the menu
+    if (song == 'harmony')
+    {
+      endVideo = true;
+      if (playVideo('dnm-credits', true)) return;
+    }
+    ps().endSong(true);
+  }
+
+  // ArchEndingState: the good ending if you got through Archvente without a miss
+  function showEnding()
+  {
+    try
+    {
+      ps().isInCutscene = true;
+      var miss:Int = 0;
+      try { miss = Reflect.field(Highscore.tallies, 'missed'); } catch (e:Dynamic) {}
+      endCam = new FlxCamera();
+      endCam.bgColor = 0xFF000000;
+      FlxG.cameras.add(endCam, false);
+      endPic = new FlxSprite(0, 0).loadGraphic(Paths.image('dnm/' + (miss == 0 ? 'good_ending' : 'bad_ending'), 'shared'));
+      var k:Float = Math.min(FlxG.width / endPic.frameWidth, FlxG.height / endPic.frameHeight);
+      endPic.scale.set(k, k);
+      endPic.updateHitbox();
+      endPic.setPosition((FlxG.width - endPic.width) / 2, (FlxG.height - endPic.height) / 2);
+      endPic.scrollFactor.set(0, 0);
+      endPic.cameras = [endCam];
+      ps().add(endPic);
+      endWait = 0.5;
+      tlog('ENDING ' + (miss == 0 ? 'good' : 'bad'));
+    }
+    catch (e:Dynamic)
+    {
+      trace('DNMDirector ending: ' + e);
+      endVideo = true;
+      ps().endSong(true);
+    }
+  }
+
+  function updateEnding(dt:Float)
+  {
+    if (endPic == null) return;
+    endWait -= dt;
+    if (endWait > 0) return;
+    if (anyTap() || keyJP('ENTER') || keyJP('SPACE') || keyJP('ESCAPE') || (isAuto() && endWait < -2))
+    {
+      tlog('ENDING-CLOSED');
+      ps().remove(endPic);
+      endPic.destroy();
+      endPic = null;
+      FlxG.cameras.remove(endCam, true);
+      endCam = null;
+      endVideo = true;
+      ps().endSong(true);
+    }
+  }
+
+  // ------------------------------------------------------------------ dialogue (DialogueBox.hx)
+  function findDialogue(id:String):Dynamic
+  {
+    if (DIALOGUE == null) initData();
+    for (d in DIALOGUE) if (d[0] == id) return d;
+    return null;
+  }
+
+  function dAdd(o:Dynamic)
+  {
+    o.cameras = [dcam];
+    o.scrollFactor.set(0, 0);
+    ps().add(o);
+    dObjs.push(o);
+    return o;
+  }
+
+  function startDialogue(id:String, done:Dynamic)
+  {
+    dlg = findDialogue(id);
+    dDone = done;
+    tlog('DIALOGUE ' + id);
+    try
+    {
+      ps().isInCutscene = true;
+      dObjs = [];
+      dcam = new FlxCamera();
+      dcam.bgColor = 0x00000000;
+      FlxG.cameras.add(dcam, false);
+      var X:Float = OFF();
+      var Y:Float = OFFY();
+      dBlack = new FlxSprite(0, 0).makeGraphic(FlxG.width + 4, FlxG.height + 4, 0xFF000000);
+      dBlack.setPosition(-2, -2);
+      dAdd(dBlack);
+      // the scene behind (Cutscene Animatics), scaled as DNM does but never smaller than the screen
+      dBack = new FlxSprite(0, 0).loadGraphic(Paths.image('dnm/dialogue/' + dlg[1], 'shared'));
+      var s:Float = Math.max(dlg[2], Math.max(FlxG.width / dBack.frameWidth, FlxG.height / dBack.frameHeight));
+      dBack.scale.set(s, s);
+      dBack.updateHitbox();
+      dBack.setPosition((FlxG.width - dBack.width) / 2, (FlxG.height - dBack.height) / 2);
+      dAdd(dBack);
+      dDim = new FlxSprite(0, 0).makeGraphic(FlxG.width + 4, FlxG.height + 4, 0xFF000000);
+      dDim.setPosition(-2, -2);
+      dDim.alpha = 0.3;
+      dAdd(dDim);
+      dLeft = new FlxSprite(200 + X, 150 + Y);
+      dLeft.frames = Paths.getSparrowAtlas('dnm/dialogue/sarvPortrait', 'shared');
+      for (a in [['sarvCheerful', 'sarv Cheerful0'], ['sarvConfused', 'sarv Confused0'], ['sarvDelighted', 'sarv Delighted0'],
+                 ['sarvDateCheerful', 'sarv DateCheerful'], ['sarvDateConfused', 'sarv DateConfuse'], ['sarvDateDelighted', 'sarv DateDelighted'], ['sorv', 'sarv Ronv']])
+        dLeft.animation.addByPrefix(a[0], a[1], 24, false);
+      dLeft.visible = false;
+      dAdd(dLeft);
+      dRight = new FlxSprite(800 + X, 130 + Y);
+      dRight.frames = Paths.getSparrowAtlas('dnm/dialogue/ruvPortrait', 'shared');
+      for (a in [['ruvContent', 'ruv Content0'], ['ruvNerv', 'ruv Nerv0'], ['ruvNeutral', 'ruv Neutral0'],
+                 ['ruvDateContent', 'ruv DateContent'], ['ruvDateNerv', 'ruv DateNerv'], ['ruvDateNeutral', 'ruv DateNeutral'], ['ronv', 'ruv Ronv']])
+        dRight.animation.addByPrefix(a[0], a[1], 24, false);
+      dRight.visible = false;
+      dAdd(dRight);
+      dBox = new FlxSprite(20 + X, 340 + Y);
+      dBox.frames = Paths.getSparrowAtlas('dnm/dialogue/TEXTBOX', 'shared');
+      dBox.animation.addByPrefix('ruv', 'TEXTBOX RuvNormal', 24, false);
+      dBox.animation.addByPrefix('sarv', 'TEXTBOX SarvText', 24, false);
+      dBox.animation.addByPrefix('other', 'TEXTBOX RuvQuiet', 24, false);
+      dBox.visible = false;
+      dAdd(dBox);
+      dText = new FlxTypeText(240 + X, 430 + Y, 768, '', 32);
+      dText.setFormat(Paths.font('dnm-unifont.ttf'), 42, 0xFF000000, 'left');
+      dAdd(dText);
+      dSkip = new FlxText(10, 10, 400, 'tap here to skip', 20);
+      dSkip.setFormat(Paths.font('dnm-unifont.ttf'), 20, 0xFF000000, 'left');
+      dAdd(dSkip);
+    }
+    catch (e:Dynamic)
+    {
+      trace('DNMDirector dialogue: ' + e);
+      closeDialogue();
+      return;
+    }
+    // the scene's music fades in
+    try
+    {
+      dMusic = FlxG.sound.load(Paths.music('dnm/' + dlg[3]), 0, true);
+      dMusic.play();
+      dMusic.fadeIn(1, 0, 0.8);
+    }
+    catch (e:Dynamic) { dMusic = null; }
+    dLines = dlg[4];
+    dIdx = 0;
+    dEnding = false;
+    dFade = -1;
+    dStarted = false;
+    dWait = 0.05;
+  }
+
+  function showLine()
+  {
+    var l:Array<Dynamic> = dLines[dIdx];
+    tlog('LINE ' + dlg[0] + ' ' + dIdx + ' ' + l[0] + ' voice=' + l[2]);
+    var who:String = l[0];
+    try { dText.resetText(l[1]); dText.start(0.04, true); } catch (e:Dynamic) { dText.text = l[1]; }
+    dLeft.visible = true;
+    dRight.visible = true;
+    if (StringTools.startsWith(who, 'ruv'))
+    {
+      dRight.animation.play(FlxG.random.int(0, 99) < 1 ? 'ronv' : who);
+      dBox.animation.play('ruv');
+      dBox.scale.set(0.95, 0.95);
+      dBox.updateHitbox();
+      dBox.setPosition(20 + OFF(), 340 + OFFY());
+      dLeft.alpha = 0.5;
+      dRight.alpha = 1;
+    }
+    else
+    {
+      dLeft.animation.play(FlxG.random.int(0, 99) < 1 ? 'sorv' : who);
+      dBox.animation.play('sarv');
+      dBox.scale.set(0.9, 0.9);
+      dBox.updateHitbox();
+      dBox.setPosition(20 + OFF(), 330 + OFFY());
+      dLeft.alpha = 1;
+      dRight.alpha = 0.5;
+    }
+    dBox.visible = true;
+    try
+    {
+      if (dVoice != null) dVoice.stop();
+      dVoice = null;
+      if (l[2] != '')
+      {
+        dVoice = FlxG.sound.load(Paths.sound('dnm/voices/' + l[2]), 1, false);
+        dVoice.play();
+      }
+    }
+    catch (e:Dynamic) { dVoice = null; }
+  }
+
+  function updateDialogue(dt:Float)
+  {
+    if (dlg == null) return;
+    if (dWait > 0) { dWait -= dt; if (dWait <= 0 && !dStarted) { dStarted = true; showLine(); dGuard = 0.4; } return; }
+    if (dFade >= 0)
+    {
+      // DialogueBox fades in five 0.2s steps, then finishes at 1.2s
+      dFade += dt;
+      dFadeTick += dt;
+      while (dFadeTick >= 0.2)
+      {
+        dFadeTick -= 0.2;
+        for (o in [dBox, dText]) o.alpha = Math.max(0, o.alpha - 0.2);
+        if (dFadeAll) for (o in [dBack, dDim, dBlack]) o.alpha = Math.max(0, o.alpha - 0.2);
+      }
+      if (dFade >= 1.2) closeDialogue();
+      return;
+    }
+    if (dGuard > 0) { dGuard -= dt; return; }
+    var skip:Bool = keyJP('ESCAPE') || keyJP('BACKSPACE') || tapped(dSkip);
+    if (skip && !dEnding)
+    {
+      dEnding = true;
+      dFadeAll = true;
+      if (dMusic != null) dMusic.fadeOut(1, 0);
+      if (dVoice != null) dVoice.fadeOut(1, 0);
+      dLeft.visible = false;
+      dRight.visible = false;
+      dFade = 0;
+      dFadeTick = 0;
+      return;
+    }
+    var autoNext:Bool = false;
+    if (isAuto()) { autoT += dt; if (autoT > 1.0) { autoT = 0; autoNext = true; } }
+    if (keyJP('ENTER') || keyJP('SPACE') || anyTap() || autoNext)
+    {
+      if (dVoice != null) dVoice.pause();
+      if (dIdx >= dLines.length - 1)
+      {
+        if (!dEnding)
+        {
+          dEnding = true;
+          dFadeAll = false;
+          if (dMusic != null) dMusic.fadeOut(2.2, 0);
+          dLeft.visible = false;
+          dRight.visible = false;
+          dFade = 0;
+          dFadeTick = 0;
+        }
+      }
+      else
+      {
+        dIdx++;
+        showLine();
+      }
+    }
+  }
+
+  function closeDialogue()
+  {
+    var done = dDone;
+    dDone = null;
+    dlg = null;
+    try
+    {
+      if (dObjs != null) for (o in dObjs) { ps().remove(o); o.destroy(); }
+      dObjs = null;
+      if (dMusic != null) dMusic.stop();
+      if (dVoice != null) dVoice.stop();
+      dMusic = null;
+      dVoice = null;
+      if (dcam != null) FlxG.cameras.remove(dcam, true);
+      dcam = null;
+    }
+    catch (e:Dynamic) { trace('DNMDirector close: ' + e); }
+    if (done != null) done();
+  }
+
+  // ------------------------------------------------------------------ input
+  function tapped(s:FlxSprite):Bool
+  {
+    if (s == null || dcam == null) return false;
+    try
+    {
+      for (t in FlxG.touches.justStarted())
+        if (s.overlapsPoint(t.getWorldPosition(dcam), false, dcam)) return true;
+    }
+    catch (e:Dynamic) {}
+    try
+    {
+      if (FlxG.mouse.justPressed && s.overlapsPoint(FlxG.mouse.getWorldPosition(dcam), false, dcam)) return true;
+    }
+    catch (e:Dynamic) {}
+    return false;
+  }
+
+  function keyJP(k:String):Bool
+  {
+    try { return FlxG.keys != null && Reflect.getProperty(FlxG.keys.justPressed, k) == true; } catch (e:Dynamic) {}
+    return false;
+  }
+
+  function anyTap():Bool
+  {
+    try { if (FlxG.touches.justStarted().length > 0) return true; } catch (e:Dynamic) {}
+    try { if (FlxG.mouse.justPressed) return true; } catch (e:Dynamic) {}
+    return false;
+  }
+
+  // ------------------------------------------------------------------ harmony's ending (data/harmony/script.lua)
+  function strum(i:Int):Dynamic
+  {
+    return i < 4 ? ps().opponentStrumline.getByIndex(i) : ps().playerStrumline.getByIndex(i - 4);
+  }
+
+  function restoreHarmony()
+  {
+    if (baseSX == null || ps() == null) return;
+    try
+    {
+      for (i in 0...8)
+      {
+        var s = strum(i);
+        FlxTween.cancelTweensOf(s);
+        s.x = baseSX[i]; s.y = baseSY[i]; s.angle = 0; s.alpha = 1;
+      }
+      for (o in [ps().iconP1, ps().iconP2])
+      {
+        FlxTween.cancelTweensOf(o);
+        o.autoUpdate = true; o.angle = 0; o.alpha = 1;
+      }
+      for (o in [ps().healthBar, ps().healthBarBG, ps().scoreText]) { FlxTween.cancelTweensOf(o); o.alpha = 1; }
+    }
+    catch (e:Dynamic) {}
+    baseSX = null;
+  }
+
+  function learnColumns()
+  {
+    // where each column's notes sit relative to their strum, learned while the strums are still in place
+    if (colX == null)
+    {
+      colX = [];
+      holdX = [];
+      for (i in 0...8) { colX.push(-99999.0); holdX.push(-99999.0); }
+    }
+    var lines = [ps().opponentStrumline, ps().playerStrumline];
+    for (li in 0...2)
+    {
+      var sl = lines[li];
+      for (n in sl.notes.members)
+        if (n != null && n.alive && n.y > -9000) { var i = n.direction % 4 + li * 4; colX[i] = n.x - strum(i).x; }
+      for (n in sl.holdNotes.members)
+        if (n != null && n.alive && n.y > -9000) { var i = n.noteDirection % 4 + li * 4; holdX[i] = n.x - strum(i).x; }
+    }
+  }
+
+  function followStrums()
+  {
+    var lines = [ps().opponentStrumline, ps().playerStrumline];
+    for (li in 0...2)
+    {
+      var sl = lines[li];
+      for (n in sl.notes.members)
+      {
+        if (n == null || !n.alive || n.y < -9000) continue;
+        var i = n.direction % 4 + li * 4; var s = strum(i);
+        if (colX[i] > -99990) n.x = s.x + colX[i];
+        n.y += s.y - baseSY[i];
+      }
+      for (n in sl.holdNotes.members)
+      {
+        if (n == null || !n.alive || n.y < -9000) continue;
+        var i = n.noteDirection % 4 + li * 4; var s = strum(i);
+        if (holdX[i] > -99990) n.x = s.x + holdX[i];
+        n.y += s.y - baseSY[i];
+      }
+    }
+  }
+
+  function harmonyStep(step:Int)
+  {
+    var X:Float = OFF();
+    if (hp == 0 && step >= 1840)
+    {
+      hp = 1;
+      for (o in [ps().iconP1, ps().iconP2, ps().healthBarBG, ps().healthBar, ps().scoreText]) if (o != null) FlxTween.tween(o, {alpha: 0}, 1.5);
+    }
+    if (hp == 1 && step >= 1855)
+    {
+      hp = 2;
+      tlog('HARMONY-FORMATION cols=' + colX);
+      baseSX = []; baseSY = [];
+      for (i in 0...8) { var s = strum(i); baseSX.push(s.x); baseSY.push(s.y); }
+      var to = [[360, 200, 0], [640, 160, 0], [500, 70, 0], [500, 350, 135], [760, 350, 225], [640, 460, 0], [760, 70, 0], [880, 200, 0]];
+      for (i in 0...8)
+      {
+        var s = strum(i);
+        FlxTween.tween(s, {x: to[i][0] + X, y: to[i][1] + OFFY(), angle: to[i][2]}, 2.0);
+      }
+      formation = true;
+      var p1 = ps().iconP1; var p2 = ps().iconP2;
+      p1.autoUpdate = false; p2.autoUpdate = false;
+      FlxTween.cancelTweensOf(p1); FlxTween.cancelTweensOf(p2);
+      p1.setPosition(780 + X, 250 + OFFY()); p2.setPosition(420 + X, 250 + OFFY());
+      FlxTween.tween(p1, {alpha: 1}, 1.0); FlxTween.tween(p2, {alpha: 1}, 1.0);
+      FlxTween.tween(p1, {x: 640 + X}, 2.0); FlxTween.tween(p2, {x: 560 + X}, 2.0);
+    }
+    if (hp == 2 && step >= 1885)
+    {
+      hp = 3;
+      for (o in [ps().iconP1, ps().iconP2]) { try { if (o.animation.getByName('winning') != null) o.animation.play('winning'); } catch (e:Dynamic) {} }
+    }
+    if (hp == 3 && step >= 1895)
+    {
+      hp = 4;
+      FlxTween.tween(ps().iconP1, {angle: -10}, 1.0); FlxTween.tween(ps().iconP2, {angle: 10}, 1.0);
+    }
+    if (hp == 4 && step >= 1915)
+    {
+      hp = 5;
+      for (i in 0...8) FlxTween.tween(strum(i), {alpha: 0}, 1.0);
+      FlxTween.tween(ps().iconP1, {alpha: 0}, 2.0); FlxTween.tween(ps().iconP2, {alpha: 0}, 2.0);
+    }
+  }
+
+  // ------------------------------------------------------------------ update
+  public override function onUpdate(event)
+  {
+    super.onUpdate(event);
+    if (!on || ps() == null) return;
+    var dt:Float = event.elapsed;
+    if (dlg != null) updateDialogue(dt);
+    if (endPic != null) updateEnding(dt);
+    if (song == 'harmony' && dlg == null && !ps().isInCutscene)
+    {
+      try
+      {
+        var step:Int = Conductor.instance.currentStep;
+        if (hp < 2 && step > 0 && step < 1855) learnColumns();
+        harmonyStep(step);
+        if (formation) followStrums();
+      }
+      catch (e:Dynamic) { trace('DNMDirector harmony: ' + e); formation = false; }
+    }
+  }
+
+  public override function onStateChangeBegin(event)
+  {
+    super.onStateChangeBegin(event);
+    if (dlg != null) { dDone = null; closeDialogue(); }
+    if (endPic != null) { try { FlxG.cameras.remove(endCam, true); } catch (e:Dynamic) {} endPic = null; endCam = null; }
+    lastPs = null;
+    on = false;
+  }
+}

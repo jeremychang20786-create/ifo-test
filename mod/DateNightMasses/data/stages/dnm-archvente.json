@@ -1,0 +1,84 @@
+{
+  "version": "1.0.1",
+  "name": "Date-Night Masses: archvente",
+  "cameraZoom": 0.4,
+  "props": [
+    {
+      "name": "pipi",
+      "assetPath": "stages/dnm/stages-void-pipi",
+      "position": [
+        410.0,
+        672.6
+      ],
+      "scale": [
+        0.3,
+        0.3
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 10,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "flipX": false
+    },
+    {
+      "name": "rataver",
+      "assetPath": "stages/dnm/stages-void-rataver",
+      "position": [
+        606.65,
+        592.1
+      ],
+      "scale": [
+        0.3,
+        0.3
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 11,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "flipX": false
+    }
+  ],
+  "characters": {
+    "bf": {
+      "zIndex": 300,
+      "position": [
+        820,
+        100
+      ],
+      "cameraOffsets": [
+        0,
+        0
+      ]
+    },
+    "dad": {
+      "zIndex": 200,
+      "position": [
+        0,
+        100
+      ],
+      "cameraOffsets": [
+        0,
+        0
+      ]
+    },
+    "gf": {
+      "zIndex": 100,
+      "position": [
+        400,
+        130
+      ],
+      "cameraOffsets": [
+        0,
+        0
+      ]
+    }
+  }
+}

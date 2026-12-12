@@ -1,0 +1,8 @@
+{
+  "title": "DNM Auto Test",
+  "description": "Plays every Date-Night Masses song on botplay, then the story weeks, and logs problems (test only).",
+  "contributors": [{"name": "test"}],
+  "api_version": "0.8.7",
+  "mod_version": "1.0.0",
+  "license": "Apache-2.0"
+}

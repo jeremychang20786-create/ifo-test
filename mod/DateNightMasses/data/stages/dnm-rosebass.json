@@ -1,0 +1,567 @@
+{
+  "version": "1.0.1",
+  "name": "Date-Night Masses: rosebass",
+  "cameraZoom": 0.61,
+  "props": [
+    {
+      "name": "bg",
+      "assetPath": "stages/dnm/stages-church-bg",
+      "position": [
+        -450.0,
+        -416.8
+      ],
+      "scale": [
+        0.7,
+        0.7
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 10,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "flipX": false
+    },
+    {
+      "name": "kuro",
+      "assetPath": "stages/dnm/stages-church-kuro",
+      "position": [
+        -428.3,
+        -264.9
+      ],
+      "scale": [
+        0.7,
+        0.7
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 11,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "flipX": false
+    },
+    {
+      "name": "geno",
+      "assetPath": "stages/dnm/stages-church-geno",
+      "position": [
+        1406.4,
+        -248.8
+      ],
+      "scale": [
+        0.7,
+        0.7
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 12,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "flipX": false
+    },
+    {
+      "name": "backBench",
+      "assetPath": "stages/dnm/stages-church-backbench",
+      "position": [
+        -450.0,
+        -35.3
+      ],
+      "scale": [
+        0.7,
+        0.7
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 13,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "flipX": false
+    },
+    {
+      "name": "backLeft1",
+      "assetPath": "stages/dnm/stages-church-backbench-backbenchleftchars1",
+      "position": [
+        -438.8,
+        -103.9
+      ],
+      "scale": [
+        0.7,
+        0.7
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 14,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "flipX": false
+    },
+    {
+      "name": "backLeft2",
+      "assetPath": "stages/dnm/stages-church-backbench-backbenchleftchars2",
+      "position": [
+        -443.7,
+        -150.1
+      ],
+      "scale": [
+        0.7,
+        0.7
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 15,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "flipX": false
+    },
+    {
+      "name": "backLeft3",
+      "assetPath": "stages/dnm/stages-church-backbench-backbenchleftchars3",
+      "position": [
+        -412.9,
+        -159.9
+      ],
+      "scale": [
+        0.7,
+        0.7
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 16,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "flipX": false
+    },
+    {
+      "name": "backRight1",
+      "assetPath": "stages/dnm/stages-church-backbench-backbenchrightchars1",
+      "position": [
+        1010.2,
+        -190.0
+      ],
+      "scale": [
+        0.7,
+        0.7
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 17,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "flipX": false
+    },
+    {
+      "name": "backRight2",
+      "assetPath": "stages/dnm/stages-church-backbench-backbenchrightchars2",
+      "position": [
+        1041.7,
+        -200.5
+      ],
+      "scale": [
+        0.7,
+        0.7
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 18,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "flipX": false
+    },
+    {
+      "name": "backRight3",
+      "assetPath": "stages/dnm/stages-church-backbench-backbenchrightchars3",
+      "position": [
+        1015.1,
+        -218.7
+      ],
+      "scale": [
+        0.7,
+        0.7
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 19,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "flipX": false
+    },
+    {
+      "name": "middleBench",
+      "assetPath": "stages/dnm/stages-church-middlebench",
+      "position": [
+        -450.0,
+        85.1
+      ],
+      "scale": [
+        0.7,
+        0.7
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 20,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "flipX": false
+    },
+    {
+      "name": "middleLeft1",
+      "assetPath": "stages/dnm/stages-church-middlebench-middlebenchleftchars1",
+      "position": [
+        -401.7,
+        -3.1
+      ],
+      "scale": [
+        0.7,
+        0.7
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 21,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "flipX": false
+    },
+    {
+      "name": "middleLeft2",
+      "assetPath": "stages/dnm/stages-church-middlebench-middlebenchleftchars2",
+      "position": [
+        -441.6,
+        -33.9
+      ],
+      "scale": [
+        0.7,
+        0.7
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 22,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "flipX": false
+    },
+    {
+      "name": "middleLeft3",
+      "assetPath": "stages/dnm/stages-church-middlebench-middlebenchleftchars3",
+      "position": [
+        -429.7,
+        -24.1
+      ],
+      "scale": [
+        0.7,
+        0.7
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 23,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "flipX": false
+    },
+    {
+      "name": "middleRight1",
+      "assetPath": "stages/dnm/stages-church-middlebench-middlebenchrightchars1",
+      "position": [
+        806.5,
+        -5.2
+      ],
+      "scale": [
+        0.7,
+        0.7
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 24,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "flipX": false
+    },
+    {
+      "name": "middleRight2",
+      "assetPath": "stages/dnm/stages-church-middlebench-middlebenchrightchars2",
+      "position": [
+        1013.7,
+        -50.0
+      ],
+      "scale": [
+        0.7,
+        0.7
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 25,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "flipX": false
+    },
+    {
+      "name": "middleRight3",
+      "assetPath": "stages/dnm/stages-church-middlebench-middlebenchrightchars3",
+      "position": [
+        888.4,
+        -115.1
+      ],
+      "scale": [
+        0.7,
+        0.7
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 26,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "flipX": false
+    },
+    {
+      "name": "frontBench",
+      "assetPath": "stages/dnm/stages-church-frontbench",
+      "position": [
+        -450.0,
+        241.2
+      ],
+      "scale": [
+        0.7,
+        0.7
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 27,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "flipX": false
+    },
+    {
+      "name": "frontLeft1",
+      "assetPath": "stages/dnm/stages-church-frontbench-frontbenchleftchars1",
+      "position": [
+        -450.0,
+        120.1
+      ],
+      "scale": [
+        0.7,
+        0.7
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 28,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "flipX": false
+    },
+    {
+      "name": "frontLeft2",
+      "assetPath": "stages/dnm/stages-church-frontbench-frontbenchleftchars2",
+      "position": [
+        -443.0,
+        79.5
+      ],
+      "scale": [
+        0.7,
+        0.7
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 29,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "flipX": false
+    },
+    {
+      "name": "frontLeft3",
+      "assetPath": "stages/dnm/stages-church-frontbench-frontbenchleftchars3",
+      "position": [
+        -408.0,
+        219.5
+      ],
+      "scale": [
+        0.7,
+        0.7
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 30,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "flipX": false
+    },
+    {
+      "name": "frontRight1",
+      "assetPath": "stages/dnm/stages-church-frontbench-frontbenchrightchars1",
+      "position": [
+        855.5,
+        42.4
+      ],
+      "scale": [
+        0.7,
+        0.7
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 31,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "flipX": false
+    },
+    {
+      "name": "frontRight2",
+      "assetPath": "stages/dnm/stages-church-frontbench-frontbenchrightchars2",
+      "position": [
+        863.9,
+        132.0
+      ],
+      "scale": [
+        0.7,
+        0.7
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 32,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "flipX": false
+    },
+    {
+      "name": "frontRight3",
+      "assetPath": "stages/dnm/stages-church-frontbench-frontbenchrightchars3",
+      "position": [
+        840.1,
+        196.4
+      ],
+      "scale": [
+        0.7,
+        0.7
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 33,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "flipX": false
+    },
+    {
+      "name": "frontRight4",
+      "assetPath": "stages/dnm/stages-church-frontbench-frontbenchrightchars4",
+      "position": [
+        858.3,
+        220.2
+      ],
+      "scale": [
+        0.7,
+        0.7
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 34,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "flipX": false
+    }
+  ],
+  "characters": {
+    "bf": {
+      "zIndex": 300,
+      "position": [
+        770,
+        100
+      ],
+      "cameraOffsets": [
+        0,
+        0
+      ]
+    },
+    "dad": {
+      "zIndex": 200,
+      "position": [
+        100,
+        100
+      ],
+      "cameraOffsets": [
+        0,
+        0
+      ]
+    },
+    "gf": {
+      "zIndex": 100,
+      "position": [
+        400,
+        130
+      ],
+      "cameraOffsets": [
+        0,
+        0
+      ]
+    }
+  }
+}

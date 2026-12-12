@@ -1,0 +1,79 @@
+<TextureAtlas imagePath="gardenRuv.png">
+	
+	
+	<SubTexture name="retry confirm0000" x="0" y="0" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry confirm0001" x="251" y="0" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry confirm0002" x="501" y="0" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry confirm0003" x="752" y="0" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry confirm0004" x="1002" y="0" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry confirm0005" x="1002" y="0" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry confirm0006" x="1002" y="0" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry confirm0007" x="1002" y="0" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+
+	<SubTexture name="retry heartbreak0000" x="2756" y="1702" width="294" height="848" frameX="-55" frameY="-2" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry heartbreak0001" x="2756" y="1702" width="294" height="848" frameX="-55" frameY="-2" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry heartbreak0002" x="1253" y="0" width="333" height="849" frameX="-16" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry heartbreak0003" x="1587" y="0" width="349" height="849" />
+	<SubTexture name="retry heartbreak0004" x="1937" y="0" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry heartbreak0005" x="1937" y="0" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry heartbreak0006" x="1937" y="0" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry heartbreak0007" x="1937" y="0" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry heartbreak0008" x="1937" y="0" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry heartbreak0009" x="1937" y="0" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry heartbreak0010" x="1937" y="0" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry heartbreak0011" x="1937" y="0" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry heartbreak0012" x="1937" y="0" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry heartbreak0013" x="1937" y="0" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry heartbreak0014" x="1937" y="0" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry heartbreak0015" x="1937" y="0" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry heartbreak0016" x="1937" y="0" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry heartbreak0017" x="1937" y="0" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry heartbreak0018" x="2188" y="0" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry heartbreak0019" x="2438" y="0" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry heartbreak0020" x="2689" y="0" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry heartbreak0021" x="0" y="851" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry heartbreak0022" x="251" y="851" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry heartbreak0023" x="501" y="851" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry heartbreak0024" x="752" y="851" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry heartbreak0025" x="1002" y="851" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry heartbreak0026" x="1253" y="851" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry heartbreak0027" x="1503" y="851" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry heartbreak0028" x="1754" y="851" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry heartbreak0029" x="2004" y="851" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry heartbreak0030" x="2004" y="851" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry heartbreak0031" x="2255" y="851" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry heartbreak0032" x="2505" y="851" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry heartbreak0033" x="2756" y="851" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry heartbreak0034" x="0" y="1702" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry heartbreak0035" x="251" y="1702" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry heartbreak0036" x="251" y="1702" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry heartbreak0037" x="251" y="1702" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry heartbreak0038" x="251" y="1702" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry heartbreak0039" x="251" y="1702" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+
+	<SubTexture name="retry pulse0000" x="501" y="1702" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry pulse0001" x="501" y="1702" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry pulse0002" x="501" y="1702" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry pulse0003" x="752" y="1702" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry pulse0004" x="752" y="1702" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry pulse0005" x="1002" y="1702" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry pulse0006" x="1253" y="1702" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry pulse0007" x="1503" y="1702" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry pulse0008" x="1754" y="1702" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry pulse0009" x="2004" y="1702" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry pulse0010" x="2004" y="1702" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry pulse0011" x="2255" y="1702" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry pulse0012" x="2505" y="1702" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry pulse0013" x="2505" y="1702" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry pulse0014" x="2505" y="1702" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry pulse0015" x="2505" y="1702" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry pulse0016" x="251" y="1702" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry pulse0017" x="251" y="1702" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry pulse0018" x="251" y="1702" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry pulse0019" x="251" y="1702" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry pulse0020" x="251" y="1702" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry pulse0021" x="251" y="1702" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry pulse0022" x="251" y="1702" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+	<SubTexture name="retry pulse0023" x="251" y="1702" width="249" height="849" frameX="-100" frameY="0" frameWidth="349" frameHeight="849" />
+
+	</TextureAtlas>

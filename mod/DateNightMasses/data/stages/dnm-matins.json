@@ -1,0 +1,224 @@
+{
+  "version": "1.0.1",
+  "name": "Date-Night Masses: matins",
+  "cameraZoom": 0.8,
+  "props": [
+    {
+      "name": "bg",
+      "assetPath": "stages/dnm/stages-cloister-bg",
+      "position": [
+        -67.0,
+        -130.2
+      ],
+      "scale": [
+        0.4013671875,
+        0.4013671875
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 10,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "flipX": false
+    },
+    {
+      "name": "dog",
+      "assetPath": "stages/dnm/stages-tomatodog-deb875",
+      "position": [
+        620.5,
+        550.5
+      ],
+      "scale": [
+        0.5,
+        0.5
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 11,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "flipX": false,
+      "animType": "sparrow",
+      "animations": [
+        {
+          "name": "idle",
+          "prefix": "tomatoDog idle0",
+          "frameRate": 8,
+          "looped": true,
+          "offsets": [
+            0,
+            0
+          ]
+        }
+      ],
+      "startingAnimation": "idle"
+    },
+    {
+      "name": "table1",
+      "assetPath": "stages/dnm/stages-cloister-table-1",
+      "position": [
+        438.1,
+        337.8
+      ],
+      "scale": [
+        0.4,
+        0.4
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 12,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "flipX": false
+    },
+    {
+      "name": "cereals",
+      "assetPath": "stages/dnm/cameos-cereals",
+      "position": [
+        752.15,
+        347.95
+      ],
+      "scale": [
+        0.38,
+        0.38
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 13,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "flipX": false
+    },
+    {
+      "name": "pogchair",
+      "assetPath": "stages/dnm/cameos-pogchair",
+      "position": [
+        885.24,
+        345.78
+      ],
+      "scale": [
+        0.055,
+        0.055
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 14,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "flipX": false
+    },
+    {
+      "name": "rataver",
+      "assetPath": "stages/dnm/cameos-rataver",
+      "position": [
+        894.41,
+        347.06
+      ],
+      "scale": [
+        0.38,
+        0.38
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 15,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "flipX": false
+    },
+    {
+      "name": "chair",
+      "assetPath": "stages/dnm/stages-cloister-chair",
+      "position": [
+        346.9,
+        334.2
+      ],
+      "scale": [
+        0.4,
+        0.4
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 156,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "flipX": false
+    },
+    {
+      "name": "table2",
+      "assetPath": "stages/dnm/stages-cloister-table-2",
+      "position": [
+        438.1,
+        479.4
+      ],
+      "scale": [
+        0.4,
+        0.4
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 257,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "flipX": false
+    }
+  ],
+  "characters": {
+    "bf": {
+      "zIndex": 300,
+      "position": [
+        820,
+        0
+      ],
+      "cameraOffsets": [
+        0,
+        0
+      ]
+    },
+    "dad": {
+      "zIndex": 200,
+      "position": [
+        290,
+        -20
+      ],
+      "cameraOffsets": [
+        0,
+        0
+      ]
+    },
+    "gf": {
+      "zIndex": 100,
+      "position": [
+        400,
+        130
+      ],
+      "cameraOffsets": [
+        0,
+        0
+      ]
+    }
+  }
+}

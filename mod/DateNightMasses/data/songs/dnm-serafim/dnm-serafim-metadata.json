@@ -1,0 +1,55 @@
+{
+  "version": "2.2.4",
+  "songName": "Serafim",
+  "artist": "Date-Night Masses team",
+  "charter": "Date-Night Masses team",
+  "looped": false,
+  "divisions": 96,
+  "generatedBy": "Date-Night Masses V-Slice port",
+  "timeFormat": "ms",
+  "timeChanges": [
+    {
+      "t": 0,
+      "b": 0,
+      "bpm": 140,
+      "n": 4,
+      "d": 4,
+      "bt": [
+        4,
+        4,
+        4,
+        4
+      ]
+    }
+  ],
+  "offsets": {
+    "instrumental": 0,
+    "altInstrumentals": {},
+    "vocals": {}
+  },
+  "playData": {
+    "previewStart": 0,
+    "previewEnd": 15000,
+    "songVariations": [],
+    "difficulties": [
+      "normal",
+      "hard"
+    ],
+    "characters": {
+      "player": "dnm-gardenruv",
+      "girlfriend": "",
+      "opponent": "dnm-gardensarv",
+      "instrumental": "",
+      "playerVocals": [
+        "dnmvocals"
+      ],
+      "opponentVocals": []
+    },
+    "stage": "dnm-serafim",
+    "noteStyle": "dnm-flower",
+    "ratings": {
+      "normal": 0,
+      "hard": 0
+    }
+  }
+}

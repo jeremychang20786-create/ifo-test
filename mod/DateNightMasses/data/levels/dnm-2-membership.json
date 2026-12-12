@@ -1,0 +1,12 @@
+{
+  "version": "1.0.1",
+  "name": "membersimp",
+  "titleAsset": "storymenu/titles/dnm-2-membership",
+  "background": "storymenu/dnm/membership",
+  "visible": true,
+  "songs": [
+    "dnm-coolmatins",
+    "dnm-archvente"
+  ],
+  "props": []
+}

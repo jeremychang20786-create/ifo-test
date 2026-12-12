@@ -1,0 +1,184 @@
+{
+  "version": "1.0.0",
+  "name": "standingRuv",
+  "renderType": "sparrow",
+  "assetPath": "characters/dnm/standingruv-f265a0",
+  "scale": 0.8199853515625,
+  "isPixel": false,
+  "flipX": true,
+  "singTime": 4,
+  "danceEvery": 2,
+  "offsets": [
+    101.127,
+    415.575
+  ],
+  "cameraOffsets": [
+    0,
+    0
+  ],
+  "startingAnimation": "idle",
+  "healthIcon": {
+    "id": "dnm-ruv",
+    "isPixel": false,
+    "scale": 1.0,
+    "flipX": false,
+    "offsets": [
+      0,
+      0
+    ]
+  },
+  "death": {
+    "cameraOffsets": [
+      84.87,
+      342.52
+    ],
+    "cameraZoom": 1.0,
+    "preTransitionDelay": 0.0
+  },
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "idle0",
+      "offsets": [
+        0.0,
+        0.0
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "left0",
+      "offsets": [
+        -2.439067961627554,
+        -2.439067961627554
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "down0",
+      "offsets": [
+        -6.097669904068885,
+        -7.3172038848826615
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singUP",
+      "prefix": "up0",
+      "offsets": [
+        -2.439067961627554,
+        8.53673786569644
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "right0",
+      "offsets": [
+        -1.219533980813777,
+        0.0
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singLEFTmiss",
+      "prefix": "left miss0",
+      "offsets": [
+        -3.6586019424413307,
+        -6.097669904068885
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singDOWNmiss",
+      "prefix": "down miss0",
+      "offsets": [
+        -4.878135923255108,
+        -12.19533980813777
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singUPmiss",
+      "prefix": "up miss0",
+      "offsets": [
+        -1.219533980813777,
+        4.878135923255108
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singRIGHTmiss",
+      "prefix": "right miss0",
+      "offsets": [
+        -6.097669904068885,
+        0.0
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "firstDeath",
+      "prefix": "retry heartbreak0",
+      "offsets": [
+        -8.53673786569644,
+        -24.39067961627554
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "deathLoop",
+      "prefix": "retry pulse0",
+      "offsets": [
+        -13.414873788951546,
+        -30.488349520344425
+      ],
+      "looped": true,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "deathConfirm",
+      "prefix": "retry confirm0",
+      "offsets": [
+        -13.414873788951546,
+        -30.488349520344425
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    }
+  ]
+}

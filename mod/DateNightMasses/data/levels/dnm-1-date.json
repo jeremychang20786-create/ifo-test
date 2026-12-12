@@ -1,0 +1,13 @@
+{
+  "version": "1.0.1",
+  "name": "date night",
+  "titleAsset": "storymenu/titles/dnm-1-date",
+  "background": "storymenu/dnm/date",
+  "visible": true,
+  "songs": [
+    "dnm-matins",
+    "dnm-serafim",
+    "dnm-harmony"
+  ],
+  "props": []
+}

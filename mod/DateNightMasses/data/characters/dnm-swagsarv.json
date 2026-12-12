@@ -1,0 +1,172 @@
+{
+  "version": "1.0.0",
+  "name": "swagSarv",
+  "renderType": "sparrow",
+  "assetPath": "characters/dnm/coolsarv-ba4c65",
+  "scale": 1.0,
+  "isPixel": false,
+  "flipX": false,
+  "singTime": 6.1,
+  "danceEvery": 2,
+  "offsets": [
+    101.0,
+    376.5
+  ],
+  "cameraOffsets": [
+    0,
+    0
+  ],
+  "startingAnimation": "idle",
+  "healthIcon": {
+    "id": "dnm-swagsarv",
+    "isPixel": false,
+    "scale": 1.0,
+    "flipX": false,
+    "offsets": [
+      0,
+      0
+    ]
+  },
+  "death": {
+    "cameraOffsets": [
+      101.0,
+      376.5
+    ],
+    "cameraZoom": 1.0,
+    "preTransitionDelay": 0.0
+  },
+  "animations": [
+    {
+      "name": "singLEFT",
+      "prefix": "SarvLeft0",
+      "offsets": [
+        110.0,
+        -90.0
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "SarvDown0",
+      "offsets": [
+        -40.0,
+        -60.0
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singUP",
+      "prefix": "SarvUp0",
+      "offsets": [
+        100.0,
+        0.0
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "SarvRight0",
+      "offsets": [
+        50.0,
+        -140.0
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "idle",
+      "prefix": "SarvIdle0",
+      "offsets": [
+        0.0,
+        0.0
+      ],
+      "looped": false,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "name": "singLEFT-hold",
+      "prefix": "SarvLeft0",
+      "offsets": [
+        110.0,
+        -90.0
+      ],
+      "looped": true,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false,
+      "frameIndices": [
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "name": "singRIGHT-hold",
+      "prefix": "SarvRight0",
+      "offsets": [
+        50.0,
+        -140.0
+      ],
+      "looped": true,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false,
+      "frameIndices": [
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "name": "singUP-hold",
+      "prefix": "SarvUp0",
+      "offsets": [
+        100.0,
+        0.0
+      ],
+      "looped": true,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false,
+      "frameIndices": [
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "name": "singDOWN-hold",
+      "prefix": "SarvDown0",
+      "offsets": [
+        -40.0,
+        -60.0
+      ],
+      "looped": true,
+      "frameRate": 24,
+      "flipX": false,
+      "flipY": false,
+      "frameIndices": [
+        10,
+        11,
+        12,
+        13
+      ]
+    }
+  ]
+}

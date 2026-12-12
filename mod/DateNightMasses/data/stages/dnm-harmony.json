@@ -1,0 +1,84 @@
+{
+  "version": "1.0.1",
+  "name": "Date-Night Masses: harmony",
+  "cameraZoom": 0.635,
+  "props": [
+    {
+      "name": "bg",
+      "assetPath": "stages/dnm/stages-garden-bgstg3",
+      "position": [
+        -550.0,
+        -650.0
+      ],
+      "scale": [
+        1.0,
+        1.0
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 10,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "flipX": false
+    },
+    {
+      "name": "dragon",
+      "assetPath": "stages/dnm/stages-garden-dragon",
+      "position": [
+        -216.0,
+        -475.0
+      ],
+      "scale": [
+        1.0,
+        1.0
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 11,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "flipX": false
+    }
+  ],
+  "characters": {
+    "bf": {
+      "zIndex": 300,
+      "position": [
+        540,
+        100
+      ],
+      "cameraOffsets": [
+        0,
+        0
+      ]
+    },
+    "dad": {
+      "zIndex": 200,
+      "position": [
+        70,
+        -100
+      ],
+      "cameraOffsets": [
+        0,
+        0
+      ]
+    },
+    "gf": {
+      "zIndex": 100,
+      "position": [
+        400,
+        130
+      ],
+      "cameraOffsets": [
+        0,
+        0
+      ]
+    }
+  }
+}

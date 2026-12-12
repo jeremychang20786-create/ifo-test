@@ -1,0 +1,55 @@
+{
+  "version": "2.2.4",
+  "songName": "Vibe Check",
+  "artist": "Date-Night Masses team",
+  "charter": "Date-Night Masses team",
+  "looped": false,
+  "divisions": 96,
+  "generatedBy": "Date-Night Masses V-Slice port",
+  "timeFormat": "ms",
+  "timeChanges": [
+    {
+      "t": 0,
+      "b": 0,
+      "bpm": 200,
+      "n": 4,
+      "d": 4,
+      "bt": [
+        4,
+        4,
+        4,
+        4
+      ]
+    }
+  ],
+  "offsets": {
+    "instrumental": 0,
+    "altInstrumentals": {},
+    "vocals": {}
+  },
+  "playData": {
+    "previewStart": 0,
+    "previewEnd": 15000,
+    "songVariations": [],
+    "difficulties": [
+      "normal",
+      "hard"
+    ],
+    "characters": {
+      "player": "dnm-cringesticky-stickyinruvsuit",
+      "girlfriend": "",
+      "opponent": "dnm-buffkikyo",
+      "instrumental": "",
+      "playerVocals": [
+        "dnmvocals"
+      ],
+      "opponentVocals": []
+    },
+    "stage": "dnm-vibe-check",
+    "noteStyle": "dnm-kikyo",
+    "ratings": {
+      "normal": 0,
+      "hard": 0
+    }
+  }
+}

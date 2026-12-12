@@ -1,0 +1,105 @@
+{
+  "version": "1.0.1",
+  "name": "Date-Night Masses: vibe-check",
+  "cameraZoom": 0.4,
+  "props": [
+    {
+      "name": "pipi",
+      "assetPath": "stages/dnm/stages-void-pipi",
+      "position": [
+        410.0,
+        672.6
+      ],
+      "scale": [
+        0.3,
+        0.3
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 10,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "flipX": false
+    },
+    {
+      "name": "rataver",
+      "assetPath": "stages/dnm/stages-void-rataver",
+      "position": [
+        606.65,
+        592.1
+      ],
+      "scale": [
+        0.3,
+        0.3
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 11,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "flipX": false
+    },
+    {
+      "name": "table",
+      "assetPath": "stages/dnm/lua-table",
+      "position": [
+        -390.0,
+        310.0
+      ],
+      "scale": [
+        1.0,
+        1.0
+      ],
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "zIndex": 92,
+      "danceEvery": 0,
+      "isPixel": false,
+      "alpha": 1.0,
+      "flipX": false
+    }
+  ],
+  "characters": {
+    "bf": {
+      "zIndex": 300,
+      "position": [
+        900,
+        100
+      ],
+      "cameraOffsets": [
+        0,
+        0
+      ]
+    },
+    "dad": {
+      "zIndex": 200,
+      "position": [
+        0,
+        -440
+      ],
+      "cameraOffsets": [
+        0,
+        0
+      ]
+    },
+    "gf": {
+      "zIndex": 100,
+      "position": [
+        400,
+        130
+      ],
+      "cameraOffsets": [
+        0,
+        0
+      ]
+    }
+  }
+}
